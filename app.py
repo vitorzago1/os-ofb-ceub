@@ -439,7 +439,16 @@ def seed():
         db.session.commit()
 
 
-with app.app_context():
+@app.cli.command("seed")
+def seed_command():
+    """Cria as tabelas e os dados de demonstração: flask --app app seed."""
     seed()
+    print("Banco pronto: tabelas e dados de demonstração criados.")
+
+
 if __name__ == "__main__":
+    # Mantém o roteiro do README: `python app.py` prepara o banco e sobe o sistema.
+    # Importar o app (testes, servidor WSGI) não toca mais no banco (D02).
+    with app.app_context():
+        seed()
     app.run(host="127.0.0.1", port=5000, debug=False)

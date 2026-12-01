@@ -1,7 +1,13 @@
 import os
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 BASE_DIR = Path(__file__).resolve().parent
+
+# Lê o arquivo .env da raiz do projeto, se existir. Variáveis já definidas no ambiente
+# (como as dos testes e do pipeline) têm prioridade sobre o .env.
+load_dotenv(BASE_DIR / ".env")
 
 
 class Config:

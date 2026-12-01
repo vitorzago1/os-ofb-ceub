@@ -6,3 +6,15 @@ target-version = "py312"
 # Regras fixadas para o resultado não mudar com a versão do ruff:
 # E4/E7/E9 = erros de estilo e sintaxe do pycodestyle, F = pyflakes, I = ordem dos imports.
 select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+branch = true
+source = ["."]
+omit = ["tests/*"]
+
+[tool.coverage.report]
+show_missing = true
+skip_empty = true
