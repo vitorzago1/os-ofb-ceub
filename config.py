@@ -1,6 +1,15 @@
 import os
 from pathlib import Path
+
+from dotenv import load_dotenv
+
 BASE_DIR = Path(__file__).resolve().parent
+
+# Lê o arquivo .env da raiz do projeto, se existir. Variáveis já definidas no ambiente
+# (como as dos testes e do pipeline) têm prioridade sobre o .env.
+load_dotenv(BASE_DIR / ".env")
+
+
 class Config:
     SECRET_KEY = os.getenv("SECRET_KEY", "aula-dev-altere-em-producao")
     SQLALCHEMY_DATABASE_URI = os.getenv("DATABASE_URL", f"sqlite:///{BASE_DIR / 'os_ofb.db'}")

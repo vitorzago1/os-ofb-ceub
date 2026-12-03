@@ -2,25 +2,55 @@
 
 Aplicação didática completa para demonstrar arquitetura em camadas, autenticação, autorização por papéis, CRUD, persistência SQLite, workflow OS/OFB, trilha de auditoria, pesquisa e relatórios.
 
+![Testes](https://github.com/vitorzago1/os-ofb-ceub/actions/workflows/testes.yml/badge.svg)
+
+## Requisitos
+
+- **Python 3.12**, a versão fixada em `.python-version`. O Python 3.9 que vem no macOS usa LibreSSL, não tem `scrypt` e o sistema não sobe (defeito D01). Instale o 3.12 pelo python.org ou pelo Homebrew.
+- Git.
+
 ## Execução no Windows PowerShell
 
 ```powershell
-python -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+copy .env.example .env
 python app.py
 ```
 
-Acesse `http://127.0.0.1:5000`.
-
-## Execução no Linux/WSL2
+## Execução no Linux, WSL2 ou macOS
 
 ```bash
-python3 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+cp .env.example .env
 python app.py
 ```
+
+Acesse `http://127.0.0.1:5000`. Na primeira execução, o `python app.py` cria o banco e os dados de demonstração. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`.
+
+## Variáveis de ambiente
+
+| Variável | Para que serve | Padrão |
+| --- | --- | --- |
+| `SECRET_KEY` | Chave das sessões e do CSRF | valor de desenvolvimento; troque fora da aula |
+| `DATABASE_URL` | Endereço do banco | `os_ofb.db` na pasta do projeto |
+| `COOKIE_SECURE` | `1` envia o cookie só por HTTPS | `0` |
+
+O `config.py` lê essas variáveis do arquivo `.env`. Use o `.env.example` como modelo.
+
+## Testes e qualidade
+
+```bash
+pip install -r requirements-dev.txt
+pytest --cov
+ruff check .
+ruff format --check .
+```
+
+Os testes usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. O GitHub Actions roda os mesmos comandos a cada push e a cada pull request (`.github/workflows/testes.yml`).
 
 ## Ver o banco com o DB Browser for SQLite
 
