@@ -232,7 +232,9 @@ def order_new():
 def order_detail(id):
     x = db.get_or_404(ServiceOrder, id)
     f = TransitionForm()
-    choices = [(codigo, rotulo) for codigo, rotulo, _ in acoes_permitidas(x.status, current_user.role)]
+    choices = [
+        (codigo, rotulo) for codigo, rotulo, _ in acoes_permitidas(x.status, current_user.role)
+    ]
     f.action.choices = choices
     return render_template("order_detail.html", o=x, form=f, choices=choices)
 
