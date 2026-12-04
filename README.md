@@ -41,7 +41,7 @@ cp .env.example .env
 python app.py
 ```
 
-Acesse `http://127.0.0.1:5000`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/retomada.md).
+Acesse `http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`. Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/retomada.md).
 
 ## Usuários de demonstração
 
@@ -143,6 +143,7 @@ os-ofb-ceub/
 
 | Documento | Conteúdo |
 | --- | --- |
+| [docs/gestao/](docs/gestao/README.md) | plano de gestão: Kit A01 a A12 (planilha e texto), riscos, status com burndown, mudanças, aceite e lições |
 | [docs/retomada.md](docs/retomada.md) | subir do zero, configurações, saúde, rollback, riscos e teste de retomada |
 | [docs/adr/](docs/adr/) | decisões de arquitetura (ADR-001 a ADR-003) |
 | [docs/diagramas/](docs/diagramas/) | BPMN antes e depois, arquitetura, casos de uso, classes, sequência, estados, modelo de dados e capturas das telas novas |
@@ -171,8 +172,8 @@ Veja o [GUIA_GIT.md](GUIA_GIT.md): o passo a passo de branch, commit, pull reque
 O plano de ensino da disciplina lista ferramentas de programação assistida por IA como recurso didático. Registramos aqui como ela foi usada neste projeto:
 
 - **Ferramenta:** Claude Code (Anthropic), um assistente que lê o repositório, roda comandos e propõe mudanças no código.
-- **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; configuração do repositório e do pipeline.
-- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Cada pull request foi aprovado por outro integrante, e os testes rodaram no pipeline antes do merge. Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
+- **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; o Kit de gestão (A01 a A12), o burndown e as fichas do Caderno, a partir do plano de 01/12; configuração do repositório e do pipeline.
+- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Cada pull request é aprovado por outro integrante, e os testes rodam no pipeline antes do merge; a exceção, o PR #23, juntado antes da aprovação, está na lição L1 ([A12](docs/gestao/A12_licoes.md)). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
 - **Responsabilidade:** cada integrante revisou e responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
 
 ## Ver o banco com o DB Browser for SQLite

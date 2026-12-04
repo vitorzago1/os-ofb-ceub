@@ -42,7 +42,7 @@ flask --app app seed
 flask --app app run
 ```
 
-Abra `http://127.0.0.1:5000`. O atalho `python app.py` faz o seed e sobe o sistema num comando só.
+Abra `http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`. Para usar outra porta, suba com `flask --app app run --port 5001`. O atalho `python app.py` faz o seed e sobe o sistema num comando só.
 
 ## 3. Configurações
 
@@ -94,13 +94,18 @@ O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo c
 | Admin executa todos os passos (D21, issue #21) | não há segregação de funções | usar o admin só para administração; correção na 3.0 |
 | SQLite | não aguenta muitos usuários gravando ao mesmo tempo | suficiente para a disciplina; banco gerenciado na 3.0 (ADR-001) |
 | Fuso fixo UTC−3 | se o horário de verão voltar, "hoje" e as horas da trilha ficam 1 hora erradas no verão | ajustar `FUSO_BRASILIA` em `services.py` |
+| Porta 5000 no macOS | o Receptor AirPlay também usa a porta 5000, e `http://localhost:5000` responde 403 (achado no ensaio de 04/12) | abrir `http://127.0.0.1:5000` ou subir com `flask --app app run --port 5001` |
 | Pendência documental | depois de "Pendência documental", a ordem continua na fila do fiscal administrativo, mas quem precisa agir é a contratada | registrado para a 2.1 |
 
 Os outros defeitos em aberto (D09, D10, D17, D19, D20) estão nas issues do GitHub, com severidade e módulo.
 
 ## 9. Teste de retomada
 
-Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina limpa seguindo só este roteiro e o README, sem ajuda falada. Organização: Gabriel. Preencher no dia:
+Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina limpa seguindo só este roteiro e o README, sem ajuda falada. Organização: Gabriel.
+
+**Ensaio interno em 04/12 (não substitui o teste com outra equipe).** Feito pelo grupo, com a ferramenta de IA, num clone novo do branch do PR #33, num Mac com macOS 26 e Python 3.12, seguindo só o README: o sistema subiu em 13 segundos (o pip usou o cache da máquina; numa máquina limpa ele baixa os pacotes), o `/health` respondeu ok, o login do gestor abriu o painel e "Minhas pendências", e os 95 testes passaram com 93% de cobertura. Achado: `http://localhost:5000` responde 403 no macOS, porque o Receptor AirPlay usa a mesma porta; o README e a seção 8 passaram a avisar.
+
+Teste oficial, para preencher no dia:
 
 | Item | Registro |
 | --- | --- |

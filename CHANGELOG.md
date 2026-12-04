@@ -15,6 +15,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 - Rota `/health`, que confere o sistema e o banco e mostra a versão (PR #32).
 - Testes de caracterização da esteira, escritos antes da refatoração (PR #28). Total de 95 testes, com cobertura de 93%.
 - Documentação: roteiro de retomada, ADR-001 a ADR-003, diagramas, matriz de rastreabilidade, planilha de testes e fichas do Caderno.
+- Plano de gestão em `docs/gestao`: Kit A01 a A12 preenchido (planilha e texto), burndown do A09 e lições L1 a L5; fichas 1, 2, 9 e 10 (PR #34).
 - `GUIA_GIT.md` com o fluxo de trabalho do grupo (PR #24).
 - Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), a cada push e pull request (PR #23).
 - `.python-version`, `.gitignore`, `.env.example`, `requirements-dev.txt` e `pyproject.toml` (PR #23).
