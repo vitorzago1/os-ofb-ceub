@@ -35,18 +35,18 @@ Fechamento do Ciclo 1 e condição de partida do Ciclo 2. Responsável: Felipe. 
 O Felipe envia até 07/12, às 23:59:
 
 - Link do repositório: https://github.com/vitorzago1/os-ofb-ceub
-- Link da release, depois de sábado: https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0
+- Link da release: https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0
 - Slides em PDF, exportados da apresentação.
 - Kit de Artefatos preenchido: [Kit_Artefatos_OS_OFB_2.0.xlsx](../gestao/Kit_Artefatos_OS_OFB_2.0.xlsx)
 - Nome dos arquivos e identificação do grupo no padrão que o AVA pedir.
 
-Antes do envio: o repositório é privado, e o Vitor o deixa público.
+O repositório está público desde 04/12, à noite (o Vitor mudou a visibilidade depois da retomada), então o professor abre os dois links sem convite.
 
 ## Próxima ação
 
 **Próxima ação da equipe:** gravar o vídeo de reserva da demonstração, ensaiar e enviar no AVA. Se der tempo, repetir o teste de retomada com um colega de outra equipe (M08).
 
-**Responsável:** Matheus grava o vídeo; Felipe conduz o ensaio e envia no AVA; Vitor deixa o repositório público antes do envio.
+**Responsável:** Matheus grava o vídeo; Felipe conduz o ensaio e envia no AVA. O repositório já está público (Vitor, 04/12).
 
 **Prazo:** vídeo no sábado, 05/12; ensaio no domingo, 06/12; envio no AVA até 07/12, às 23:59.
 
