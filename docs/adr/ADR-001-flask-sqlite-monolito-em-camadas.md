@@ -34,7 +34,7 @@ Sommerville (2018, cap. 6) trata a arquitetura como um conjunto de decisões de 
 
 - Nenhuma migração de dados nem de framework. Os 3 testes originais continuam valendo.
 - Qualquer máquina com Python 3.12 sobe o sistema com `pip install` e um comando. O banco é um arquivo.
-- O pipeline roda tudo em menos de 1 minuto.
+- O pipeline roda tudo em cerca de 1 minuto.
 
 ## Riscos e consequências negativas
 
@@ -44,7 +44,7 @@ Sommerville (2018, cap. 6) trata a arquitetura como um conjunto de decisões de 
 
 ## Como a decisão é verificada
 
-- O pipeline instala o projeto do zero em Python 3.12 e roda os 94 testes a cada push e a cada pull request.
+- O pipeline instala o projeto do zero em Python 3.12 e roda os 95 testes a cada push e a cada pull request.
 - O teste de retomada: um colega de outra equipe sobe o sistema numa máquina limpa só com o README (ver `docs/retomada.md`).
 
 ## Referências
