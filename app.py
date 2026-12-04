@@ -7,21 +7,35 @@ from functools import wraps
 
 from flask import Flask, Response, abort, flash, redirect, render_template, request, url_for
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
-from flask_wtf.csrf import CSRFProtect
-from sqlalchemy import func, or_
+from flask_wtf.csrf import CSRFError, CSRFProtect
+from sqlalchemy import func, or_, text
 
 from config import Config
+from dados_demo import criar_dados_demo
 from forms import ContractForm, LoginForm, OrderForm, TransitionForm
 from models import AuditLog, Contract, ServiceOrder, User, WorkflowEvent, db
 from services import (
     brl,
+    celula_segura,
     comprometido,
+    data_hora,
+    dias_de_atraso,
+    dinheiro,
+    esta_atrasada,
     hoje_brasilia,
     saldo,
     validar_edicao_contrato,
     validar_emissao,
 )
-from workflow import TODOS_OS_STATUS, acoes_permitidas
+from workflow import (
+    TODOS_OS_STATUS,
+    acoes_permitidas,
+    rotulo_acao,
+    rotulo_papel,
+    rotulo_status,
+)
+
+VERSAO = "2.0.0"
 
 app = Flask(__name__)
 app.config.from_object(Config)
@@ -31,6 +45,10 @@ login = LoginManager(app)
 login.login_view = "login_view"
 login.login_message = "Entre para acessar o sistema."
 app.add_template_filter(brl, "brl")
+app.add_template_filter(data_hora, "data_hora")
+app.add_template_filter(rotulo_status, "rotulo_status")
+app.add_template_filter(rotulo_papel, "rotulo_papel")
+app.add_template_filter(rotulo_acao, "rotulo_acao")
 FAILED = {}
 ROLES = {
     "admin",
@@ -40,6 +58,9 @@ ROLES = {
     "fiscal_administrativo",
     "contratada",
 }
+# D08 (parcial): a contratada não vê contratos, relatórios nem o CSV de todos os contratos.
+# O vínculo completo entre usuário e contrato fica para a 3.0.
+PAPEIS_INTERNOS = ROLES - {"contratada"}
 
 
 @login.user_loader
@@ -58,6 +79,26 @@ def roles(*allowed):
         return wrap
 
     return deco
+
+
+def pendencias_do_papel(papel):
+    """F2 (RN-04): ordens em que o papel tem alguma ação agora. Ordem paga nunca entra."""
+    abertas = ServiceOrder.query.filter(ServiceOrder.status != "paga")
+    return [o for o in abertas if acoes_permitidas(o.status, papel)]
+
+
+@app.context_processor
+def contador_de_pendencias():
+    """Deixa o número de pendências disponível no menu de todas as telas."""
+    if not current_user.is_authenticated:
+        return {}
+    return {"qtd_pendencias": len(pendencias_do_papel(current_user.role))}
+
+
+@app.context_processor
+def datas_para_as_telas():
+    """F3: as telas recebem a data de hoje (Brasília) e a conta de dias de atraso."""
+    return {"hoje": hoje_brasilia(), "dias_de_atraso": dias_de_atraso}
 
 
 def numero_em_uso(modelo, numero, ignorar_id=None):
@@ -90,6 +131,20 @@ def headers(r):
         "default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:"
     )
     return r
+
+
+@app.route("/health")
+def health():
+    """Verificação de saúde (Fichas 4 e 8): responde se o sistema e o banco estão no ar.
+
+    Não pede login, para um monitor externo poder consultar. Não mostra nenhum dado.
+    """
+    try:
+        db.session.execute(text("SELECT 1"))
+    except Exception:
+        app.logger.exception("Verificação de saúde: o banco não respondeu")
+        return {"status": "erro", "banco": "fora do ar", "versao": VERSAO}, 503
+    return {"status": "ok", "banco": "ok", "versao": VERSAO}
 
 
 @app.route("/login", methods=["GET", "POST"])
@@ -134,11 +189,18 @@ def dashboard():
     }
     total = db.session.query(func.coalesce(func.sum(ServiceOrder.value), 0)).scalar()
     latest = ServiceOrder.query.order_by(ServiceOrder.updated_at.desc()).limit(8).all()
-    return render_template("dashboard.html", stats=stats, total=total, latest=latest)
+    hoje = hoje_brasilia()
+    atrasadas = sum(
+        1 for o in ServiceOrder.query.filter_by(status="emitida") if esta_atrasada(o, hoje)
+    )
+    return render_template(
+        "dashboard.html", stats=stats, total=total, latest=latest, atrasadas=atrasadas
+    )
 
 
 @app.route("/contracts")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def contracts():
     linhas = [(c, comprometido(c), saldo(c)) for c in Contract.query.order_by(Contract.number)]
     return render_template("contracts.html", linhas=linhas)
@@ -198,13 +260,32 @@ def orders():
         )
     if status:
         q = q.filter_by(status=status)
+    items = q.order_by(ServiceOrder.updated_at.desc()).all()
+    so_atrasadas = request.args.get("atrasadas") == "1"
+    if so_atrasadas:  # F3: filtro "Só atrasadas"
+        hoje = hoje_brasilia()
+        items = [o for o in items if esta_atrasada(o, hoje)]
     return render_template(
         "orders.html",
-        items=q.order_by(ServiceOrder.updated_at.desc()).all(),
+        items=items,
         term=term,
         status=status,
         statuses=TODOS_OS_STATUS,
+        so_atrasadas=so_atrasadas,
     )
+
+
+@app.route("/pendencias")
+@login_required
+def pendencias():
+    """F2: Minhas pendências. Para o admin, que pode agir em tudo, vira "Todas em aberto"."""
+    ordens = pendencias_do_papel(current_user.role)
+    hoje = hoje_brasilia()
+    # As atrasadas vêm primeiro (F3); depois, a do prazo mais próximo.
+    ordens.sort(key=lambda o: (not esta_atrasada(o, hoje), o.due_date is None, o.due_date))
+    linhas = [(o, acoes_permitidas(o.status, current_user.role)) for o in ordens]
+    titulo = "Todas em aberto" if current_user.role == "admin" else "Minhas pendências"
+    return render_template("pendencias.html", linhas=linhas, titulo=titulo)
 
 
 @app.route("/orders/new", methods=["GET", "POST"])
@@ -301,6 +382,7 @@ def transition(id):
 
 @app.route("/reports")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def reports():
     rows = (
         db.session.query(
@@ -316,20 +398,23 @@ def reports():
 
 @app.route("/reports/orders.csv")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def report_csv():
+    # D12: ponto e vírgula e vírgula decimal, como o Excel em português espera.
+    # D16: textos passam por celula_segura para não virarem fórmula.
     out = io.StringIO()
-    w = csv.writer(out)
+    w = csv.writer(out, delimiter=";")
     w.writerow(["Número", "Tipo", "Contrato", "Descrição", "Valor", "Status", "Prazo"])
     for o in ServiceOrder.query.order_by(ServiceOrder.number):
         w.writerow(
             [
-                o.number,
+                celula_segura(o.number),
                 o.kind,
-                o.contract.number,
-                o.description,
-                str(o.value),
-                o.status,
-                o.due_date.isoformat() if o.due_date else "",
+                celula_segura(o.contract.number),
+                celula_segura(o.description),
+                str(dinheiro(o.value)).replace(".", ","),
+                rotulo_status(o.status),
+                o.due_date.strftime("%d/%m/%Y") if o.due_date else "",
             ]
         )
     audit("EXPORT", "ServiceOrder", detail="CSV")
@@ -369,7 +454,27 @@ def e429(e):
     ), 429
 
 
-def seed():
+@app.errorhandler(CSRFError)
+def erro_formulario_expirado(e):
+    """D14: antes aparecia uma página crua, em inglês."""
+    return render_template(
+        "error.html",
+        code=400,
+        msg="O formulário expirou. Volte, recarregue a página e tente de novo.",
+    ), 400
+
+
+@app.errorhandler(500)
+def erro_interno(e):
+    """D14: erro inesperado mostra a tela do sistema. O rollback libera o banco para a tela."""
+    db.session.rollback()
+    return render_template(
+        "error.html", code=500, msg="Algo deu errado. Tente de novo em instantes."
+    ), 500
+
+
+def seed(demo=False):
+    """Cria as tabelas e os usuários. Com demo=True, cria também o cenário da apresentação."""
     db.create_all()
     if not User.query.first():
         for name, user, email, role, pwd in [
@@ -407,12 +512,14 @@ def seed():
         )
         db.session.add(c)
         db.session.commit()
+    if demo:
+        criar_dados_demo(hoje_brasilia())
 
 
 @app.cli.command("seed")
 def seed_command():
     """Cria as tabelas e os dados de demonstração: flask --app app seed."""
-    seed()
+    seed(demo=True)
     print("Banco pronto: tabelas e dados de demonstração criados.")
 
 
@@ -420,5 +527,5 @@ if __name__ == "__main__":
     # Mantém o roteiro do README: `python app.py` prepara o banco e sobe o sistema.
     # Importar o app (testes, servidor WSGI) não toca mais no banco (D02).
     with app.app_context():
-        seed()
+        seed(demo=True)
     app.run(host="127.0.0.1", port=5000, debug=False)
