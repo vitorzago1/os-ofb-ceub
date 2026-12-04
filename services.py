@@ -14,11 +14,24 @@ CENTAVO = Decimal("0.01")
 FUSO_BRASILIA = timezone(timedelta(hours=-3))
 
 
+def hora_brasilia(momento):
+    """D11: o banco guarda a hora em UTC; para mostrar, converte para Brasília.
+
+    O SQLite devolve a hora sem fuso. Nesse caso ela é tratada como UTC, que é como foi gravada.
+    """
+    if momento.tzinfo is None:
+        momento = momento.replace(tzinfo=timezone.utc)
+    return momento.astimezone(FUSO_BRASILIA)
+
+
 def hoje_brasilia(agora=None):
     """Data de hoje no horário de Brasília. `agora` serve para os testes fixarem a hora."""
-    if agora is None:
-        agora = datetime.now(timezone.utc)
-    return agora.astimezone(FUSO_BRASILIA).date()
+    return hora_brasilia(agora or datetime.now(timezone.utc)).date()
+
+
+def data_hora(momento):
+    """Data e hora de Brasília para as telas: "04/12/2026 23:30"."""
+    return hora_brasilia(momento).strftime("%d/%m/%Y %H:%M")
 
 
 def dinheiro(valor):
@@ -31,6 +44,13 @@ def brl(valor):
     """Formata no padrão brasileiro: 50000 vira "R$ 50.000,00"."""
     texto = f"{dinheiro(valor):,.2f}"
     return "R$ " + texto.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def celula_segura(texto):
+    """D16: no Excel, uma célula que começa com =, +, - ou @ vira fórmula.
+    Um apóstrofo na frente faz a planilha tratar a célula como texto."""
+    texto = str(texto)
+    return "'" + texto if texto[:1] in ("=", "+", "-", "@", "\t", "\r") else texto
 
 
 def comprometido(contrato):
