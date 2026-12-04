@@ -2,6 +2,16 @@
 
 Formato baseado no Keep a Changelog. As versões seguem o versionamento semântico (SemVer).
 
+## [2.0.0] - 2026-12-04
+
+Versão final da Release 2.0 "Saldo, prazos e pendências". Tem o mesmo código da `2.0.0-rc1`; muda só a documentação.
+
+### Alterado
+
+- Registro do teste de retomada em `docs/retomada.md`, seção 9: o sistema subiu do zero em 14 segundos, seguindo só o README. O teste foi feito pela ferramenta de IA, num clone novo, e não por um colega de outra equipe (A10, M08) (PR #36).
+- O README avisa para esperar `Running on` antes de abrir `127.0.0.1:5000` no macOS, achado do teste de retomada (PR #36).
+- Kit, burndown e fichas com a situação depois da retomada (PR #36).
+
 ## [2.0.0-rc1] - 2026-12-04
 
 Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.0.0` depois do teste de retomada.

@@ -1,6 +1,6 @@
 # A09 · Status e burndown
 
-Planejado contra feito, dia a dia. Sommerville (2018, seção 23.2.2) pede rever o progresso com frequência e anotar as diferenças em relação ao plano. Situação em 04/12/2026, no fim da tarde.
+Planejado contra feito, dia a dia. Sommerville (2018, seção 23.2.2) pede rever o progresso com frequência e anotar as diferenças em relação ao plano. Situação em 04/12/2026, à noite.
 
 ![Burndown da Release 2.0: horas restantes por dia, linha ideal, trabalho na main e trabalho com PR aberto](burndown.svg)
 
@@ -22,15 +22,15 @@ VP é o valor planejado e VA o valor agregado, os dois acumulados em horas estim
 | 01/12 | 0,0 | 0,0 | — | 58,7 | 70,4 | 64,9 | Repositório com a linha de base v1.0.0, os 22 defeitos como issues e os marcos It1 a It3. PR 0 aberto com o pipeline verde. |
 | 02/12 | 26,9 | 0,0 | 0,00 | 46,9 | 70,4 | 64,9 | Nada entrou na main: o PR 0 esperava revisão. Felipe e Matheus entraram no repositório à noite. |
 | 03/12 | 42,0 | 5,5 | 0,13 | 35,2 | 64,9 | 64,9 | Gabriel entrou no repositório. PR 0 na main, com o merge antes da aprovação (L1). O grupo pediu um fluxo de Git mais simples (M02) e passou a execução para a ferramenta de IA (M03). |
-| 04/12 | 53,8 | 58,1 | 1,08 | 23,5 | 12,3 | 12,3 | Construção em PRs com o pipeline verde: #28 a #33, abertos entre 08h e 09h, e #34 (gestão e fichas). Histórias F1, F2 e F3 como issues. Nenhum PR aprovado (R10); entre 15h38 e 15h40, os PRs #30 a #34 foram juntados sem aprovação nas branches da pilha (L1). O grupo passou a usar só a conta do Vitor (M06), e no fim da tarde tudo entrou na main (#24, #28, #29 e #35), com a tag v2.0.0-rc1. |
-| 05/12 | 62,1 |  | — | 11,7 |  |  | Planejado: teste de retomada, vídeo e v2.0.0. |
+| 04/12 | 53,8 | 59,9 | 1,11 | 23,5 | 10,5 | 10,5 | Construção em PRs com o pipeline verde: #28 a #33, abertos entre 08h e 09h, e #34 (gestão e fichas). Histórias F1, F2 e F3 como issues. Nenhum PR aprovado (R10); entre 15h38 e 15h40, os PRs #30 a #34 foram juntados sem aprovação nas branches da pilha (L1). O grupo passou a usar só a conta do Vitor (M06), e no fim da tarde tudo entrou na main (#24, #28, #29 e #35), com a tag v2.0.0-rc1. À noite, teste de retomada pela ferramenta num clone novo (M08) e tag v2.0.0. |
+| 05/12 | 62,1 |  | — | 11,7 |  |  | Planejado: vídeo de reserva da demonstração. |
 | 06/12 | 70,4 |  | — | 0,0 |  |  | Planejado: ensaio e envio no AVA. |
 
 ## Leitura em 04/12
 
 - **Acima da linha ideal de 01/12 a 03/12.** O PR 0 ficou pronto em 01/12, mas nada entrou na `main` até 03/12: ele esperava revisão, e os colegas só entraram no repositório na noite de 02/12 (Felipe e Matheus) e na manhã de 03/12 (Gabriel). Em 03/12 o PR 0 entrou, com o merge antes da aprovação (lição L1). Pelo valor planejado, o atraso começa em 02/12, o primeiro dia com entrega prevista (IDP 0,00).
 - **A construção alcançou a linha em 04/12.** Entre 08h e 09h saíram os PRs #28 a #33, e depois o #34: o trabalho com PR aberto caiu de 64,9 h para 12,3 h, abaixo da linha ideal (23,5 h).
-- **O gargalo foi a aprovação.** Até a tarde nenhum PR tinha sido aprovado (R10), e entre 15h38 e 15h40 os PRs #30 a #34 foram juntados sem aprovação nas branches da pilha (L1). Com a M06, o Vitor juntou tudo na `main` no fim da tarde: o feito caiu para 12,3 h, abaixo da linha ideal, e o IDP do dia ficou em 1,08, porque A11, A12 e os slides, planejados para 05/12, já estavam prontos.
+- **O gargalo foi a aprovação.** Até a tarde nenhum PR tinha sido aprovado (R10), e entre 15h38 e 15h40 os PRs #30 a #34 foram juntados sem aprovação nas branches da pilha (L1). Com a M06, o Vitor juntou tudo na `main` no fim da tarde: o feito caiu para 12,3 h. Com o teste de retomada, feito à noite pela ferramenta (M08), chegou a 10,5 h, abaixo da linha ideal, e o IDP do dia ficou em 1,11, porque A11, A12, os slides e a retomada, planejados para 05/12, já estavam prontos.
 
 ## Revisão das iterações
 
@@ -38,4 +38,4 @@ VP é o valor planejado e VA o valor agregado, os dois acumulados em horas estim
 
 **It2 · Construção (marco em 04/12).** Planejado: F1, F2, F3, os defeitos Must, a documentação e a tag `v2.0.0-rc1`. Feito: tudo entrou na `main` em 04/12, no fim da tarde, e a tag `v2.0.0-rc1` saiu no dia do marco. Lições: L2 a L5, e a L1 de novo (PRs #30 a #34).
 
-**It3 · Entrega (marco em 05/12).** A fazer: teste de retomada, vídeo de reserva e tag `v2.0.0`. Esta revisão é completada no sábado, junto com o burndown.
+**It3 · Entrega (marco em 05/12).** Adiantado para 04/12: o teste de retomada, feito pela ferramenta num clone novo e não por outra equipe (M08), e a tag `v2.0.0`. A fazer: vídeo de reserva. Esta revisão é completada no sábado, junto com o burndown.

@@ -94,7 +94,7 @@ O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo c
 | Admin executa todos os passos (D21, issue #21) | não há segregação de funções | usar o admin só para administração; correção na 3.0 |
 | SQLite | não aguenta muitos usuários gravando ao mesmo tempo | suficiente para a disciplina; banco gerenciado na 3.0 (ADR-001) |
 | Fuso fixo UTC−3 | se o horário de verão voltar, "hoje" e as horas da trilha ficam 1 hora erradas no verão | ajustar `FUSO_BRASILIA` em `services.py` |
-| Porta 5000 no macOS | o Receptor AirPlay também usa a porta 5000, e `http://localhost:5000` responde 403 (achado no ensaio de 04/12) | abrir `http://127.0.0.1:5000` ou subir com `flask --app app run --port 5001` |
+| Porta 5000 no macOS | o Receptor AirPlay também usa a porta 5000, e `http://localhost:5000` responde 403 (achado no ensaio de 04/12) | abrir `http://127.0.0.1:5000` ou subir com `flask --app app run --port 5001`. Espere aparecer `Running on http://127.0.0.1:5000` no terminal: antes disso, o AirPlay também responde 403 nesse endereço (achado do teste de retomada) |
 | Pendência documental | depois de "Pendência documental", a ordem continua na fila do fiscal administrativo, mas quem precisa agir é a contratada | registrado para a 2.1 |
 
 Os outros defeitos em aberto (D09, D10, D17, D19, D20) estão nas issues do GitHub, com severidade e módulo.
@@ -105,22 +105,22 @@ Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina
 
 **Ensaio interno em 04/12 (não substitui o teste com outra equipe).** Feito pelo grupo, com a ferramenta de IA, num clone novo do branch do PR #33, num Mac com macOS 26 e Python 3.12, seguindo só o README: o sistema subiu em 13 segundos (o pip usou o cache da máquina; numa máquina limpa ele baixa os pacotes), o `/health` respondeu ok, o login do gestor abriu o painel e "Minhas pendências", e os 95 testes passaram com 93% de cobertura. Achado: `http://localhost:5000` responde 403 no macOS, porque o Receptor AirPlay usa a mesma porta; o README e a seção 8 passaram a avisar.
 
-Teste oficial, para preencher no dia:
+**Teste de retomada em 04/12.** Feito pela ferramenta de IA, a pedido do Vitor, e não por um colega de outra equipe: o grupo não tinha tempo de organizar o teste ([A10](gestao/A10_mudancas.md), M08). Por isso ele prova que o README basta para subir o sistema do zero, mas não que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, o teste é repetido com um colega e registrado aqui.
 
 | Item | Registro |
 | --- | --- |
-| Data e hora | |
-| Quem executou (equipe) | |
-| Máquina e sistema operacional | |
-| Versão testada | `v2.0.0-rc1` |
-| Tempo até o sistema no ar | |
-| Passos em que travou ou pediu ajuda | |
-| `/health` respondeu ok? | |
-| Conseguiu entrar e ver o painel? | |
-| Resultado | passou / falhou |
-| Ajustes feitos no README depois do teste | |
+| Data e hora | 04/12/2026, das 17h51 às 17h55 |
+| Quem executou (equipe) | a ferramenta de IA (Claude Code), pela conta do Vitor; não foi outra equipe (M08) |
+| Máquina e sistema operacional | Mac com Apple Silicon, macOS 26.3.1, Python 3.12.16 já instalado; clone novo numa pasta vazia e cache do pip vazio, então os pacotes foram baixados |
+| Versão testada | `v2.0.0-rc1` (commit `ded3a0e`) |
+| Tempo até o sistema no ar | 14 segundos, do `git clone` ao `/health` respondendo (venv, `pip install` e `.env` em 8 segundos) |
+| Passos em que travou ou pediu ajuda | nenhum. Achado: no primeiro segundo, antes de o servidor subir, `127.0.0.1:5000` respondeu 403, que vem do AirPlay; depois do `Running on`, respondeu normalmente |
+| `/health` respondeu ok? | sim: `{"banco":"ok","status":"ok","versao":"2.0.0"}` |
+| Conseguiu entrar e ver o painel? | sim, e o roteiro A do README passou inteiro no navegador: painel com 1 atrasada, CT-002/2026 com saldo de R$ 5.000,00, emissão de R$ 6.000,00 bloqueada e, como `fiscaltec`, 2 pendências que caíram para 1 depois da avaliação conforme. No mesmo clone, os 95 testes passaram, com 93% de cobertura |
+| Resultado | passou, com a ressalva de não ter sido outra equipe (M08) |
+| Ajustes feitos no README depois do teste | o README e a seção 8 avisam para esperar o `Running on` antes de abrir o endereço |
 
-Se passar, a `v2.0.0-rc1` vira a `v2.0.0`. O resultado também entra no A11 (aceite).
+Como passou, a `v2.0.0-rc1` virou a `v2.0.0`. O resultado também entra no A11 (aceite).
 
 ## 10. Quem sabe o quê
 

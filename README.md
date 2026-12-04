@@ -41,7 +41,7 @@ cp .env.example .env
 python app.py
 ```
 
-Acesse `http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`. Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/retomada.md).
+Acesse `http://127.0.0.1:5000` depois que o terminal mostrar `Running on http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost` (e em `127.0.0.1`, enquanto o sistema ainda não subiu). Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/retomada.md).
 
 ## Usuários de demonstração
 

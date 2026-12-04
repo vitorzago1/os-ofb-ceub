@@ -19,11 +19,11 @@ A planilha do Kit, preenchida, está em [Kit_Artefatos_OS_OFB_2.0.xlsx](Kit_Arte
 
 A data e os marcos eram fixos: apresentação em 07/12 e envio no AVA até 07/12, às 23:59. Por isso eles foram planejados com antecedência: Termo de Abertura, EAP, cronograma com caminho crítico e estimativas com reserva. O trabalho de cada dia é puxado por um quadro Kanban, com limite de itens em andamento. É a abordagem híbrida de Sommerville (2018, seção 23.2): plano para o que é fixo e agilidade no dia a dia. Sprints não cabem em seis dias.
 
-## Situação em 04/12/2026, no fim da tarde
+## Situação em 04/12/2026, à noite
 
-- **Construção na `main`:** F1, F2, F3, os defeitos e a documentação entraram na `main` em 04/12, no fim da tarde, pelos PRs #24, #28, #29 e #35, com o pipeline verde, e saiu a tag `v2.0.0-rc1`. Antes disso, os PRs #30 a #34 tinham sido juntados sem aprovação nas branches da pilha (lição L1), e o grupo passou a usar só a conta do GitHub do Vitor ([A10](A10_mudancas.md), M06).
-- **Burndown:** com os merges, o trabalho na `main` caiu para 12,3 h restantes, abaixo da linha ideal (23,5 h) ([A09](A09_status.md)).
-- **Próximo passo:** o teste de retomada com um colega de outra equipe e a tag `v2.0.0`, no sábado.
+- **Construção na `main`:** F1, F2, F3, os defeitos e a documentação entraram na `main` em 04/12, no fim da tarde, pelos PRs #24, #28, #29 e #35, com o pipeline verde, e saiu a tag `v2.0.0-rc1`. À noite, depois do teste de retomada, saiu a `v2.0.0` ([A10](A10_mudancas.md), M08). Antes disso, os PRs #30 a #34 tinham sido juntados sem aprovação nas branches da pilha (lição L1), e o grupo passou a usar só a conta do GitHub do Vitor ([A10](A10_mudancas.md), M06).
+- **Burndown:** com os merges, o trabalho na `main` caiu para 10,5 h restantes, abaixo da linha ideal (23,5 h) ([A09](A09_status.md)).
+- **Próximo passo:** o vídeo de reserva da demonstração, o ensaio e o envio no AVA. O teste de retomada foi feito pela ferramenta, num clone novo, e não por outra equipe (M08); se der tempo, ele é repetido com um colega.
 
 ## Como estes documentos foram feitos
 

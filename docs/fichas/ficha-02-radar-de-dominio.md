@@ -11,7 +11,7 @@ O que a equipe aprendeu e agora precisa dominar e justificar. Responsável: Feli
 | Projeto e arquitetura | 2 | 3 | Camadas, [ADR-001 a ADR-003](../adr/) e [UML](../diagramas/uml.md). Ação: o Matheus explica a alternativa descartada do ADR-002 sem ler. |
 | Implementação e Git | 1 | 2 | O grupo pediu um fluxo de Git mais simples (M02), houve merges sem aprovação em 03/12 e 04/12 (lição L1), e desde 04/12 só a conta do Vitor mexe no repositório (M06). Ação: cada integrante explica no ensaio o caminho de um PR, seguindo o [GUIA_GIT.md](../../GUIA_GIT.md). |
 | Qualidade e testes | 2 | 3 | 95 testes e 93% de cobertura; testes de caracterização escritos antes da refatoração (PR #28). Ação: o Vitor mostra um teste falhando antes da correção e passando depois. |
-| Ambiente e integração contínua | 2 | 3 | Pipeline em todo push e PR; ambiente reproduzível (D01 e D07). Ação: teste de retomada com um colega de outra equipe ([retomada](../retomada.md)). |
+| Ambiente e integração contínua | 2 | 3 | Pipeline em todo push e PR; ambiente reproduzível (D01 e D07). Teste de retomada em 04/12, feito pela ferramenta num clone novo ([retomada](../retomada.md), M08). Ação: repetir com um colega de outra equipe, se der tempo. |
 
 ## Respostas
 
