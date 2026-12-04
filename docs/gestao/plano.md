@@ -55,27 +55,27 @@ Decomposta por entregas, pela regra dos 100%: todo o trabalho do grupo está aqu
 
 ## A04 Cronograma
 
-Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real foi conferida no GitHub em 04/12/2026, à tarde; "Em revisão" quer dizer PR aberto com o pipeline verde, esperando aprovação.
+Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real foi conferida no GitHub em 04/12/2026, no fim da tarde; "Em revisão" quer dizer PR aberto com o pipeline verde, esperando o merge.
 
 | ID | Atividade | EAP | Depende de | Responsável | Início | Dias | Fim | Status | Situação real |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | Repositório, linha de base v1.0.0 e 22 issues | 4.4 | — | Vitor | 01/12 | 1 | 01/12 | Concluída | 01/12 |
 | B | PR 0: ambiente, testes isolados e pipeline (#23) | 4.1, 4.2 | A | Vitor | 02/12 | 1 | 02/12 | Concluída | aberto em 01/12; na main em 03/12 |
-| C | BPMN antes e depois | 2.1 | — | Gabriel | 01/12 | 2 | 02/12 | Em revisão | PR #33, 04/12 |
+| C | BPMN antes e depois | 2.1 | — | Gabriel | 01/12 | 2 | 02/12 | Concluída | PR #33; na main em 04/12, pelo PR #35 |
 | D | Histórias com critérios e MoSCoW | 2.2 | C | Gabriel | 02/12 | 1 | 02/12 | Concluída | issues #25 a #27, 04/12 |
-| E | Plano A01 a A08 e Fichas 1, 2 e 9 | 1.1 | — | Felipe | 01/12 | 2 | 02/12 | Em revisão | rascunho no doc da proposta em 01/12; Kit no PR #34, 04/12 |
-| F | Testes de caracterização e regras em camadas (#28) | 3.1 | B | Matheus | 02/12 | 1 | 02/12 | Em revisão | PR #28, 04/12 |
-| G | UML, modelo de dados e protótipo | 2.3 | D | Gabriel | 02/12 | 2 | 03/12 | Em revisão | PR #33, 04/12, depois dos PRs de feature (L5) |
-| H | F1 Saldo e vigência e defeitos D04, D05, D06 e D13 (#29) | 3.2, 3.5 | F | Matheus | 03/12 | 1 | 03/12 | Em revisão | PR #29, 04/12 |
-| I | F2 Minhas pendências e D08 em parte (#30) | 3.3 | H | Matheus | 04/12 | 1 | 04/12 | Em revisão | PR #30, 04/12 |
-| J | F3 Alerta de atraso, dados da demo e D18 (#31) | 3.4 | H | Matheus | 04/12 | 1 | 04/12 | Em revisão | PR #31, 04/12 |
-| K | Defeitos de tela (D11, D12, D14, D16) e /health (#32) | 3.5 | J | Vitor | 04/12 | 1 | 04/12 | Em revisão | PR #32, 04/12 |
-| L | ADRs, rastreabilidade, README, retomada e Fichas 3 a 8 (#33) | 2.4, 5.1, 5.2 | H | Gabriel, Matheus e Vitor | 03/12 | 2 | 04/12 | Em revisão | PR #33, 04/12 |
-| M | Merge na main e tag v2.0.0-rc1 | 5.3 | I, J, K, L | Vitor | 04/12 | 1 | 04/12 | A fazer | espera as aprovações dos PRs |
+| E | Plano A01 a A08 e Fichas 1, 2 e 9 | 1.1 | — | Felipe | 01/12 | 2 | 02/12 | Concluída | rascunho no doc da proposta em 01/12; Kit no PR #34; na main em 04/12, pelo PR #35 |
+| F | Testes de caracterização e regras em camadas (#28) | 3.1 | B | Matheus | 02/12 | 1 | 02/12 | Concluída | PR #28; na main em 04/12 |
+| G | UML, modelo de dados e protótipo | 2.3 | D | Gabriel | 02/12 | 2 | 03/12 | Concluída | PR #33, depois dos PRs de feature (L5); na main em 04/12, pelo PR #35 |
+| H | F1 Saldo e vigência e defeitos D04, D05, D06 e D13 (#29) | 3.2, 3.5 | F | Matheus | 03/12 | 1 | 03/12 | Concluída | PR #29; na main em 04/12 |
+| I | F2 Minhas pendências e D08 em parte (#30) | 3.3 | H | Matheus | 04/12 | 1 | 04/12 | Concluída | PR #30; na main em 04/12, pelo PR #29 |
+| J | F3 Alerta de atraso, dados da demo e D18 (#31) | 3.4 | H | Matheus | 04/12 | 1 | 04/12 | Concluída | PR #31; na main em 04/12, pelo PR #29 |
+| K | Defeitos de tela (D11, D12, D14, D16) e /health (#32) | 3.5 | J | Vitor | 04/12 | 1 | 04/12 | Concluída | PR #32; na main em 04/12, pelo PR #29 |
+| L | ADRs, rastreabilidade, README, retomada e Fichas 3 a 8 (#33) | 2.4, 5.1, 5.2 | H | Gabriel, Matheus e Vitor | 03/12 | 2 | 04/12 | Concluída | PR #33; na main em 04/12, pelo PR #35 |
+| M | Merge na main e tag v2.0.0-rc1 | 5.3 | I, J, K, L | Vitor | 04/12 | 1 | 04/12 | Concluída | merges e tag em 04/12, no fim da tarde (M06) |
 | N | Teste de retomada com outra equipe | 5.4 | M | Gabriel | 05/12 | 1 | 05/12 | A fazer | — |
 | O | Vídeo de reserva da demonstração | 6.1 | M | Matheus | 05/12 | 1 | 05/12 | A fazer | — |
 | P | Release v2.0.0 e notas de versão | 5.3 | N | Vitor | 05/12 | 1 | 05/12 | A fazer | — |
-| Q | Slides, A09 a A12 e Ficha 10 | 1.2, 1.3, 6.1 | M | Felipe | 05/12 | 1 | 05/12 | Em andamento | slides prontos em 04/12; A09 a A12 no PR #34 |
+| Q | Slides, A09 a A12 e Ficha 10 | 1.2, 1.3, 6.1 | M | Felipe | 05/12 | 1 | 05/12 | Em andamento | slides prontos em 04/12; A09 a A12 na main em 04/12 |
 | R | Ensaio com o banco de perguntas | 6.2 | P, Q | Todos | 06/12 | 1 | 06/12 | A fazer | — |
 | S | Envio no AVA | 6.3 | R | Felipe | 06/12 | 1 | 06/12 | A fazer | — |
 | T | Defesa final (marco) | 6 | R, S | Todos | 07/12 | 1 | 07/12 | A fazer | — |
@@ -159,9 +159,9 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 | R9 | Código concentrado e PRs mexendo no mesmo app.py → conflitos de merge → atraso | Projeto · Pessoas | 2 × 3 = 6 | Alto | Minimizar: Um PR por vez em app.py, rebase depois de cada merge e revisão de cada PR | Felipe | PR aberto há mais de meio dia ou conflito de merge |
 | R10 | Oito PRs esperando revisão ao mesmo tempo → merges e tag rc1 atrasam → pouco tempo para o teste de retomada | Projeto · Pessoas | 2 × 3 = 6 | Alto | Minimizar: Pedir a revisão no GitHub e no chat do grupo, com o passo a passo de aprovação do GUIA_GIT.md, e juntar na ordem logo depois de cada aprovação | Felipe | PR sem aprovação no sábado, às 10h |
 
-**Situação em 04/12/2026, à tarde:**
+**Situação em 04/12/2026, no fim da tarde:**
 
-- **R1:** Indicador disparou: o feito está acima da linha ideal desde 01/12 (A09). Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
+- **R1:** Indicador disparou de 01/12 a 03/12: o feito ficou acima da linha ideal (A09). Em 04/12, com os merges, voltou para baixo dela. Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
 - **R2:** Plano B pronto em 04/12: slide 23 com 7 capturas da demonstração. Vídeo no sábado.
 - **R3:** Em monitoramento. A execução pela ferramenta de IA (A10, M03 e M05) reduziu a dependência de cada pessoa.
 - **R4:** Mitigado no PR 0 (#23, 03/12): .python-version, versões fixadas e testes em banco de memória (D01, D02 e D07).
@@ -169,8 +169,8 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 - **R6:** Mitigado: testes de caracterização no PR #28, antes da refatoração, verdes antes e depois (L4).
 - **R7:** Probabilidade subiu de 2 para 3 em 04/12: quase todo o trabalho foi executado com a ferramenta de IA (A10, M03 e M05), então cada um precisa estudar a frente que defende.
 - **R8:** Encerrado: o professor aceitou a equipe de 4.
-- **R9:** Sem conflito: os PRs #28 a #33 foram abertos em pilha, cada um sobre o anterior. O indicador de PR aberto há mais de meio dia disparou em 04/12 (R10).
-- **R10:** Novo em 04/12: PRs #24 e #28 a #33 abertos, nenhum aprovado até a tarde; o #34 foi juntado sem aprovação na branch do #33 (L1).
+- **R9:** Sem conflito: os PRs #28 a #33 foram abertos em pilha, cada um sobre o anterior. O indicador de PR aberto há mais de meio dia disparou em 04/12 (R10). Os merges fora de ordem de 04/12 deixaram a documentação fora da pilha; ela voltou pelo PR #35, sem conflito.
+- **R10:** Disparou em 04/12: nenhum PR aprovado até a tarde, e os PRs #30 a #34 foram juntados sem aprovação nas branches da pilha (L1). Encerrado no mesmo dia com a M06: o Vitor juntou tudo na main no fim da tarde.
 
 ## A08 Comunicação
 
@@ -179,7 +179,7 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 | Status do projeto (A09) | Professor e grupo | A cada iteração | docs/gestao no GitHub | Felipe |
 | Riscos altos | Grupo | Imediata | Chat do grupo | Dono do risco |
 | Reunião curta da equipe | Grupo | Diária, 15 min | Presencial ou chamada | Felipe |
-| Pedido de revisão de PR | Revisor do PR | A cada PR | GitHub (Reviewers) e chat do grupo | Autor do PR |
+| Aviso de PR juntado na main | Grupo | A cada merge | Chat do grupo, com o link do PR | Vitor |
 | Mudanças de escopo (A10) | Grupo e professor | Quando houver | docs/gestao e chat do grupo | Felipe |
 | Notas de versão | Professor e avaliadores | A cada release (rc1 e 2.0.0) | GitHub Releases e CHANGELOG.md | Vitor |
 | Roteiro e colas da apresentação | Grupo | Até dom 06 | Doc compartilhado do roteiro | Felipe |

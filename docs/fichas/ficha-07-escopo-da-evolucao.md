@@ -22,6 +22,6 @@ Um incremento pequeno, testável e sustentável: a Release 2.0 "Saldo, prazos e 
 
 **Risco técnico principal:** quebrar a esteira de fiscalização, que já funcionava, ao tirar as regras do `app.py`. A defesa foi escrever os testes de caracterização antes de mexer, no mesmo PR (#28), e manter um PR por vez mexendo no `app.py`.
 
-**Definição de pronto da evolução:** o código entrou por um PR aprovado por outro integrante; os testes da mudança levam o código da regra ou do defeito no nome e passam no pipeline; a suíte que já existia continua verde; a documentação (README, rastreabilidade) foi atualizada no mesmo PR.
+**Definição de pronto da evolução:** o código entrou na `main` por um PR com o pipeline verde (até 04/12, também com a aprovação de outro integrante; ver [A10](../gestao/A10_mudancas.md), M06); os testes da mudança levam o código da regra ou do defeito no nome e passam no pipeline; a suíte que já existia continua verde; a documentação (README, rastreabilidade) foi atualizada no mesmo PR.
 
 Referência: SOMMERVILLE (2018), cap. 4 (gestão e priorização de requisitos) e cap. 9 (evolução de software).

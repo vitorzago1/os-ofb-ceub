@@ -74,7 +74,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo combinado do grupo, a main só recebe código por pull request aprovado por outro integrante (ver [GUIA_GIT.md](../GUIA_GIT.md)).
+O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo combinado do grupo, a main só recebe código por pull request com o pipeline verde (ver [GUIA_GIT.md](../GUIA_GIT.md)).
 
 ## 7. Rollback e recuperação
 

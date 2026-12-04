@@ -15,7 +15,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 - Rota `/health`, que confere o sistema e o banco e mostra a versão (PR #32).
 - Testes de caracterização da esteira, escritos antes da refatoração (PR #28). Total de 95 testes, com cobertura de 93%.
 - Documentação: roteiro de retomada, ADR-001 a ADR-003, diagramas, matriz de rastreabilidade, planilha de testes e fichas do Caderno.
-- Plano de gestão em `docs/gestao`: Kit A01 a A12 preenchido (planilha e texto), burndown do A09 e lições L1 a L5; fichas 1, 2, 9 e 10 (PR #34).
+- Plano de gestão em `docs/gestao`: Kit A01 a A12 preenchido (planilha e texto), burndown do A09 e lições L1 a L5; fichas 1, 2, 9 e 10 (PR #34, na `main` pelo PR #35).
 - `GUIA_GIT.md` com o fluxo de trabalho do grupo (PR #24).
 - Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), a cada push e pull request (PR #23).
 - `.python-version`, `.gitignore`, `.env.example`, `requirements-dev.txt` e `pyproject.toml` (PR #23).
@@ -26,6 +26,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 - Status, papéis e ações aparecem por extenso nas telas, e o filtro de status segue a ordem da esteira (PR #32).
 - O pipeline roda só a instalação, os testes e a cobertura; o ruff continua disponível para uso local (PR #24).
 - Modelo de pull request reduzido a três linhas (PR #24).
+- O grupo passou a usar só a conta do GitHub do Vitor: o merge na `main` acontece com o pipeline verde, sem a aprovação de outro integrante (A10, M06). `GUIA_GIT.md` e modelo de pull request atualizados (PR #35).
 - Código formatado com o ruff, sem mudar comportamento (PR #23).
 - `requirements.txt` com todas as versões fixadas, inclusive as indiretas, e sem as ferramentas de teste; SQLAlchemy na linha 2.0, a suportada pelo Flask-SQLAlchemy 3.1 (PR #23).
 - `config.py` lê o arquivo `.env` com o python-dotenv (PR #23).

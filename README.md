@@ -151,7 +151,7 @@ os-ofb-ceub/
 | [docs/testes.md](docs/testes.md) | estratégia e planilha de casos de teste |
 | [docs/fichas/](docs/fichas/) | fichas do Caderno de Dinâmicas |
 | [CHANGELOG.md](CHANGELOG.md) | o que mudou em cada versão |
-| [GUIA_GIT.md](GUIA_GIT.md) | como o grupo usa branch, commit, pull request e aprovação |
+| [GUIA_GIT.md](GUIA_GIT.md) | como o grupo usa branch, commit, pull request e pipeline |
 
 ## Limitações conhecidas
 
@@ -165,7 +165,7 @@ os-ofb-ceub/
 
 ## Como contribuir
 
-Veja o [GUIA_GIT.md](GUIA_GIT.md): o passo a passo de branch, commit, pull request e aprovação que o grupo usa.
+Veja o [GUIA_GIT.md](GUIA_GIT.md): o passo a passo de branch, commit, pull request e pipeline que o grupo usa.
 
 ## Uso de inteligência artificial
 
@@ -173,8 +173,8 @@ O plano de ensino da disciplina lista ferramentas de programação assistida por
 
 - **Ferramenta:** Claude Code (Anthropic), um assistente que lê o repositório, roda comandos e propõe mudanças no código.
 - **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; o Kit de gestão (A01 a A12), o burndown e as fichas do Caderno, a partir do plano de 01/12; configuração do repositório e do pipeline.
-- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Cada pull request é aprovado por outro integrante, e os testes rodam no pipeline antes do merge; as exceções, o PR #23 (juntado na `main` antes da aprovação) e o PR #34 (juntado sem aprovação na branch do PR #33), estão na lição L1 ([A12](docs/gestao/A12_licoes.md)). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
-- **Responsabilidade:** cada integrante revisou e responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
+- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/gestao/A12_licoes.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/gestao/A10_mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
+- **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
 
 ## Ver o banco com o DB Browser for SQLite
 

@@ -19,11 +19,11 @@ A planilha do Kit, preenchida, está em [Kit_Artefatos_OS_OFB_2.0.xlsx](Kit_Arte
 
 A data e os marcos eram fixos: apresentação em 07/12 e envio no AVA até 07/12, às 23:59. Por isso eles foram planejados com antecedência: Termo de Abertura, EAP, cronograma com caminho crítico e estimativas com reserva. O trabalho de cada dia é puxado por um quadro Kanban, com limite de itens em andamento. É a abordagem híbrida de Sommerville (2018, seção 23.2): plano para o que é fixo e agilidade no dia a dia. Sprints não cabem em seis dias.
 
-## Situação em 04/12/2026, à tarde
+## Situação em 04/12/2026, no fim da tarde
 
-- **Construção feita, esperando aprovação:** F1, F2, F3, os defeitos e a documentação estão em pull requests com o pipeline verde (#24 e #28 a #33). Nenhum foi aprovado ainda. O #34 (este plano e as fichas) foi juntado sem aprovação na branch do #33 e é revisado junto com ele (lição L1).
-- **Burndown:** o trabalho pronto para revisão caiu para 12,3 h restantes, abaixo da linha ideal; o trabalho na `main` está em 62,7 h, acima dela. A diferença é a fila de aprovação ([A09](A09_status.md)).
-- **Maior risco agora:** R10, a fila de aprovação. Sem os merges não sai a tag `v2.0.0-rc1`, e sem ela não há teste de retomada no sábado.
+- **Construção na `main`:** F1, F2, F3, os defeitos e a documentação entraram na `main` em 04/12, no fim da tarde, pelos PRs #24, #28, #29 e #35, com o pipeline verde, e saiu a tag `v2.0.0-rc1`. Antes disso, os PRs #30 a #34 tinham sido juntados sem aprovação nas branches da pilha (lição L1), e o grupo passou a usar só a conta do GitHub do Vitor ([A10](A10_mudancas.md), M06).
+- **Burndown:** com os merges, o trabalho na `main` caiu para 12,3 h restantes, abaixo da linha ideal (23,5 h) ([A09](A09_status.md)).
+- **Próximo passo:** o teste de retomada com um colega de outra equipe e a tag `v2.0.0`, no sábado.
 
 ## Como estes documentos foram feitos
 
