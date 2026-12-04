@@ -2,6 +2,8 @@
 
 O jeito de trabalhar é um só: cada tarefa ganha uma branch, você commita nela, abre um pull request (PR), um colega aprova e **você mesmo** faz o merge.
 
+**Vai só aprovar o PR de um colega?** Vá direto para [Como aprovar o PR de um colega](#como-aprovar-o-pr-de-um-colega). Quem revisa só aprova: nunca clica em **Merge pull request**.
+
 ## Uma vez só: preparar a máquina
 
 ```bash
@@ -29,7 +31,7 @@ git config --global user.email "email-da-sua-conta-do-github@exemplo.com"
 | 5 | Salvar a mudança num commit | `git add .` e depois `git commit -m "feat: mostra alerta de atraso na lista"` |
 | 6 | Mandar para o GitHub | `git push -u origin seunome/o-que-vai-fazer` |
 | 7 | Abrir o PR | no site do repositório, botão verde **Compare & pull request** e depois **Create pull request**. Preencha as 3 linhas do modelo. |
-| 8 | Esperar a aprovação e fazer o merge | quando aparecer "*fulano* approved these changes", clique em **Merge pull request** e depois em **Confirm merge** |
+| 8 | Esperar a aprovação e fazer o merge (só o autor do PR) | quando aparecer "*fulano* approved these changes", clique em **Merge pull request** e depois em **Confirm merge** |
 
 Na mensagem do commit, comece com `feat:` quando for algo novo e com `fix:` quando for correção. Pode fazer quantos commits quiser na mesma branch: repita os passos 5 e 6.
 

@@ -5,7 +5,7 @@ Responsabilidades, marcos e defesa individual das escolhas. Responsável: Felipe
 | Integrante | Responsabilidade principal | Responsabilidade de apoio | Evidência de contribuição |
 | --- | --- | --- | --- |
 | Felipe | Gerente do projeto: Kit A01 a A12, quadro, riscos, status e envio no AVA | Par do Gabriel nos requisitos | Defesa da gestão (slides 1 a 7, 20 e 21) e envio no AVA. Os documentos de gestão foram redigidos com a ferramenta de IA a partir do plano do grupo ([A10](../gestao/A10_mudancas.md), M05). |
-| Gabriel | Processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | Par do Felipe; teste de retomada | Aprovação dos PRs #30 a #34 no GitHub; defesa dos slides 8 a 14; condução do teste de retomada. |
+| Gabriel | Processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | Par do Felipe; teste de retomada | Aprovação dos PRs #30 a #33 no GitHub (o #34 foi juntado por ele sem aprovação e é revisado junto com o #33, lição L1); defesa dos slides 8 a 14; condução do teste de retomada. |
 | Matheus | Desenvolvimento da evolução: F1, F2, F3, camadas e ADRs | Par do Vitor | Merge do PR 0 (#23); aprovação dos PRs #24, #28 e #29; demonstração (slides 15 a 17). |
 | Vitor | Qualidade, ambiente e release: pipeline, testes, issues, tags e roteiro de retomada | Par do Matheus | Diagnóstico do D01 no Ciclo 1 (03/11); execução das mudanças com a ferramenta de IA, pela conta dele ([A10](../gestao/A10_mudancas.md), M03); slides 18 e 19. |
 
@@ -24,6 +24,6 @@ Todos os commits estão na conta do Vitor, porque o grupo decidiu executar as mu
 
 **Como as decisões serão registradas:** decisões de arquitetura em ADRs ([docs/adr](../adr/)); mudanças de escopo ou de processo no [A10](../gestao/A10_mudancas.md); cada mudança de código num pull request, com descrição e a aprovação de outro integrante; lições no [A12](../gestao/A12_licoes.md), no dia em que acontecem.
 
-**Como atrasos e riscos serão tratados:** cada risco do [A07](../gestao/plano.md#a07-riscos) tem dono e indicador. Quando um indicador dispara, o dono avisa no chat do grupo no mesmo dia. Um atraso no caminho crítico consome a folga do A05 (38% sobre a estimativa); quando ela acaba, corta-se escopo pela linha de corte, nunca a data (R1). Exemplo real: em 04/12 os PRs ficaram esperando aprovação, e o risco R10 marcou o limite para sábado, às 10h.
+**Como atrasos e riscos serão tratados:** cada risco do [A07](../gestao/plano.md#a07-riscos) tem dono e indicador. Quando um indicador dispara, o dono avisa no chat do grupo no mesmo dia. Um atraso no caminho crítico consome a reserva do A05 (38% sobre a estimativa); quando ela acaba, corta-se escopo pela linha de corte, nunca a data (R1). Exemplo real: em 04/12 os PRs ficaram esperando aprovação, e o risco R10 marcou o limite para sábado, às 10h.
 
 Referência: SOMMERVILLE (2018), cap. 22 (gerenciamento de projetos) e cap. 23 (planejamento de projeto).

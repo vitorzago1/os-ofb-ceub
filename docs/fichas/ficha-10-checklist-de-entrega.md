@@ -44,7 +44,7 @@ Antes do envio: o repositório é privado, então o professor precisa receber ac
 
 ## Próxima ação
 
-**Próxima ação da equipe:** aprovar e juntar os PRs na ordem (#24 e #28 a #34), gerar a tag `v2.0.0-rc1` e fazer o teste de retomada com um colega de outra equipe.
+**Próxima ação da equipe:** aprovar e juntar os PRs na ordem (#24 e #28 a #33; o #34 já está dentro do #33), gerar a tag `v2.0.0-rc1` e fazer o teste de retomada com um colega de outra equipe.
 
 **Responsável:** Felipe acompanha; Matheus e Gabriel aprovam; Vitor faz os merges e a tag; Gabriel organiza a retomada.
 

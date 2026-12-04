@@ -21,7 +21,7 @@ A data e os marcos eram fixos: apresentação em 07/12 e envio no AVA até 07/12
 
 ## Situação em 04/12/2026, à tarde
 
-- **Construção feita, esperando aprovação:** F1, F2, F3, os defeitos e a documentação estão em pull requests com o pipeline verde (#24 e #28 a #34). Nenhum foi aprovado ainda.
+- **Construção feita, esperando aprovação:** F1, F2, F3, os defeitos e a documentação estão em pull requests com o pipeline verde (#24 e #28 a #33). Nenhum foi aprovado ainda. O #34 (este plano e as fichas) foi juntado sem aprovação na branch do #33 e é revisado junto com ele (lição L1).
 - **Burndown:** o trabalho pronto para revisão caiu para 12,3 h restantes, abaixo da linha ideal; o trabalho na `main` está em 62,7 h, acima dela. A diferença é a fila de aprovação ([A09](A09_status.md)).
 - **Maior risco agora:** R10, a fila de aprovação. Sem os merges não sai a tag `v2.0.0-rc1`, e sem ela não há teste de retomada no sábado.
 

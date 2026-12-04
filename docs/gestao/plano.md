@@ -110,7 +110,7 @@ PERT de três pontos, em horas de trabalho: E = (O + 4M + P) ÷ 6, e desvio-padr
 | Reuniões diárias, 4 pessoas × 15 min × 6 dias | 6 | 6 | 6 | 6,0 | 0,00 | 7,8 | Contínua: fora do burndown |
 | **Total** |  |  |  | **79,6** |  | **103,8** |  |
 
-**Capacidade e reserva.** 4 pessoas × 5 h por dia × 5,5 dias = 110 h. A estimativa é de 79,6 h e, com a contingência de 30%, de 103,5 h, que ainda cabe na capacidade. A folga de 30,4 h é 38% da estimativa, dentro da faixa de 30% a 50% de Sommerville (2018, p. 640).
+**Capacidade e reserva.** 4 pessoas × 5 h por dia × 5,5 dias = 110 h. A estimativa é de 79,6 h e, com a contingência de 30%, de 103,5 h, que ainda cabe na capacidade. A reserva de 30,4 h é 38% da estimativa, dentro da faixa de 30% a 50% de Sommerville (2018, p. 640).
 
 **Cone da incerteza.** O grupo estimou entre os requisitos e o projeto. Pela Fig. 23.9, a faixa realista ia de 0,67 a 1,5 vez a estimativa: de 53 h a 119 h. Por isso existe a linha de corte.
 
@@ -161,7 +161,7 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 
 **Situação em 04/12/2026, à tarde:**
 
-- **R1:** Indicador disparou: o feito está acima da linha ideal desde 02/12 (A09). Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
+- **R1:** Indicador disparou: o feito está acima da linha ideal desde 01/12 (A09). Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
 - **R2:** Plano B pronto em 04/12: slide 23 com 7 capturas da demonstração. Vídeo no sábado.
 - **R3:** Em monitoramento. A execução pela ferramenta de IA (A10, M03 e M05) reduziu a dependência de cada pessoa.
 - **R4:** Mitigado no PR 0 (#23, 03/12): .python-version, versões fixadas e testes em banco de memória (D01, D02 e D07).
@@ -170,7 +170,7 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 - **R7:** Probabilidade subiu de 2 para 3 em 04/12: quase todo o trabalho foi executado com a ferramenta de IA (A10, M03 e M05), então cada um precisa estudar a frente que defende.
 - **R8:** Encerrado: o professor aceitou a equipe de 4.
 - **R9:** Sem conflito: os PRs #28 a #33 foram abertos em pilha, cada um sobre o anterior. O indicador de PR aberto há mais de meio dia disparou em 04/12 (R10).
-- **R10:** Novo em 04/12: PRs #24 e #28 a #34 abertos, nenhum aprovado até a tarde.
+- **R10:** Novo em 04/12: PRs #24 e #28 a #33 abertos, nenhum aprovado até a tarde; o #34 foi juntado sem aprovação na branch do #33 (L1).
 
 ## A08 Comunicação
 
