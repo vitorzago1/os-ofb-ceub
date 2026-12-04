@@ -1,0 +1,16 @@
+# Fichas do Caderno de Dinâmicas
+
+Onde está cada uma das 10 fichas e quem responde por ela.
+
+| Ficha | Tema | Onde está | Responsável |
+| --- | --- | --- | --- |
+| 1 | A jornada completa do Ciclo 1 | a cargo do Felipe, com as entregas reais de cada integrante | Felipe |
+| 2 | Radar de domínio técnico (um por integrante) | a cargo do Felipe | Felipe |
+| 3 | Matriz de rastreabilidade requisito-teste | [../rastreabilidade.md](../rastreabilidade.md) | Gabriel |
+| 4 | Clínica de sustentação | [ficha-04-clinica-de-sustentacao.md](ficha-04-clinica-de-sustentacao.md) | Vitor |
+| 5 | Leitura orientada por decisão | [ficha-05-leitura-orientada.md](ficha-05-leitura-orientada.md) | Gabriel |
+| 6 | Registro de decisão de arquitetura (ADR) | [../adr/](../adr/): ADR-001, ADR-002 e ADR-003 | Matheus |
+| 7 | Escopo da evolução no Ciclo 2 | [ficha-07-escopo-da-evolucao.md](ficha-07-escopo-da-evolucao.md) | Gabriel |
+| 8 | Prontidão para release | [ficha-08-prontidao-para-release.md](ficha-08-prontidao-para-release.md) | Vitor |
+| 9 | Acordo de equipe e plano de iterações | a cargo do Felipe | Felipe |
+| 10 | Checklist de entrega | a cargo do Felipe | Felipe |
