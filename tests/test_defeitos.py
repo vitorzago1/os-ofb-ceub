@@ -126,6 +126,35 @@ def test_d11_trilha_da_ordem_mostra_o_horario_de_brasilia(logar, criar_ordem):
     assert "05/12/2026 02:30" not in pagina
 
 
+# Achado ao preparar a demonstração: o seed grava as etapas quase no mesmo instante,
+# e a trilha precisa continuar na ordem em que elas foram registradas.
+def test_trilha_fica_em_ordem_quando_duas_etapas_tem_a_mesma_hora(logar, criar_ordem):
+    ordem = criar_ordem()
+    mesma_hora = datetime(2026, 12, 4, 12, 0, tzinfo=timezone.utc)
+    with app.app_context():
+        gestor = User.query.filter_by(username="gestor").one()
+        for acao, destino in [
+            ("emitir", "emitida"),
+            ("entregar", "recebimento_provisorio"),
+            ("receber_provisorio", "avaliacao_qualidade"),
+        ]:
+            db.session.add(
+                WorkflowEvent(
+                    order_id=ordem,
+                    action=acao,
+                    to_status=destino,
+                    actor_id=gestor.id,
+                    created_at=mesma_hora,
+                )
+            )
+        db.session.commit()
+    pagina = logar("gestor").get(f"/orders/{ordem}").get_data(as_text=True)
+    mais_nova = pagina.index("<strong>Recebimento provisório</strong>")
+    do_meio = pagina.index("<strong>Objeto entregue</strong>")
+    mais_antiga = pagina.index("<strong>OS/OFB emitida</strong>")
+    assert mais_nova < do_meio < mais_antiga
+
+
 # D12 (issue #12): status por extenso nas telas e CSV que o Excel em português abre em colunas.
 def test_d12_todo_status_papel_e_acao_tem_nome_por_extenso():
     assert set(ROTULOS_STATUS) == set(TRANSITIONS) | {"paga"}
