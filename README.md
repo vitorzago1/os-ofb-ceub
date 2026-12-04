@@ -41,16 +41,18 @@ Acesse `http://127.0.0.1:5000`. Na primeira execução, o `python app.py` cria o
 
 O `config.py` lê essas variáveis do arquivo `.env`. Use o `.env.example` como modelo.
 
-## Testes e qualidade
+## Testes
 
 ```bash
 pip install -r requirements-dev.txt
 pytest --cov
-ruff check .
-ruff format --check .
 ```
 
-Os testes usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. O GitHub Actions roda os mesmos comandos a cada push e a cada pull request (`.github/workflows/testes.yml`).
+Os testes usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. O GitHub Actions roda os testes a cada push e a cada pull request (`.github/workflows/testes.yml`).
+
+## Como contribuir
+
+Veja o [GUIA_GIT.md](GUIA_GIT.md): o passo a passo de branch, commit, pull request e aprovação que o grupo usa.
 
 ## Ver o banco com o DB Browser for SQLite
 

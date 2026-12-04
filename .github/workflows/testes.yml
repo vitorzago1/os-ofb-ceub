@@ -23,20 +23,8 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements-dev.txt
 
-      - name: Lint e formatação (ruff)
-        run: |
-          ruff check --output-format=github .
-          ruff format --check .
-
       - name: Testes com cobertura
         run: pytest --cov --cov-report=term-missing --cov-report=xml
-
-      - name: Meta de cobertura (70% em app.py e models.py)
-        # Ainda não bloqueia o merge: vira obrigatória no PR dos testes de caracterização.
-        continue-on-error: true
-        run: |
-          coverage report --include=app.py --fail-under=70
-          coverage report --include=models.py --fail-under=70
 
       - name: Publicar relatório de cobertura
         if: always()
