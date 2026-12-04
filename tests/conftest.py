@@ -81,7 +81,9 @@ def contrato():
 def criar_ordem(contrato):
     """Devolve uma função que grava uma OS direto no banco, no status pedido."""
 
-    def _criar(status="emitida", valor="1000.00", prazo_em_dias=10, contrato_id=None):
+    def _criar(
+        status="emitida", valor="1000.00", prazo_em_dias=10, contrato_id=None, sem_prazo=False
+    ):
         with app.app_context():
             gestor = User.query.filter_by(username="gestor").one()
             numero = f"OS-T{ServiceOrder.query.count() + 1:03d}"
@@ -92,7 +94,7 @@ def criar_ordem(contrato):
                 description="Ordem criada pelo teste.",
                 value=Decimal(valor),
                 status=status,
-                due_date=hoje_brasilia() + timedelta(days=prazo_em_dias),
+                due_date=None if sem_prazo else hoje_brasilia() + timedelta(days=prazo_em_dias),
                 created_by=gestor.id,
             )
             db.session.add(o)
