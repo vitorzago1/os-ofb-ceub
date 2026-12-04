@@ -74,9 +74,7 @@ def test_fluxo_completo_de_emitida_ate_paga(logar, contrato):
         ("regularidades", "irregular", "fiscaladm", "regularidades"),
     ],
 )
-def test_as_tres_voltas_da_esteira(
-    logar, criar_ordem, status_inicial, acao, usuario, status_final
-):
+def test_as_tres_voltas_da_esteira(logar, criar_ordem, status_inicial, acao, usuario, status_final):
     ordem_id = criar_ordem(status=status_inicial)
     registrar(logar(usuario), ordem_id, acao)
     assert status_da_ordem(ordem_id) == status_final

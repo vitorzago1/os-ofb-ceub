@@ -11,11 +11,14 @@ from flask_wtf.csrf import CSRFProtect
 from sqlalchemy import func, or_
 
 from config import Config
+from dados_demo import criar_dados_demo
 from forms import ContractForm, LoginForm, OrderForm, TransitionForm
 from models import AuditLog, Contract, ServiceOrder, User, WorkflowEvent, db
 from services import (
     brl,
     comprometido,
+    dias_de_atraso,
+    esta_atrasada,
     hoje_brasilia,
     saldo,
     validar_edicao_contrato,
@@ -75,6 +78,12 @@ def contador_de_pendencias():
     if not current_user.is_authenticated:
         return {}
     return {"qtd_pendencias": len(pendencias_do_papel(current_user.role))}
+
+
+@app.context_processor
+def datas_para_as_telas():
+    """F3: as telas recebem a data de hoje (Brasília) e a conta de dias de atraso."""
+    return {"hoje": hoje_brasilia(), "dias_de_atraso": dias_de_atraso}
 
 
 def numero_em_uso(modelo, numero, ignorar_id=None):
@@ -151,7 +160,13 @@ def dashboard():
     }
     total = db.session.query(func.coalesce(func.sum(ServiceOrder.value), 0)).scalar()
     latest = ServiceOrder.query.order_by(ServiceOrder.updated_at.desc()).limit(8).all()
-    return render_template("dashboard.html", stats=stats, total=total, latest=latest)
+    hoje = hoje_brasilia()
+    atrasadas = sum(
+        1 for o in ServiceOrder.query.filter_by(status="emitida") if esta_atrasada(o, hoje)
+    )
+    return render_template(
+        "dashboard.html", stats=stats, total=total, latest=latest, atrasadas=atrasadas
+    )
 
 
 @app.route("/contracts")
@@ -216,12 +231,18 @@ def orders():
         )
     if status:
         q = q.filter_by(status=status)
+    items = q.order_by(ServiceOrder.updated_at.desc()).all()
+    so_atrasadas = request.args.get("atrasadas") == "1"
+    if so_atrasadas:  # F3: filtro "Só atrasadas"
+        hoje = hoje_brasilia()
+        items = [o for o in items if esta_atrasada(o, hoje)]
     return render_template(
         "orders.html",
-        items=q.order_by(ServiceOrder.updated_at.desc()).all(),
+        items=items,
         term=term,
         status=status,
         statuses=TODOS_OS_STATUS,
+        so_atrasadas=so_atrasadas,
     )
 
 
@@ -230,7 +251,9 @@ def orders():
 def pendencias():
     """F2: Minhas pendências. Para o admin, que pode agir em tudo, vira "Todas em aberto"."""
     ordens = pendencias_do_papel(current_user.role)
-    ordens.sort(key=lambda o: (o.due_date is None, o.due_date))
+    hoje = hoje_brasilia()
+    # As atrasadas vêm primeiro (F3); depois, a do prazo mais próximo.
+    ordens.sort(key=lambda o: (not esta_atrasada(o, hoje), o.due_date is None, o.due_date))
     linhas = [(o, acoes_permitidas(o.status, current_user.role)) for o in ordens]
     titulo = "Todas em aberto" if current_user.role == "admin" else "Minhas pendências"
     return render_template("pendencias.html", linhas=linhas, titulo=titulo)
@@ -290,7 +313,9 @@ def order_new():
 def order_detail(id):
     x = db.get_or_404(ServiceOrder, id)
     f = TransitionForm()
-    choices = [(codigo, rotulo) for codigo, rotulo, _ in acoes_permitidas(x.status, current_user.role)]
+    choices = [
+        (codigo, rotulo) for codigo, rotulo, _ in acoes_permitidas(x.status, current_user.role)
+    ]
     f.action.choices = choices
     return render_template("order_detail.html", o=x, form=f, choices=choices)
 
@@ -398,7 +423,8 @@ def e429(e):
     ), 429
 
 
-def seed():
+def seed(demo=False):
+    """Cria as tabelas e os usuários. Com demo=True, cria também o cenário da apresentação."""
     db.create_all()
     if not User.query.first():
         for name, user, email, role, pwd in [
@@ -436,12 +462,14 @@ def seed():
         )
         db.session.add(c)
         db.session.commit()
+    if demo:
+        criar_dados_demo(hoje_brasilia())
 
 
 @app.cli.command("seed")
 def seed_command():
     """Cria as tabelas e os dados de demonstração: flask --app app seed."""
-    seed()
+    seed(demo=True)
     print("Banco pronto: tabelas e dados de demonstração criados.")
 
 
@@ -449,5 +477,5 @@ if __name__ == "__main__":
     # Mantém o roteiro do README: `python app.py` prepara o banco e sobe o sistema.
     # Importar o app (testes, servidor WSGI) não toca mais no banco (D02).
     with app.app_context():
-        seed()
+        seed(demo=True)
     app.run(host="127.0.0.1", port=5000, debug=False)

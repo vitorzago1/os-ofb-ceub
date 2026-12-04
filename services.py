@@ -77,3 +77,16 @@ def validar_edicao_contrato(contrato, novo_total, novo_fim):
             f"({max(prazos):%d/%m/%Y})."
         )
     return erros
+
+
+def esta_atrasada(ordem, hoje):
+    """RN-05: atrasada = prazo vencido e a contratada ainda não entregou (status "emitida").
+
+    Ordem em correção não conta pelo prazo original, porque a contratada já entregou.
+    """
+    return ordem.status == "emitida" and ordem.due_date is not None and hoje > ordem.due_date
+
+
+def dias_de_atraso(ordem, hoje):
+    """Quantos dias a ordem passou do prazo (0 se não está atrasada)."""
+    return (hoje - ordem.due_date).days if esta_atrasada(ordem, hoje) else 0
