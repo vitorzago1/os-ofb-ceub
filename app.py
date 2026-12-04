@@ -40,6 +40,9 @@ ROLES = {
     "fiscal_administrativo",
     "contratada",
 }
+# D08 (parcial): a contratada não vê contratos, relatórios nem o CSV de todos os contratos.
+# O vínculo completo entre usuário e contrato fica para a 3.0.
+PAPEIS_INTERNOS = ROLES - {"contratada"}
 
 
 @login.user_loader
@@ -58,6 +61,20 @@ def roles(*allowed):
         return wrap
 
     return deco
+
+
+def pendencias_do_papel(papel):
+    """F2 (RN-04): ordens em que o papel tem alguma ação agora. Ordem paga nunca entra."""
+    abertas = ServiceOrder.query.filter(ServiceOrder.status != "paga")
+    return [o for o in abertas if acoes_permitidas(o.status, papel)]
+
+
+@app.context_processor
+def contador_de_pendencias():
+    """Deixa o número de pendências disponível no menu de todas as telas."""
+    if not current_user.is_authenticated:
+        return {}
+    return {"qtd_pendencias": len(pendencias_do_papel(current_user.role))}
 
 
 def numero_em_uso(modelo, numero, ignorar_id=None):
@@ -139,6 +156,7 @@ def dashboard():
 
 @app.route("/contracts")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def contracts():
     linhas = [(c, comprometido(c), saldo(c)) for c in Contract.query.order_by(Contract.number)]
     return render_template("contracts.html", linhas=linhas)
@@ -205,6 +223,17 @@ def orders():
         status=status,
         statuses=TODOS_OS_STATUS,
     )
+
+
+@app.route("/pendencias")
+@login_required
+def pendencias():
+    """F2: Minhas pendências. Para o admin, que pode agir em tudo, vira "Todas em aberto"."""
+    ordens = pendencias_do_papel(current_user.role)
+    ordens.sort(key=lambda o: (o.due_date is None, o.due_date))
+    linhas = [(o, acoes_permitidas(o.status, current_user.role)) for o in ordens]
+    titulo = "Todas em aberto" if current_user.role == "admin" else "Minhas pendências"
+    return render_template("pendencias.html", linhas=linhas, titulo=titulo)
 
 
 @app.route("/orders/new", methods=["GET", "POST"])
@@ -299,6 +328,7 @@ def transition(id):
 
 @app.route("/reports")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def reports():
     rows = (
         db.session.query(
@@ -314,6 +344,7 @@ def reports():
 
 @app.route("/reports/orders.csv")
 @login_required
+@roles(*PAPEIS_INTERNOS)
 def report_csv():
     out = io.StringIO()
     w = csv.writer(out)
