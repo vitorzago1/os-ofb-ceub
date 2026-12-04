@@ -8,7 +8,7 @@ from functools import wraps
 from flask import Flask, Response, abort, flash, redirect, render_template, request, url_for
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
 from flask_wtf.csrf import CSRFError, CSRFProtect
-from sqlalchemy import func, or_
+from sqlalchemy import func, or_, text
 
 from config import Config
 from dados_demo import criar_dados_demo
@@ -34,6 +34,8 @@ from workflow import (
     rotulo_papel,
     rotulo_status,
 )
+
+VERSAO = "2.0.0"
 
 app = Flask(__name__)
 app.config.from_object(Config)
@@ -129,6 +131,20 @@ def headers(r):
         "default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:"
     )
     return r
+
+
+@app.route("/health")
+def health():
+    """Verificação de saúde (Fichas 4 e 8): responde se o sistema e o banco estão no ar.
+
+    Não pede login, para um monitor externo poder consultar. Não mostra nenhum dado.
+    """
+    try:
+        db.session.execute(text("SELECT 1"))
+    except Exception:
+        app.logger.exception("Verificação de saúde: o banco não respondeu")
+        return {"status": "erro", "banco": "fora do ar", "versao": VERSAO}, 503
+    return {"status": "ok", "banco": "ok", "versao": VERSAO}
 
 
 @app.route("/login", methods=["GET", "POST"])
