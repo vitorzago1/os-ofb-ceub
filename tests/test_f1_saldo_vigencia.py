@@ -171,3 +171,12 @@ def test_lista_de_contratos_mostra_comprometido_e_saldo(logar, contrato, criar_o
     assert "Comprometido" in pagina and "Saldo" in pagina
     assert "R$ 25.000,50" in pagina
     assert "R$ 74.999,50" in pagina
+
+
+def test_valores_em_reais_no_padrao_brasileiro_em_todas_as_telas(logar, criar_ordem):
+    ordem = criar_ordem(valor="12345.60")
+    navegador = logar("gestor")
+    for endereco in ["/", f"/orders/{ordem}", "/reports"]:
+        pagina = navegador.get(endereco).get_data(as_text=True)
+        assert "R$ 12.345,60" in pagina, endereco
+        assert "12345.60" not in pagina, endereco
