@@ -2,28 +2,56 @@
 
 Formato baseado no Keep a Changelog. As versões seguem o versionamento semântico (SemVer).
 
-## [Não lançado]
+## [2.0.0-rc1] - 2026-12-04
+
+Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.0.0` depois do teste de retomada.
 
 ### Adicionado
 
-- Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), com ruff, testes, cobertura e relatório publicado.
-- Comando `flask --app app seed` para criar o banco e os dados de demonstração.
-- `.python-version`, `.gitignore`, `.env.example`, `requirements-dev.txt` e `pyproject.toml`.
-- Templates de pull request e de defeito.
-- Testes do ambiente (`tests/test_ambiente.py`).
+- **F1 · Saldo e vigência (RN-01, RN-02, RN-03):** a emissão de OS/OFB é bloqueada acima do saldo do contrato ou com prazo fora da vigência, e a edição do contrato não deixa o valor ficar abaixo do comprometido. A lista de contratos mostra Comprometido e Saldo, e o formulário de emissão mostra o saldo de cada contrato (PR #29).
+- **F2 · Minhas pendências (RN-04):** tela `/pendencias` com as ordens que esperam uma ação do papel, ordenadas pela urgência, e o total no menu. Para o admin, "Todas em aberto" (PR #30).
+- **F3 · Alerta de atraso (RN-05):** selo "Atrasada há N dias", contador no painel e filtro "Só atrasadas" (PR #31).
+- Dados de demonstração relativos à data de hoje, criados pelo comando `flask --app app seed` (`dados_demo.py`), e o teste `test_roteiro_demo`, que executa o roteiro da apresentação (PR #31).
+- Rota `/health`, que confere o sistema e o banco e mostra a versão (PR #32).
+- Testes de caracterização da esteira, escritos antes da refatoração (PR #28). Total de 95 testes, com cobertura de 93%.
+- Documentação: roteiro de retomada, ADR-001 a ADR-003, diagramas, matriz de rastreabilidade, planilha de testes e fichas do Caderno.
+- Plano de gestão em `docs/gestao`: Kit A01 a A12 preenchido (planilha e texto), burndown do A09 e lições L1 a L5; fichas 1, 2, 9 e 10 (PR #34, na `main` pelo PR #35).
+- `GUIA_GIT.md` com o fluxo de trabalho do grupo (PR #24).
+- Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), a cada push e pull request (PR #23).
+- `.python-version`, `.gitignore`, `.env.example`, `requirements-dev.txt` e `pyproject.toml` (PR #23).
 
 ### Alterado
 
-- Código formatado com o ruff, sem mudar comportamento.
-- `requirements.txt` com todas as versões fixadas, inclusive as indiretas, e sem as ferramentas de teste.
-- SQLAlchemy fixado na linha 2.0, a suportada pelo Flask-SQLAlchemy 3.1.
-- `config.py` lê o arquivo `.env` com o python-dotenv.
+- Regras de negócio separadas das rotas: `workflow.py` (esteira) e `services.py` (saldo, vigência, atraso), sem mudar o comportamento da esteira (PR #28, ADR-002).
+- Status, papéis e ações aparecem por extenso nas telas, e o filtro de status segue a ordem da esteira (PR #32).
+- O pipeline roda só a instalação, os testes e a cobertura; o ruff continua disponível para uso local (PR #24).
+- Modelo de pull request reduzido a três linhas (PR #24).
+- O grupo passou a usar só a conta do GitHub do Vitor: o merge na `main` acontece com o pipeline verde, sem a aprovação de outro integrante (A10, M06). `GUIA_GIT.md` e modelo de pull request atualizados (PR #35).
+- Código formatado com o ruff, sem mudar comportamento (PR #23).
+- `requirements.txt` com todas as versões fixadas, inclusive as indiretas, e sem as ferramentas de teste; SQLAlchemy na linha 2.0, a suportada pelo Flask-SQLAlchemy 3.1 (PR #23).
+- `config.py` lê o arquivo `.env` com o python-dotenv (PR #23).
 
 ### Corrigido
 
-- D01: o projeto passa a exigir Python 3.12, que tem `scrypt`.
-- D02: o seed não roda mais na importação do `app.py`; os testes usam banco em memória, recriado a cada teste.
-- D07: ambiente reproduzível, com versões fixadas, `.python-version` e `.gitignore`.
+- D01: o projeto passa a exigir Python 3.12, que tem `scrypt` (PR #23).
+- D02: o seed virou o comando `flask --app app seed` e não roda mais na importação do `app.py`; os testes usam banco em memória, recriado a cada teste (PR #23).
+- D03: emissão acima do contrato, com prazo no passado ou em contrato vencido (F1, PR #29).
+- D04: valor com Infinity, NaN, mais de 2 casas ou zero; agora só números finitos com 2 casas, a partir de R$ 0,01 (PR #29).
+- D05: edição de contrato com fim antes do início e espaços no número (PR #29).
+- D06: número repetido de contrato ou de OS/OFB dava erro 500; agora mostra aviso (PR #29).
+- D07: ambiente reproduzível, com versões fixadas, `.python-version` e `.gitignore` (PR #23).
+- D08 (parcial): a contratada não acessa mais Contratos, Relatórios nem o CSV (PR #30).
+- D11: trilha e auditoria mostram a hora de Brasília, não a de UTC (PR #32).
+- D12: valores em reais no padrão brasileiro em todas as telas e CSV com ponto e vírgula, que abre em colunas no Excel (PRs #31 e #32).
+- D13: evidência feita só de espaços não registra a etapa (PR #29).
+- D14: formulário expirado e erro 500 usam a tela de erro do sistema (PR #32).
+- D15: roteiro de demonstração do README com todos os passos da esteira.
+- D16: no CSV, texto que começa com `=`, `+`, `-` ou `@` não vira fórmula (PR #32).
+- D18: ordem sem prazo não derruba mais a lista nem a tela da ordem (PR #31).
+
+### Em aberto
+
+- D09, D10, D17, D19, D20 e D22 (2.1); D21 e o restante do D08, o vínculo da contratada com os contratos dela (3.0). Ver "Limitações conhecidas" no README.
 
 ## [1.0.0] - 2026-12-01
 
