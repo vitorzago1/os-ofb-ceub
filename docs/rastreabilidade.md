@@ -49,7 +49,7 @@ Cada defeito de comportamento ganhou um teste que falhava no código anterior e 
 | D16 Fórmula no CSV | #16 | Função `celula_segura` | `test_d16_celula_que_viraria_formula_ganha_apostrofo` (4 casos), `test_d16_texto_comum_fica_igual`, `test_d16_csv_neutraliza_formula_na_descricao` | #32 |
 | D18 Ordem sem prazo derruba a lista | #18 | "sem prazo" nos templates | `test_d18_ordem_sem_prazo_nao_derruba_as_telas` | #31 |
 
-Continuam abertos, para a 2.1 ou a 3.0: D09 (#9), D10 (#10), D17 (#17), D19 (#19), D20 (#20), D21 (#21) e D22 (#22). Ver "Limitações conhecidas" no README.
+Continuam abertos, para a 2.1 ou a 3.0: D08 na parte do vínculo com o contrato (#8), D09 (#9), D10 (#10), D17 (#17), D19 (#19), D20 (#20), D21 (#21) e D22 (#22). Ver "Limitações conhecidas" no README.
 
 ## As três perguntas da Ficha 3
 

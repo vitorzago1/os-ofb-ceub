@@ -49,7 +49,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 
 ### Em aberto
 
-- D09, D10, D17, D19, D20 e D22 (2.1) e D21 (3.0). Ver "Limitações conhecidas" no README.
+- D09, D10, D17, D19, D20 e D22 (2.1); D21 e o restante do D08, o vínculo da contratada com os contratos dela (3.0). Ver "Limitações conhecidas" no README.
 
 ## [1.0.0] - 2026-12-01
 
