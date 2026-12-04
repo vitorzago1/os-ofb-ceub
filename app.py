@@ -13,6 +13,14 @@ from sqlalchemy import func, or_
 from config import Config
 from forms import ContractForm, LoginForm, OrderForm, TransitionForm
 from models import AuditLog, Contract, ServiceOrder, User, WorkflowEvent, db
+from services import (
+    brl,
+    comprometido,
+    hoje_brasilia,
+    saldo,
+    validar_edicao_contrato,
+    validar_emissao,
+)
 from workflow import TODOS_OS_STATUS, acoes_permitidas
 
 app = Flask(__name__)
@@ -22,6 +30,7 @@ csrf = CSRFProtect(app)
 login = LoginManager(app)
 login.login_view = "login_view"
 login.login_message = "Entre para acessar o sistema."
+app.add_template_filter(brl, "brl")
 FAILED = {}
 ROLES = {
     "admin",
@@ -49,6 +58,14 @@ def roles(*allowed):
         return wrap
 
     return deco
+
+
+def numero_em_uso(modelo, numero, ignorar_id=None):
+    """D06: confere antes de gravar se o número já existe, em vez de deixar dar erro 500."""
+    consulta = modelo.query.filter_by(number=numero)
+    if ignorar_id is not None:
+        consulta = consulta.filter(modelo.id != ignorar_id)
+    return consulta.first() is not None
 
 
 def audit(action, entity, eid=None, detail=""):
@@ -123,7 +140,8 @@ def dashboard():
 @app.route("/contracts")
 @login_required
 def contracts():
-    return render_template("contracts.html", items=Contract.query.order_by(Contract.number).all())
+    linhas = [(c, comprometido(c), saldo(c)) for c in Contract.query.order_by(Contract.number)]
+    return render_template("contracts.html", linhas=linhas)
 
 
 @app.route("/contracts/new", methods=["GET", "POST"])
@@ -132,17 +150,11 @@ def contracts():
 def contract_new():
     f = ContractForm()
     if f.validate_on_submit():
-        if f.end_date.data < f.start_date.data:
-            flash("Data final deve ser posterior à inicial.", "danger")
+        if numero_em_uso(Contract, f.number.data):
+            f.number.errors.append("Já existe um contrato com este número.")
         else:
-            x = Contract(
-                number=f.number.data.strip(),
-                supplier=f.supplier.data.strip(),
-                object=f.object.data.strip(),
-                total_value=f.total_value.data,
-                start_date=f.start_date.data,
-                end_date=f.end_date.data,
-            )
+            x = Contract()
+            f.populate_obj(x)
             db.session.add(x)
             db.session.flush()
             audit("CREATE", "Contract", x.id, x.number)
@@ -159,11 +171,18 @@ def contract_edit(id):
     x = db.get_or_404(Contract, id)
     f = ContractForm(obj=x)
     if f.validate_on_submit():
-        f.populate_obj(x)
-        audit("UPDATE", "Contract", x.id, x.number)
-        db.session.commit()
-        flash("Contrato atualizado.", "success")
-        return redirect(url_for("contracts"))
+        erros = validar_edicao_contrato(x, f.total_value.data, f.end_date.data)
+        numero_repetido = numero_em_uso(Contract, f.number.data, ignorar_id=x.id)
+        if numero_repetido:
+            f.number.errors.append("Já existe um contrato com este número.")
+        for erro in erros:
+            flash(erro, "danger")
+        if not numero_repetido and not erros:
+            f.populate_obj(x)
+            audit("UPDATE", "Contract", x.id, x.number)
+            db.session.commit()
+            flash("Contrato atualizado.", "success")
+            return redirect(url_for("contracts"))
     return render_template("form.html", form=f, title="Editar contrato")
 
 
@@ -194,17 +213,27 @@ def orders():
 def order_new():
     f = OrderForm()
     f.contract_id.choices = [
-        (c.id, f"{c.number} · {c.supplier}") for c in Contract.query.order_by(Contract.number).all()
+        (c.id, f"{c.number} · {c.supplier} · saldo {brl(saldo(c))}")
+        for c in Contract.query.order_by(Contract.number)
     ]
     if not f.contract_id.choices:
         flash("Cadastre um contrato antes da OS/OFB.", "warning")
         return redirect(url_for("contract_new"))
     if f.validate_on_submit():
+        contrato = db.session.get(Contract, f.contract_id.data)
+        erros = validar_emissao(contrato, f.value.data, f.due_date.data, hoje_brasilia())
+        numero_repetido = numero_em_uso(ServiceOrder, f.number.data)
+        if numero_repetido:
+            f.number.errors.append("Já existe uma OS/OFB com este número.")
+        for erro in erros:
+            flash(erro, "danger")
+        if numero_repetido or erros:
+            return render_template("form.html", form=f, title="Emitir OS/OFB")
         x = ServiceOrder(
-            number=f.number.data.strip(),
-            contract_id=f.contract_id.data,
+            number=f.number.data,
+            contract_id=contrato.id,
             kind=f.kind.data,
-            description=f.description.data.strip(),
+            description=f.description.data,
             value=f.value.data,
             due_date=f.due_date.data,
             created_by=current_user.id,

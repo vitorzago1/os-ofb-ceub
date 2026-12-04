@@ -1,6 +1,6 @@
 import os
 import sys
-from datetime import date, timedelta
+from datetime import timedelta
 from decimal import Decimal
 from pathlib import Path
 
@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from app import FAILED, app, db, seed  # noqa: E402
 from models import Contract, ServiceOrder, User  # noqa: E402
+from services import hoje_brasilia  # noqa: E402
 
 # Senhas dos usuários de demonstração criados pelo seed().
 SENHAS = {
@@ -61,7 +62,7 @@ def logar():
 @pytest.fixture
 def contrato():
     """Contrato próprio dos testes, com vigência relativa a hoje, para não vencer com o calendário."""
-    hoje = date.today()
+    hoje = hoje_brasilia()
     with app.app_context():
         c = Contract(
             number="CT-TESTE",
@@ -91,7 +92,7 @@ def criar_ordem(contrato):
                 description="Ordem criada pelo teste.",
                 value=Decimal(valor),
                 status=status,
-                due_date=date.today() + timedelta(days=prazo_em_dias),
+                due_date=hoje_brasilia() + timedelta(days=prazo_em_dias),
                 created_by=gestor.id,
             )
             db.session.add(o)
