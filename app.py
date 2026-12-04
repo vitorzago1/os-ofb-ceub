@@ -7,8 +7,8 @@ from functools import wraps
 
 from flask import Flask, Response, abort, flash, redirect, render_template, request, url_for
 from flask_login import LoginManager, current_user, login_required, login_user, logout_user
-from flask_wtf.csrf import CSRFProtect
-from sqlalchemy import func, or_
+from flask_wtf.csrf import CSRFError, CSRFProtect
+from sqlalchemy import func, or_, text
 
 from config import Config
 from dados_demo import criar_dados_demo
@@ -16,15 +16,26 @@ from forms import ContractForm, LoginForm, OrderForm, TransitionForm
 from models import AuditLog, Contract, ServiceOrder, User, WorkflowEvent, db
 from services import (
     brl,
+    celula_segura,
     comprometido,
+    data_hora,
     dias_de_atraso,
+    dinheiro,
     esta_atrasada,
     hoje_brasilia,
     saldo,
     validar_edicao_contrato,
     validar_emissao,
 )
-from workflow import TODOS_OS_STATUS, acoes_permitidas
+from workflow import (
+    TODOS_OS_STATUS,
+    acoes_permitidas,
+    rotulo_acao,
+    rotulo_papel,
+    rotulo_status,
+)
+
+VERSAO = "2.0.0"
 
 app = Flask(__name__)
 app.config.from_object(Config)
@@ -34,6 +45,10 @@ login = LoginManager(app)
 login.login_view = "login_view"
 login.login_message = "Entre para acessar o sistema."
 app.add_template_filter(brl, "brl")
+app.add_template_filter(data_hora, "data_hora")
+app.add_template_filter(rotulo_status, "rotulo_status")
+app.add_template_filter(rotulo_papel, "rotulo_papel")
+app.add_template_filter(rotulo_acao, "rotulo_acao")
 FAILED = {}
 ROLES = {
     "admin",
@@ -116,6 +131,20 @@ def headers(r):
         "default-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:"
     )
     return r
+
+
+@app.route("/health")
+def health():
+    """Verificação de saúde (Fichas 4 e 8): responde se o sistema e o banco estão no ar.
+
+    Não pede login, para um monitor externo poder consultar. Não mostra nenhum dado.
+    """
+    try:
+        db.session.execute(text("SELECT 1"))
+    except Exception:
+        app.logger.exception("Verificação de saúde: o banco não respondeu")
+        return {"status": "erro", "banco": "fora do ar", "versao": VERSAO}, 503
+    return {"status": "ok", "banco": "ok", "versao": VERSAO}
 
 
 @app.route("/login", methods=["GET", "POST"])
@@ -371,19 +400,21 @@ def reports():
 @login_required
 @roles(*PAPEIS_INTERNOS)
 def report_csv():
+    # D12: ponto e vírgula e vírgula decimal, como o Excel em português espera.
+    # D16: textos passam por celula_segura para não virarem fórmula.
     out = io.StringIO()
-    w = csv.writer(out)
+    w = csv.writer(out, delimiter=";")
     w.writerow(["Número", "Tipo", "Contrato", "Descrição", "Valor", "Status", "Prazo"])
     for o in ServiceOrder.query.order_by(ServiceOrder.number):
         w.writerow(
             [
-                o.number,
+                celula_segura(o.number),
                 o.kind,
-                o.contract.number,
-                o.description,
-                str(o.value),
-                o.status,
-                o.due_date.isoformat() if o.due_date else "",
+                celula_segura(o.contract.number),
+                celula_segura(o.description),
+                str(dinheiro(o.value)).replace(".", ","),
+                rotulo_status(o.status),
+                o.due_date.strftime("%d/%m/%Y") if o.due_date else "",
             ]
         )
     audit("EXPORT", "ServiceOrder", detail="CSV")
@@ -421,6 +452,25 @@ def e429(e):
     return render_template(
         "error.html", code=429, msg="Muitas tentativas. Tente novamente após alguns minutos."
     ), 429
+
+
+@app.errorhandler(CSRFError)
+def erro_formulario_expirado(e):
+    """D14: antes aparecia uma página crua, em inglês."""
+    return render_template(
+        "error.html",
+        code=400,
+        msg="O formulário expirou. Volte, recarregue a página e tente de novo.",
+    ), 400
+
+
+@app.errorhandler(500)
+def erro_interno(e):
+    """D14: erro inesperado mostra a tela do sistema. O rollback libera o banco para a tela."""
+    db.session.rollback()
+    return render_template(
+        "error.html", code=500, msg="Algo deu errado. Tente de novo em instantes."
+    ), 500
 
 
 def seed(demo=False):
