@@ -55,7 +55,7 @@ Decomposta por entregas, pela regra dos 100%: todo o trabalho do grupo está aqu
 
 ## A04 Cronograma
 
-Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real foi conferida no GitHub em 04/12/2026, no fim da tarde; "Em revisão" quer dizer PR aberto com o pipeline verde, esperando o merge.
+Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real foi conferida no GitHub em 04/12/2026, à noite; "Em revisão" quer dizer PR aberto com o pipeline verde, esperando o merge.
 
 | ID | Atividade | EAP | Depende de | Responsável | Início | Dias | Fim | Status | Situação real |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -72,9 +72,9 @@ Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real 
 | K | Defeitos de tela (D11, D12, D14, D16) e /health (#32) | 3.5 | J | Vitor | 04/12 | 1 | 04/12 | Concluída | PR #32; na main em 04/12, pelo PR #29 |
 | L | ADRs, rastreabilidade, README, retomada e Fichas 3 a 8 (#33) | 2.4, 5.1, 5.2 | H | Gabriel, Matheus e Vitor | 03/12 | 2 | 04/12 | Concluída | PR #33; na main em 04/12, pelo PR #35 |
 | M | Merge na main e tag v2.0.0-rc1 | 5.3 | I, J, K, L | Vitor | 04/12 | 1 | 04/12 | Concluída | merges e tag em 04/12, no fim da tarde (M06) |
-| N | Teste de retomada com outra equipe | 5.4 | M | Gabriel | 05/12 | 1 | 05/12 | A fazer | — |
+| N | Teste de retomada com outra equipe | 5.4 | M | Gabriel | 05/12 | 1 | 05/12 | Concluída | 04/12, pela ferramenta num clone novo, não por outra equipe (M08) |
 | O | Vídeo de reserva da demonstração | 6.1 | M | Matheus | 05/12 | 1 | 05/12 | A fazer | — |
-| P | Release v2.0.0 e notas de versão | 5.3 | N | Vitor | 05/12 | 1 | 05/12 | A fazer | — |
+| P | Release v2.0.0 e notas de versão | 5.3 | N | Vitor | 05/12 | 1 | 05/12 | Concluída | 04/12, depois da retomada (PR #36) |
 | Q | Slides, A09 a A12 e Ficha 10 | 1.2, 1.3, 6.1 | M | Felipe | 05/12 | 1 | 05/12 | Em andamento | slides prontos em 04/12; A09 a A12 na main em 04/12 |
 | R | Ensaio com o banco de perguntas | 6.2 | P, Q | Todos | 06/12 | 1 | 06/12 | A fazer | — |
 | S | Envio no AVA | 6.3 | R | Felipe | 06/12 | 1 | 06/12 | A fazer | — |
@@ -104,7 +104,7 @@ PERT de três pontos, em horas de trabalho: E = (O + 4M + P) ÷ 6, e desvio-padr
 | Status diário (A09) | 2 | 3 | 5 | 3,2 | 0,50 | 4,2 | Contínua: fora do burndown |
 | README, retomada, Fichas 4 e 8 | 2 | 4 | 7 | 4,2 | 0,83 | 5,5 |  |
 | Release e vídeo da demo | 1 | 2 | 4 | 2,2 | 0,50 | 2,9 |  |
-| Teste de retomada | 1 | 1,5 | 4 | 1,8 | 0,50 | 2,3 | Depende de um colega de outra equipe |
+| Teste de retomada | 1 | 1,5 | 4 | 1,8 | 0,50 | 2,3 | Depende de um colega de outra equipe; feito pela ferramenta (M08) |
 | A11, A12 e slides | 3 | 4 | 7 | 4,3 | 0,67 | 5,6 |  |
 | Ensaio, 4 pessoas | 6 | 8 | 12 | 8,3 | 1,00 | 10,8 |  |
 | Reuniões diárias, 4 pessoas × 15 min × 6 dias | 6 | 6 | 6 | 6,0 | 0,00 | 7,8 | Contínua: fora do burndown |
@@ -159,7 +159,7 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 | R9 | Código concentrado e PRs mexendo no mesmo app.py → conflitos de merge → atraso | Projeto · Pessoas | 2 × 3 = 6 | Alto | Minimizar: Um PR por vez em app.py, rebase depois de cada merge e revisão de cada PR | Felipe | PR aberto há mais de meio dia ou conflito de merge |
 | R10 | Oito PRs esperando revisão ao mesmo tempo → merges e tag rc1 atrasam → pouco tempo para o teste de retomada | Projeto · Pessoas | 2 × 3 = 6 | Alto | Minimizar: Pedir a revisão no GitHub e no chat do grupo, com o passo a passo de aprovação do GUIA_GIT.md, e juntar na ordem logo depois de cada aprovação | Felipe | PR sem aprovação no sábado, às 10h |
 
-**Situação em 04/12/2026, no fim da tarde:**
+**Situação em 04/12/2026, à noite:**
 
 - **R1:** Indicador disparou de 01/12 a 03/12: o feito ficou acima da linha ideal (A09). Em 04/12, com os merges, voltou para baixo dela. Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
 - **R2:** Plano B pronto em 04/12: slide 23 com 7 capturas da demonstração. Vídeo no sábado.

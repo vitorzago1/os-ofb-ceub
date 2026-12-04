@@ -15,7 +15,7 @@ Todos os commits estão na conta do Vitor, porque o grupo decidiu executar as mu
 | --- | --- | --- | --- |
 | Iteração 1 · Planejamento | Sistema implantado e acessível | Release documentada e rastreável: linha de base `v1.0.0`, 22 issues e PR 0 com pipeline (#23) | qua 02/12. O PR 0 entrou na `main` em 03/12, um dia depois. |
 | Iteração 2 · Construção | Evolução entregue e testada | Mudança de requisito com suíte verde: F1, F2 e F3 em PRs com o pipeline verde (#28 a #33) e a tag `v2.0.0-rc1` | sex 04/12. Os PRs foram abertos no dia, e tudo entrou na `main` no fim da tarde, com a tag. |
-| Iteração 3 · Entrega | Sustentação e handover | Outra equipe consegue retomar o sistema: teste de retomada e tag `v2.0.0` | sáb 05/12 |
+| Iteração 3 · Entrega | Sustentação e handover | Outra equipe consegue retomar o sistema: teste de retomada e tag `v2.0.0` | sáb 05/12. Feito em 04/12, pela ferramenta num clone novo e não por outra equipe (M08). |
 | Defesa final | Os três ciclos em 15 minutos, com os quatro integrantes | Slides, demonstração e arguição individual | seg 07/12 |
 
 ## Respostas

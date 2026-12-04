@@ -1,6 +1,6 @@
 # Ficha 10: checklist de entrega
 
-Fechamento do Ciclo 1 e condição de partida do Ciclo 2. Responsável: Felipe. Situação em 04/12/2026, no fim da tarde; o Felipe confere de novo no domingo, antes do envio no AVA.
+Fechamento do Ciclo 1 e condição de partida do Ciclo 2. Responsável: Felipe. Situação em 04/12/2026, à noite; o Felipe confere de novo no domingo, antes do envio no AVA.
 
 | # | Item do Caderno | Situação | Evidência |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Fechamento do Ciclo 1 e condição de partida do Ciclo 2. Responsável: Felipe. 
 | Arquitetura, modelo de dados, UML e protótipo | [docs/diagramas](../diagramas/) | Feito; desenhados depois do código (lição L5) |
 | Suíte no pipeline e defeitos registrados | GitHub Actions; issues #1 a #22 | Feito |
 | Plano A01 a A12 e quadro Kanban atualizado | [docs/gestao](../gestao/README.md) | Feito; o quadro é a aba Kanban do Kit |
-| Release, retomada e lições | tags, [retomada, seção 9](../retomada.md#9-teste-de-retomada) e [A12](../gestao/A12_licoes.md) | Lições e tag `v2.0.0-rc1` feitas; retomada e `v2.0.0` no sábado |
+| Release, retomada e lições | tags, [retomada, seção 9](../retomada.md#9-teste-de-retomada) e [A12](../gestao/A12_licoes.md) | Feito: lições, retomada e tag `v2.0.0` em 04/12; a retomada foi feita pela ferramenta, e não por outra equipe (M08) |
 | Fichas 1 a 10 | [docs/fichas](README.md) | Feito |
 
 ## Pacote do AVA
@@ -40,15 +40,15 @@ O Felipe envia até 07/12, às 23:59:
 - Kit de Artefatos preenchido: [Kit_Artefatos_OS_OFB_2.0.xlsx](../gestao/Kit_Artefatos_OS_OFB_2.0.xlsx)
 - Nome dos arquivos e identificação do grupo no padrão que o AVA pedir.
 
-Antes do envio: o repositório é privado, então o professor precisa receber acesso.
+Antes do envio: o repositório é privado, e o Vitor o deixa público.
 
 ## Próxima ação
 
-**Próxima ação da equipe:** fazer o teste de retomada com um colega de outra equipe e publicar a tag `v2.0.0`.
+**Próxima ação da equipe:** gravar o vídeo de reserva da demonstração, ensaiar e enviar no AVA. Se der tempo, repetir o teste de retomada com um colega de outra equipe (M08).
 
-**Responsável:** Gabriel organiza a retomada; Vitor faz a tag e a release; Felipe acompanha e envia no AVA.
+**Responsável:** Matheus grava o vídeo; Felipe conduz o ensaio e envia no AVA; Vitor deixa o repositório público antes do envio.
 
-**Prazo:** sábado, 05/12, para a retomada e a tag `v2.0.0`; envio no AVA até 07/12, às 23:59.
+**Prazo:** vídeo no sábado, 05/12; ensaio no domingo, 06/12; envio no AVA até 07/12, às 23:59.
 
 **Link do repositório:** https://github.com/vitorzago1/os-ofb-ceub
 

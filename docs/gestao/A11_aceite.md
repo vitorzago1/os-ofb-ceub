@@ -1,13 +1,13 @@
 # A11 · Termo de aceite e encerramento
 
-Encerrar é aceitar formalmente, transferir e aprender (Sommerville, 2018, seção 25.4). Situação em 04/12/2026, no fim da tarde; o restante se completa no sábado e na defesa.
+Encerrar é aceitar formalmente, transferir e aprender (Sommerville, 2018, seção 25.4). Situação em 04/12/2026, à noite; o restante se completa no sábado e na defesa.
 
 | Item | Evidência | Situação | Responsável |
 | --- | --- | --- | --- |
 | Critérios de aceitação atendidos | Critérios de F1, F2 e F3 (issues #25 a #27) cobertos pelos testes test_rn01 a test_rn05, verdes no pipeline dos PRs #29 a #31 | Atendido; na main desde 04/12 | Felipe |
-| Release final publicada | Tag v2.0.0, notas de versão e CHANGELOG.md | Pendente: sáb 05 | Vitor |
+| Release final publicada | Tag v2.0.0, notas de versão e CHANGELOG.md | Atendido em 04/12 | Vitor |
 | Arquivos de configuração e instalação | README, .env.example, .python-version e requirements.txt | Atendido (PR #23) | Vitor |
-| Handover executado por outra equipe | Registro do teste de retomada (docs/retomada.md, seção 9) | Pendente: sáb 05 | Gabriel |
+| Handover executado por outra equipe | Registro do teste de retomada (docs/retomada.md, seção 9) | Em parte: feito em 04/12 pela ferramenta num clone novo, não por outra equipe (M08) | Gabriel |
 | Lições aprendidas registradas | A12 com as lições L1 a L5 | Atendido (PR #34, na main pelo #35) | Felipe |
 | Aceite do patrocinador | Professor Uender Amaral · 07/12/2026, pedido no slide 21 | Pendente: 07/12 | Professor |
 
