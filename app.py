@@ -13,6 +13,7 @@ from sqlalchemy import func, or_
 from config import Config
 from forms import ContractForm, LoginForm, OrderForm, TransitionForm
 from models import AuditLog, Contract, ServiceOrder, User, WorkflowEvent, db
+from workflow import TODOS_OS_STATUS, acoes_permitidas
 
 app = Flask(__name__)
 app.config.from_object(Config)
@@ -29,65 +30,6 @@ ROLES = {
     "fiscal_requisitante",
     "fiscal_administrativo",
     "contratada",
-}
-TRANSITIONS = {
-    "emitida": [("entregar", "Objeto entregue", "recebimento_provisorio", {"contratada", "admin"})],
-    "recebimento_provisorio": [
-        (
-            "receber_provisorio",
-            "Recebimento provisório",
-            "avaliacao_qualidade",
-            {"fiscal_tecnico", "admin"},
-        )
-    ],
-    "avaliacao_qualidade": [
-        (
-            "conforme",
-            "Avaliação conforme",
-            "avaliacao_aderencia",
-            {"fiscal_tecnico", "fiscal_requisitante", "admin"},
-        ),
-        (
-            "nao_conforme",
-            "Não conformidade",
-            "demanda_correcao",
-            {"fiscal_tecnico", "fiscal_requisitante", "admin"},
-        ),
-    ],
-    "avaliacao_aderencia": [
-        ("aderente", "Aderente", "recebimento_definitivo", {"fiscal_administrativo", "admin"}),
-        ("nao_aderente", "Não aderente", "demanda_correcao", {"fiscal_administrativo", "admin"}),
-    ],
-    "demanda_correcao": [
-        ("corrigido", "Correção entregue", "recebimento_provisorio", {"contratada", "admin"})
-    ],
-    "recebimento_definitivo": [
-        (
-            "receber_definitivo",
-            "Recebimento definitivo",
-            "glosa_sancao",
-            {"fiscal_tecnico", "fiscal_requisitante", "admin"},
-        )
-    ],
-    "glosa_sancao": [
-        (
-            "verificar",
-            "Glosa/sanção verificada",
-            "faturamento",
-            {"gestor_contrato", "fiscal_administrativo", "admin"},
-        )
-    ],
-    "faturamento": [
-        ("autorizar", "Faturamento autorizado", "nota_fiscal", {"gestor_contrato", "admin"})
-    ],
-    "nota_fiscal": [
-        ("emitir_nf", "Nota fiscal registrada", "regularidades", {"contratada", "admin"})
-    ],
-    "regularidades": [
-        ("regular", "Regularidades comprovadas", "liquidacao", {"fiscal_administrativo", "admin"}),
-        ("irregular", "Pendência documental", "regularidades", {"fiscal_administrativo", "admin"}),
-    ],
-    "liquidacao": [("pagar", "Pagamento registrado", "paga", {"fiscal_administrativo", "admin"})],
 }
 
 
@@ -242,7 +184,7 @@ def orders():
         items=q.order_by(ServiceOrder.updated_at.desc()).all(),
         term=term,
         status=status,
-        statuses=sorted(TRANSITIONS.keys() | {"paga"}),
+        statuses=TODOS_OS_STATUS,
     )
 
 
@@ -290,10 +232,9 @@ def order_new():
 def order_detail(id):
     x = db.get_or_404(ServiceOrder, id)
     f = TransitionForm()
-    choices = []
-    for code, label, target, allowed in TRANSITIONS.get(x.status, []):
-        if current_user.role in allowed:
-            choices.append((code, label))
+    choices = [
+        (codigo, rotulo) for codigo, rotulo, _ in acoes_permitidas(x.status, current_user.role)
+    ]
     f.action.choices = choices
     return render_template("order_detail.html", o=x, form=f, choices=choices)
 
@@ -303,12 +244,12 @@ def order_detail(id):
 def transition(id):
     x = db.get_or_404(ServiceOrder, id)
     f = TransitionForm()
-    options = TRANSITIONS.get(x.status, [])
-    f.action.choices = [(a, b) for a, b, _, allowed in options if current_user.role in allowed]
+    acoes = acoes_permitidas(x.status, current_user.role)
+    f.action.choices = [(codigo, rotulo) for codigo, rotulo, _ in acoes]
     if not f.validate_on_submit():
         flash("Etapa inválida ou evidência insuficiente.", "danger")
         return redirect(url_for("order_detail", id=id))
-    match = next((z for z in options if z[0] == f.action.data and current_user.role in z[3]), None)
+    match = next((a for a in acoes if a[0] == f.action.data), None)
     if not match:
         abort(403)
     old = x.status
