@@ -36,3 +36,20 @@ def test_comando_seed_prepara_o_banco():
     assert resultado.exit_code == 0, resultado.output
     with app.app_context():
         assert db.session.query(User).count() == 6
+
+
+def test_health_responde_sem_login_e_mostra_a_versao():
+    """Fichas 4 e 8: um monitor externo confere se o sistema e o banco estão no ar."""
+    r = app.test_client().get("/health")
+    assert r.status_code == 200
+    assert r.get_json() == {"status": "ok", "banco": "ok", "versao": "2.0.0"}
+
+
+def test_health_avisa_quando_o_banco_cai(monkeypatch):
+    def banco_fora_do_ar(*args, **kwargs):
+        raise RuntimeError("banco fora do ar")
+
+    monkeypatch.setattr(db.session, "execute", banco_fora_do_ar)
+    r = app.test_client().get("/health")
+    assert r.status_code == 503
+    assert r.get_json()["status"] == "erro"

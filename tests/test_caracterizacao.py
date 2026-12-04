@@ -4,13 +4,14 @@ Eles foram escritos antes de mexer no app.py. Se uma mudança quebrar algo que j
 funcionava, um destes testes fica vermelho (Feathers, 2004; Sommerville, cap. 8).
 """
 
-from datetime import date, timedelta
+from datetime import timedelta
 
 import pytest
 from conftest import status_da_ordem
 
 from app import app, db
 from models import ServiceOrder
+from services import hoje_brasilia
 from workflow import TODOS_OS_STATUS, TRANSITIONS, acoes_permitidas
 
 # Caminho feliz, da emissão ao pagamento: (ação, usuário que executa).
@@ -45,7 +46,7 @@ def test_fluxo_completo_de_emitida_ate_paga(logar, contrato):
             "kind": "OS",
             "description": "Ordem do fluxo completo.",
             "value": "1000.00",
-            "due_date": (date.today() + timedelta(days=10)).isoformat(),
+            "due_date": (hoje_brasilia() + timedelta(days=10)).isoformat(),
         },
     )
     assert r.status_code == 302
