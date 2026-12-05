@@ -18,6 +18,7 @@ Só documentação; o código é o da `2.0.0`.
 
 - Mapa de requisitos, histórias de usuário, backlog MoSCoW, modelo de desenvolvimento, linha do tempo, tecnologias, estrutura do código, organização do Git, resultados dos testes, cobertura, pipeline, registro de defeitos, quadro Kanban, documentação da release, roteiro da apresentação e Fichas 3 e 6 em arquivos próprios.
 - `docs/README.md`, com o índice das pastas, e `docs/10-checklist-final.md`, com o que está concluído, parcial ou pendente.
+- `docs/08-apresentacao-e-defesa/01-slides.pdf`: os 23 slides em PDF, sem as notas de fala.
 
 ### Corrigido
 

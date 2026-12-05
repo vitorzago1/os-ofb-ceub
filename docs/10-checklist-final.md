@@ -32,7 +32,7 @@ Os oito itens da seção 6 do enunciado.
 | 5 | [Qualidade e testes](05-qualidade-e-testes/README.md) | 10% | Concluído | Plano e casos de teste, 95 testes automatizados, 93% de cobertura, pipeline no GitHub Actions, 22 defeitos como issues | Rodar o roteiro da demonstração no notebook da apresentação (06/12) |
 | 6 | [Gerenciamento do Projeto Integrador](06-gerenciamento-do-projeto/README.md) | 20% | Parcial | A01 a A12, EAP, cronograma com caminho crítico, RACI, riscos com dono e indicador, burndown e valor agregado, abordagem justificada | O quadro é uma foto na planilha (o "Plano B" do Kit), não um quadro vivo |
 | 7 | [Sustentação e encerramento](07-sustentacao-e-encerramento/README.md) | 5% | Parcial | Release `v2.0.0` rastreável, README, ADR-001 a ADR-003, roteiro de retomada, lições L1 a L5 | O aceite do professor (A11), que só acontece na apresentação |
-| 8 | [Apresentação e defesa](08-apresentacao-e-defesa/README.md) | 10% | Pendente | 23 slides, roteiro de 14 min 55 s com a fala de cada um, demonstração, perguntas e respostas, referências com autor e obra | O ensaio (06/12), o PDF dos slides e a apresentação (07/12) |
+| 8 | [Apresentação e defesa](08-apresentacao-e-defesa/README.md) | 10% | Pendente | 23 slides, também em [PDF](08-apresentacao-e-defesa/01-slides.pdf), roteiro de 14 min 55 s com a fala de cada um, demonstração, perguntas e respostas, referências com autor e obra | O ensaio (06/12) e a apresentação (07/12) |
 
 O roteiro tem cerca de 15 minutos, o tempo que o grupo combinou no Termo de Abertura ([A01](06-gerenciamento-do-projeto/A01-termo-de-abertura.md), restrições). Fica dentro dos 15 a 20 minutos pedidos.
 
@@ -60,11 +60,10 @@ O roteiro tem cerca de 15 minutos, o tempo que o grupo combinou no Termo de Aber
 3. A confirmação do nível de cada um no radar ([Ficha 2](09-fichas-do-caderno/ficha-02-radar-de-dominio.md)).
 4. Uma evidência que já exista da contribuição do Felipe, como uma mensagem, um arquivo ou uma versão do plano com data ([Ficha 9](09-fichas-do-caderno/ficha-09-acordo-de-equipe.md)).
 
-Resolvidos em 04/12, à noite, a partir do plano de 01/12 e do histórico do GitHub: o motivo dos defeitos adiados ([backlog](02-processo-e-requisitos/04-backlog-moscow.md)) e dos três débitos ([perguntas](08-apresentacao-e-defesa/05-perguntas-e-respostas.md), B7); o critério "grupo coeso", que vira a arguição individual de 07/12 ([aceite](07-sustentacao-e-encerramento/04-aceite-pendencias-e-licoes.md)); as referências que faltavam, com o PMBOK, o uso de Vargas (2018) e o capítulo de Dennis, Wixom e Roth ([referências](08-apresentacao-e-defesa/06-referencias.md)); a evidência do Gabriel na Ficha 9 (os merges dos PRs #30, #31, #32 e #34); e o quadro Kanban com os PRs #37 a #40.
+Resolvidos em 04/12, à noite, a partir do plano de 01/12 e do histórico do GitHub: o motivo dos defeitos adiados ([backlog](02-processo-e-requisitos/04-backlog-moscow.md)) e dos três débitos ([perguntas](08-apresentacao-e-defesa/05-perguntas-e-respostas.md), B7); o critério "grupo coeso", que vira a arguição individual de 07/12 ([aceite](07-sustentacao-e-encerramento/04-aceite-pendencias-e-licoes.md)); as referências que faltavam, com o PMBOK, o uso de Vargas (2018) e o capítulo de Dennis, Wixom e Roth ([referências](08-apresentacao-e-defesa/06-referencias.md)); a evidência do Gabriel na Ficha 9 (os merges dos PRs #30, #31, #32 e #34); e o quadro Kanban com os PRs #37 a #40. Em 05/12, os slides foram salvos em PDF ([01-slides.pdf](08-apresentacao-e-defesa/01-slides.pdf)).
 
 **O que ainda precisa ser feito:**
 
-1. Exportar os slides em PDF e salvar como `08-apresentacao-e-defesa/01-slides.pdf`.
-2. Ensaio no domingo, 06/12, com o cronômetro e o roteiro da demonstração rodando no notebook da apresentação; anotar o resultado em [03](05-qualidade-e-testes/03-testes-automatizados-e-resultados.md).
-3. Conferir no AVA o que a atividade do PI pede e enviar até 07/12, às 23:59 (Felipe).
-4. Apresentação e aceite do professor em 07/12; registrar a decisão no [A11](06-gerenciamento-do-projeto/A11-termo-de-aceite.md).
+1. Ensaio no domingo, 06/12, com o cronômetro e o roteiro da demonstração rodando no notebook da apresentação; anotar o resultado em [03](05-qualidade-e-testes/03-testes-automatizados-e-resultados.md).
+2. Conferir no AVA o que a atividade do PI pede e enviar até 07/12, às 23:59 (Felipe).
+3. Apresentação e aceite do professor em 07/12; registrar a decisão no [A11](06-gerenciamento-do-projeto/A11-termo-de-aceite.md).
