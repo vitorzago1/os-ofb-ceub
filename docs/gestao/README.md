@@ -22,8 +22,8 @@ A data e os marcos eram fixos: apresentação em 07/12 e envio no AVA até 07/12
 ## Situação em 04/12/2026, à noite
 
 - **Construção na `main`:** F1, F2, F3, os defeitos e a documentação entraram na `main` em 04/12, no fim da tarde, pelos PRs #24, #28, #29 e #35, com o pipeline verde, e saiu a tag `v2.0.0-rc1`. À noite, depois do teste de retomada, saiu a `v2.0.0` ([A10](A10_mudancas.md), M08). Antes disso, os PRs #30 a #34 tinham sido juntados sem aprovação nas branches da pilha (lição L1), e o grupo passou a usar só a conta do GitHub do Vitor ([A10](A10_mudancas.md), M06).
-- **Burndown:** com os merges, o trabalho na `main` caiu para 10,5 h restantes, abaixo da linha ideal (23,5 h) ([A09](A09_status.md)).
-- **Próximo passo:** o vídeo de reserva da demonstração, o ensaio e o envio no AVA. O teste de retomada foi feito pela ferramenta, num clone novo, e não por outra equipe (M08); se der tempo, ele é repetido com um colega.
+- **Burndown:** com os merges, o trabalho na `main` caiu para 8,3 h restantes, abaixo da linha ideal (23,5 h) ([A09](A09_status.md)).
+- **Próximo passo:** o ensaio e o envio no AVA. O vídeo de reserva saiu do plano ([A10](A10_mudancas.md), M09): a contingência da demonstração é o slide de Plano B. O teste de retomada foi feito pela ferramenta, num clone novo, e não por outra equipe (M08); se der tempo, ele é repetido com um colega.
 
 ## Como estes documentos foram feitos
 

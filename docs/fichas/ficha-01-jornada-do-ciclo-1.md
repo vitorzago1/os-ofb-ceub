@@ -27,7 +27,8 @@ Só entram aqui entregas que existem no AVA, com a data verdadeira. A ficha foi 
 - **01/12 · Começo do Ciclo 2:** repositório com a linha de base `v1.0.0`, os 22 defeitos como issues (#1 a #22) e o PR 0 aberto (#23).
 - **03/12 · PR 0 na `main`:** ambiente reproduzível, testes isolados e pipeline; a issue D01 fecha.
 - **04/12 · Construção:** F1, F2, F3, defeitos e documentação em PRs com o pipeline verde (#28 a #34); no fim da tarde, tudo na `main` e a tag `v2.0.0-rc1`; à noite, o teste de retomada, feito pela ferramenta e não por outra equipe (M08), e a tag `v2.0.0`.
-- **05/12 · Entrega (planejado):** vídeo de reserva da demonstração.
+- **04/12, à noite · Vídeo fora do plano:** o vídeo de reserva da demonstração, planejado para 05/12, saiu do plano ([A10](../gestao/A10_mudancas.md), M09).
+- **06/12 · Ensaio (planejado).**
 - **07/12 · Defesa.**
 
 ## Respostas

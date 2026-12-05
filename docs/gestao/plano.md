@@ -73,7 +73,7 @@ Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real 
 | L | ADRs, rastreabilidade, README, retomada e Fichas 3 a 8 (#33) | 2.4, 5.1, 5.2 | H | Gabriel, Matheus e Vitor | 03/12 | 2 | 04/12 | Concluída | PR #33; na main em 04/12, pelo PR #35 |
 | M | Merge na main e tag v2.0.0-rc1 | 5.3 | I, J, K, L | Vitor | 04/12 | 1 | 04/12 | Concluída | merges e tag em 04/12, no fim da tarde (M06) |
 | N | Teste de retomada com outra equipe | 5.4 | M | Gabriel | 05/12 | 1 | 05/12 | Concluída | 04/12, pela ferramenta num clone novo, não por outra equipe (M08) |
-| O | Vídeo de reserva da demonstração | 6.1 | M | Matheus | 05/12 | 1 | 05/12 | A fazer | — |
+| O | Vídeo de reserva da demonstração | 6.1 | M | Matheus | 05/12 | 1 | 05/12 | Cancelada | saiu do plano em 04/12, à noite (M09) |
 | P | Release v2.0.0 e notas de versão | 5.3 | N | Vitor | 05/12 | 1 | 05/12 | Concluída | 04/12, depois da retomada (PR #36) |
 | Q | Slides, A09 a A12 e Ficha 10 | 1.2, 1.3, 6.1 | M | Felipe | 05/12 | 1 | 05/12 | Em andamento | slides prontos em 04/12; A09 a A12 na main em 04/12 |
 | R | Ensaio com o banco de perguntas | 6.2 | P, Q | Todos | 06/12 | 1 | 06/12 | A fazer | — |
@@ -103,7 +103,7 @@ PERT de três pontos, em horas de trabalho: E = (O + 4M + P) ÷ 6, e desvio-padr
 | Plano A01 a A08 | 4 | 6 | 10 | 6,3 | 1,00 | 8,2 |  |
 | Status diário (A09) | 2 | 3 | 5 | 3,2 | 0,50 | 4,2 | Contínua: fora do burndown |
 | README, retomada, Fichas 4 e 8 | 2 | 4 | 7 | 4,2 | 0,83 | 5,5 |  |
-| Release e vídeo da demo | 1 | 2 | 4 | 2,2 | 0,50 | 2,9 |  |
+| Release e vídeo da demo | 1 | 2 | 4 | 2,2 | 0,50 | 2,9 | Fecha com a release de 04/12; o vídeo saiu do escopo (M09) |
 | Teste de retomada | 1 | 1,5 | 4 | 1,8 | 0,50 | 2,3 | Depende de um colega de outra equipe; feito pela ferramenta (M08) |
 | A11, A12 e slides | 3 | 4 | 7 | 4,3 | 0,67 | 5,6 |  |
 | Ensaio, 4 pessoas | 6 | 8 | 12 | 8,3 | 1,00 | 10,8 |  |
@@ -149,7 +149,7 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 | ID | Risco: causa → evento → efeito | Classe · tipo | P × E | Nível | Estratégia e ação | Dono | Indicador |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | Seis dias de prazo → tarefas atrasam → entrega incompleta no domingo | Projeto · Estimativa | 3 × 3 = 9 | Alto | Minimizar: Reserva de horas do A05 e linha de corte: se atrasar, corta-se escopo, não a data (Sommerville, 23.4) | Felipe | Horas restantes no A09 acima da linha ideal por um dia |
-| R2 | Demonstração falha no dia → apresentação sem sistema → perde a nota da defesa | Projeto · Tecnologia | 2 × 3 = 6 | Alto | Contingência: Vídeo da demonstração gravado no sábado, sistema no notebook da apresentação e dados de demonstração gerados a partir do dia | Vitor | Teste de retomada de sábado falha |
+| R2 | Demonstração falha no dia → apresentação sem sistema → perde a nota da defesa | Projeto · Tecnologia | 2 × 3 = 6 | Alto | Contingência: Plano B no último slide, com 7 capturas da demonstração, sistema no notebook da apresentação e dados de demonstração gerados a partir do dia | Vitor | Teste de retomada falha |
 | R3 | Integrante indisponível → frente parada → gargalo | Projeto · Pessoas | 2 × 3 = 6 | Alto | Minimizar: Pares de apoio (Felipe e Gabriel, Matheus e Vitor) e tudo no repositório | Felipe | Card parado mais de um dia em "Fazendo" |
 | R4 | Máquinas diferentes (Windows, macOS, Python 3.9) → "funciona na minha máquina" → horas perdidas | Projeto · Ferramentas | 3 × 2 = 6 | Alto | Evitar: Python 3.12 fixo, tzdata no Windows e README testado do zero | Vitor | Alguém sem rodar os testes até o fim de qua 02 |
 | R5 | Pedidos de "só mais uma tela" → escopo cresce → atraso | Projeto · Requisitos | 2 × 2 = 4 | Médio | Evitar: Toda mudança passa pelo A10 e só entra trocando por outro item | Felipe | Mais de duas solicitações no A10 |
@@ -162,10 +162,10 @@ Exposição = probabilidade × efeito, de 1 a 3 cada; 6 ou mais é alto. Classes
 **Situação em 04/12/2026, à noite:**
 
 - **R1:** Indicador disparou de 01/12 a 03/12: o feito ficou acima da linha ideal (A09). Em 04/12, com os merges, voltou para baixo dela. Nenhum item Must foi cortado; o D08 ficou em parte (A10, M04).
-- **R2:** Plano B pronto em 04/12: slide 23 com 7 capturas da demonstração. Vídeo no sábado.
+- **R2:** Plano B pronto em 04/12: slide 23 com 7 capturas da demonstração. O teste de retomada passou em 04/12 (M08). O vídeo de reserva, que era a segunda contingência, saiu do plano em 04/12 (A10, M09).
 - **R3:** Em monitoramento. A execução pela ferramenta de IA (A10, M03 e M05) reduziu a dependência de cada pessoa.
 - **R4:** Mitigado no PR 0 (#23, 03/12): .python-version, versões fixadas e testes em banco de memória (D01, D02 e D07).
-- **R5:** Indicador atingido (5 registros no A10), mas nenhum aumentou o escopo: quatro mudam o processo e uma reduz o escopo (M04).
+- **R5:** Indicador atingido (9 registros no A10), mas nenhum aumentou o escopo: duas reduzem o escopo (M04 e M09), e as outras mudam o processo.
 - **R6:** Mitigado: testes de caracterização no PR #28, antes da refatoração, verdes antes e depois (L4).
 - **R7:** Probabilidade subiu de 2 para 3 em 04/12: quase todo o trabalho foi executado com a ferramenta de IA (A10, M03 e M05), então cada um precisa estudar a frente que defende.
 - **R8:** Encerrado: o professor aceitou a equipe de 4.

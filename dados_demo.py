@@ -1,6 +1,6 @@
 """Dados da demonstração, sempre relativos à data de hoje.
 
-Assim a tela do dia da apresentação mostra o mesmo cenário do vídeo gravado antes:
+Assim a tela do dia da apresentação mostra o mesmo cenário das capturas do Plano B:
 um contrato quase sem saldo, uma OS atrasada há 3 dias e ordens em vários status.
 Rode com: flask --app app seed
 """
