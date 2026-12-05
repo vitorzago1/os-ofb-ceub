@@ -1,4 +1,8 @@
-# A06 · Responsabilidades
+# A06 · Responsabilidades e matriz RACI
+
+Quem responde por quê. A primeira tabela mostra a frente de cada integrante; a segunda é a matriz RACI, entrega por entrega.
+
+## Papéis
 
 | Integrante | Papel | Responde por | Fichas | Par de apoio |
 | --- | --- | --- | --- | --- |
@@ -7,7 +11,9 @@
 | Matheus | Desenvolvimento da evolução | F1, F2 e F3, camada de serviço, correção dos defeitos, ADRs e demonstração | 6 | Vitor |
 | Vitor | Qualidade, ambiente e release | Ambiente reproduzível, pipeline, testes e cobertura, issues, release e roteiro de retomada | 4 e 8 | Matheus |
 
-Matriz RACI: R executa, A responde (um único A por linha), C é consultado, I é informado.
+## Matriz RACI
+
+**Como ler:** R executa; A responde pela entrega (um único A por linha); C é consultado antes; I é informado depois. Todas as linhas abaixo têm um só A, como o Kit pede.
 
 | Entrega | Felipe | Gabriel | Matheus | Vitor | Professor |
 | --- | --- | --- | --- | --- | --- |
@@ -24,5 +30,10 @@ Matriz RACI: R executa, A responde (um único A por linha), C é consultado, I �
 | Apresentação e ensaio | A/R | R | R | R | I |
 | Aceite final (A11) | R | I | I | I | A |
 
-Com 4 pessoas são 12 vias de comunicação, pela fórmula n × (n − 1) (Sommerville, 2018, p. 627). Por isso o grupo usa um quadro só e uma reunião curta por dia. Desde 03/12, a execução no GitHub é feita com a ferramenta de IA, pela conta do Vitor ([A10](A10-registro-de-mudancas.md), M03 e M05). A RACI continua valendo para quem responde por cada entrega na defesa.
+## Comunicação no grupo
 
+Com 4 pessoas são 12 vias de comunicação, pela fórmula n × (n − 1) (Sommerville, 2018, p. 627). Pela regra do Kit, é um tamanho de grupo adequado (até 6). Mesmo assim, para não espalhar a conversa, o plano prevê um quadro só e uma reunião curta por dia ([A08](A08-comunicacao.md)).
+
+## Quem executou no GitHub
+
+Desde 03/12, a execução no GitHub é feita com a ferramenta de IA, pela conta do Vitor ([A10](A10-registro-de-mudancas.md), M03, M05 e M06). A RACI continua valendo para dizer quem responde por cada entrega na defesa.

@@ -6,9 +6,9 @@
 
 ## Contexto e problema
 
-A F1 precisa saber o saldo de cada contrato: valor total menos o que já foi emitido. A F3 precisa saber se uma ordem está atrasada. Há dois jeitos de ter esses números: guardar no banco (uma coluna `saldo` no contrato, uma coluna `atrasada` na ordem) ou calcular na hora em que a tela é aberta.
+A F1 precisa saber o saldo de cada contrato: o valor total menos o que já foi emitido. A F3 precisa saber se uma ordem está atrasada. Há dois jeitos de ter esses números: guardar no banco (uma coluna `saldo` no contrato, uma coluna `atrasada` na ordem) ou calcular na hora em que a tela é aberta.
 
-Há um detalhe do SQLite: ele não tem tipo decimal de verdade e guarda os valores como número de ponto flutuante. Somar muitos valores com centavos em ponto flutuante pode dar diferenças como R$ 0,01 a mais ou a menos.
+Há um detalhe do SQLite: ele não tem um tipo decimal de verdade e guarda os valores como número de ponto flutuante. Somar muitos valores com centavos em ponto flutuante pode dar diferenças como R$ 0,01 a mais ou a menos.
 
 ## Decisão
 
@@ -18,13 +18,15 @@ Há um detalhe do SQLite: ele não tem tipo decimal de verdade e guarda os valor
 
 ## Alternativas analisadas
 
-1. **Coluna `saldo` no contrato, atualizada a cada emissão.** Descartada: toda rota que mexe em ordem ou contrato teria de lembrar de atualizá-la. Se uma esquecer, o saldo fica errado e ninguém percebe. Exigiria migração do banco.
+1. **Coluna `saldo` no contrato, atualizada a cada emissão.** Descartada: toda rota que mexe em ordem ou contrato teria de lembrar de atualizá-la. Se uma esquecer, o saldo fica errado e ninguém percebe. Também exigiria migração do banco.
 2. **Somar no próprio SQL (`SUM`).** Descartada: o SQLite somaria em ponto flutuante.
-3. **Rotina diária que marca as ordens atrasadas.** Descartada: dependeria de um agendador rodando e ficaria até um dia desatualizada.
+3. **Rotina diária que marca as ordens atrasadas.** Descartada: dependeria de um agendador rodando e poderia ficar até um dia desatualizada.
 
 ## Justificativa
 
-Guardar um dado que pode ser calculado a partir de outros cria redundância, e dado redundante pode divergir da origem quando uma atualização é esquecida: é o problema que a normalização evita na modelagem de dados (Dennis, Wixom e Roth, 2014). Com o volume da demonstração, calcular na hora custa milissegundos. A escolha também segue a camada de serviço do ADR-002: a regra vira uma função pura, fácil de testar com datas e valores fixos.
+Guardar um dado que pode ser calculado a partir de outros cria redundância, e um dado redundante pode ficar diferente da origem quando alguém esquece de atualizá-lo. É o problema que a normalização evita na modelagem de dados (Dennis, Wixom e Roth, 2014). Com o volume da demonstração, calcular na hora custa milissegundos. A escolha também segue a camada de serviço do ADR-002 (Sommerville, 2018, cap. 6, Projeto de arquitetura): a regra vira uma função pura, fácil de testar com datas e valores fixos.
+
+> **Falta:** indicar o capítulo de Dennis, Wixom e Roth (2014) que trata de modelagem de dados e normalização. O repositório cita só o tema, e o Caderno pede autor, obra e capítulo.
 
 ## Consequências positivas
 
@@ -34,13 +36,13 @@ Guardar um dado que pode ser calculado a partir de outros cria redundância, e d
 
 ## Riscos e consequências negativas
 
-- A lista de contratos soma as ordens de cada contrato a cada abertura. Com milhares de ordens, seria preciso otimizar a consulta ou usar um banco com tipo decimal (3.0).
+- A lista de contratos soma as ordens de cada contrato toda vez que é aberta. Com milhares de ordens, seria preciso otimizar a consulta ou usar um banco com tipo decimal (3.0).
 - Ordem sem prazo nunca conta como atrasada. É o comportamento correto, mas precisa estar escrito (README, limitações).
 
 ## Como a decisão é verificada
 
-- Testes de RN-01 com limites exatos: valor igual ao saldo passa, um centavo acima bloqueia.
-- Testes de RN-05 com data fixa e `test_hoje_segue_o_horario_de_brasilia`: às 23:30 de Brasília ainda é o mesmo dia, embora em UTC já seja o seguinte.
+- Testes da RN-01 com limites exatos: valor igual ao saldo passa, um centavo acima bloqueia.
+- Testes da RN-05 com data fixa e `test_hoje_segue_o_horario_de_brasilia`: às 23:30 de Brasília ainda é o mesmo dia, embora em UTC já seja o seguinte.
 
 ## Referências
 

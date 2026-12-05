@@ -1,6 +1,20 @@
-# Telas da Release 2.0
+# Protótipo de interface: as telas da Release 2.0
 
-Capturas do sistema rodando com os dados de demonstração (`flask --app app seed`), tiradas em 04/12/2026. Os dados são criados em relação à data do dia, então no dia da apresentação as telas mostram o mesmo cenário: um contrato quase sem saldo, uma OS atrasada há 3 dias e ordens em vários status.
+> **Estas telas não são um protótipo desenhado antes do código.** São capturas do sistema pronto, tiradas em 04/12/2026, depois dos PRs de código. A EAP (item 2.3) pedia UML, modelo de dados e protótipo prontos antes do primeiro PR de feature, e isso não aconteceu: o PR da F1 (#29) foi aberto às 08h05 e os diagramas, às 08h55. As telas mostram que o sistema atende F1, F2 e F3, mas não serviram para guiar a construção. É a lição [L5](../06-gerenciamento-do-projeto/A12-licoes-aprendidas.md): no próximo projeto, as telas começam como rascunho, antes do código.
+
+As capturas foram feitas com o sistema rodando com os dados de demonstração (`flask --app app seed`). Os dados são criados em relação à data do dia, então no dia da apresentação as telas mostram o mesmo cenário: um contrato quase sem saldo, uma OS atrasada há 3 dias e ordens em vários status.
+
+## Resumo: cada tela e o requisito que ela mostra
+
+| Tela | Funcionalidade | Regra |
+| --- | --- | --- |
+| [Painel do gestor](#painel-do-gestor) | F3 | RN-05 |
+| [Contratos: comprometido e saldo](#contratos-comprometido-e-saldo) | F1 | RN-01 |
+| [Emissão bloqueada pelo saldo](#emissão-bloqueada-pelo-saldo) | F1 | RN-01 |
+| [Lista de OS/OFB com o selo de atraso](#lista-de-osofb-com-o-selo-de-atraso) | F3 | RN-05 |
+| [Filtro "Só atrasadas"](#filtro-só-atrasadas) | F3 | RN-05 |
+| [Minhas pendências do fiscal técnico](#minhas-pendências-do-fiscal-técnico) | F2 | RN-04 |
+| [Trilha da ordem](#trilha-da-ordem) | esteira e hora de Brasília | D11 |
 
 ## Painel do gestor
 
@@ -18,13 +32,13 @@ O CT-002/2026 vale R$ 100.000,00 e já tem R$ 95.000,00 comprometidos em ordens;
 
 ![Formulário de emissão recusando uma OS de R$ 6.000,00 com o aviso de saldo](telas/03-emissao-bloqueada.jpg)
 
-Uma OS de R$ 6.000,00 no CT-002/2026 é recusada com o aviso "Valor excede o saldo de R$ 5.000,00." e nada é gravado (F1, RN-01). É o gateway "Valor dentro do saldo e prazo na vigência?" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md). O formulário mostra o saldo de cada contrato na lista de escolha.
+Uma OS de R$ 6.000,00 no CT-002/2026 é recusada com o aviso "Valor excede o saldo de R$ 5.000,00." e nada é gravado (F1, RN-01). É o gateway "Valor dentro do saldo e prazo na vigência?" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md), e o caminho está no [diagrama de sequência](05-uml-sequencia.md). Na lista de escolha do contrato, o formulário mostra o saldo de cada um.
 
 ## Lista de OS/OFB com o selo de atraso
 
 ![Lista de OS/OFB: a OS-2026-001 tem o selo vermelho Atrasada há 3 dias](telas/04-lista-com-atraso.jpg)
 
-A OS-2026-001 venceu há 3 dias e continua "Emitida", ou seja, a contratada ainda não entregou: por isso ganha o selo **Atrasada há 3 dias** (F3, RN-05). As ordens já entregues não ganham selo, mesmo com o prazo vencido. Os status aparecem por extenso (D12).
+A OS-2026-001 venceu há 3 dias e continua "Emitida", ou seja, a contratada ainda não entregou. Por isso ganha o selo **Atrasada há 3 dias** (F3, RN-05). As ordens já entregues não ganham selo, mesmo com o prazo vencido. Os status aparecem por extenso (D12).
 
 ## Filtro "Só atrasadas"
 

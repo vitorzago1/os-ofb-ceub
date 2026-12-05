@@ -1,8 +1,10 @@
-# UML · Classes
+# UML · Diagrama de classes
 
-Diagrama em Mermaid (o GitHub desenha direto na página). Em rosa, o que é novo na Release 2.0.
+Mostra as cinco classes do `models.py`, que são as tabelas do [modelo de dados](02-modelo-de-dados.md), e os dois módulos de regras da Release 2.0, `services.py` e `workflow.py`. Os módulos aparecem com a marca «módulo» porque não são classes: são arquivos Python com funções.
 
-As classes são as do `models.py`, sem métodos novos. As regras ficam em dois módulos sem Flask (ADR-002).
+As classes não ganharam métodos novos na 2.0. As regras ficam nos dois módulos, que não dependem do Flask ([ADR-002](../07-sustentacao-e-encerramento/02-adrs/ADR-002-regras-numa-camada-de-servico.md)).
+
+O diagrama está em Mermaid, e o GitHub o desenha direto na página.
 
 ```mermaid
 classDiagram
@@ -78,3 +80,23 @@ classDiagram
     workflow ..> ServiceOrder : status
 ```
 
+## Como ler
+
+- **Linha cheia com seta e números** (`"1" --> "0..*"`): associação. Um contrato tem zero ou mais ordens; um usuário emite zero ou mais ordens.
+- **Losango cheio** (`*--`), entre `ServiceOrder` e `WorkflowEvent`: composição. Os eventos da trilha fazem parte da ordem: se a ordem for apagada, os eventos vão junto (`cascade="all, delete-orphan"` no `models.py`).
+- **Linha tracejada** (`..>`): dependência. Os módulos leem os objetos, mas não gravam nada.
+
+O diagrama mostra os campos principais. A lista completa, com as chaves estrangeiras e as datas de criação, está no [modelo de dados](02-modelo-de-dados.md).
+
+## As funções e os requisitos
+
+| Função | Regra | Funcionalidade |
+| --- | --- | --- |
+| `services.saldo()` e `comprometido()` | RN-01 | F1 |
+| `services.validar_emissao()` | RN-01 e RN-02 | F1 |
+| `services.validar_edicao_contrato()` | RN-03 | F1 |
+| `workflow.acoes_permitidas()` | RN-04 | F2 |
+| `services.esta_atrasada()` e `dias_de_atraso()` | RN-05 | F3 |
+| `services.hoje_brasilia()` | dá o "hoje" no horário de Brasília, usado pela RN-02 e pela RN-05 | F1 e F3 |
+
+Referências: SOMMERVILLE (2018), cap. 5 (Modelagem de sistemas); DENNIS, WIXOM e ROTH (2014), classes.

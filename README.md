@@ -41,7 +41,7 @@ cp .env.example .env
 python app.py
 ```
 
-Acesse `http://127.0.0.1:5000` depois que o terminal mostrar `Running on http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost` (e em `127.0.0.1`, enquanto o sistema ainda não subiu). Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md).
+Acesse `http://127.0.0.1:5000` depois que o terminal mostrar `Running on http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost` (e em `127.0.0.1`, enquanto o sistema ainda não subiu). Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está no [roteiro de retomada](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md).
 
 ## Usuários de demonstração
 
@@ -73,7 +73,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-São 95 testes. Eles usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. O GitHub Actions roda os testes a cada push e a cada pull request (`.github/workflows/testes.yml`).
+São 95 testes. Eles usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. O GitHub Actions roda os testes a cada push na `main` e a cada pull request (`.github/workflows/testes.yml`).
 
 | Arquivo | Cobertura (linha e ramo) |
 | --- | --- |
@@ -83,7 +83,7 @@ São 95 testes. Eles usam um banco em memória, recriado a cada teste, e não to
 | `workflow.py` | 100% |
 | Total | 93% |
 
-A estratégia, as técnicas e a planilha de casos estão em [docs/testes.md](docs/05-qualidade-e-testes/01-plano-de-testes.md). Cada teste leva o código da regra ou do defeito no nome: `pytest -k rn01` roda só os testes da RN-01.
+A estratégia, as técnicas e a planilha de casos estão em [docs/05-qualidade-e-testes](docs/05-qualidade-e-testes/README.md). Cada teste leva o código da regra ou do defeito no nome: `pytest -k rn01` roda só os testes da RN-01.
 
 ## Roteiro da demonstração
 
@@ -135,23 +135,27 @@ os-ofb-ceub/
 ├── config.py         configurações lidas do .env
 ├── templates/ static/
 ├── tests/            95 testes (pytest)
-├── docs/             retomada, ADRs, diagramas, rastreabilidade, testes e fichas
+├── docs/             a entrega, em pastas numeradas pelos 8 critérios do PI
 └── .github/          pipeline e modelo de pull request
 ```
 
 ## Documentação
 
-| Documento | Conteúdo |
+A entrega está em [docs/](docs/README.md), separada pelos oito critérios do Projeto Integrador. Cada pasta tem um `README.md` com a lista dos arquivos.
+
+| Pasta | O que tem |
 | --- | --- |
-| [docs/gestao/](docs/06-gerenciamento-do-projeto/README.md) | plano de gestão: Kit A01 a A12 (planilha e texto), riscos, status com burndown, mudanças, aceite e lições |
-| [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md) | subir do zero, configurações, saúde, rollback, riscos e teste de retomada |
-| [docs/adr/](docs/07-sustentacao-e-encerramento/02-adrs/) | decisões de arquitetura (ADR-001 a ADR-003) |
-| [docs/diagramas/](docs/03-projeto-do-sistema/README.md) | BPMN antes e depois, arquitetura, casos de uso, classes, sequência, estados, modelo de dados e capturas das telas novas |
-| [docs/rastreabilidade.md](docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md) | regra → código → teste → PR (Ficha 3) |
-| [docs/testes.md](docs/05-qualidade-e-testes/01-plano-de-testes.md) | estratégia e planilha de casos de teste |
-| [docs/fichas/](docs/09-fichas-do-caderno/README.md) | fichas do Caderno de Dinâmicas |
+| [01 · Jornada evidenciada](docs/01-jornada-evidenciada/README.md) | linha do tempo com evidências e matriz de rastreabilidade |
+| [02 · Processo e requisitos](docs/02-processo-e-requisitos/README.md) | BPMN, mapa de requisitos, histórias, backlog MoSCoW e modelo de desenvolvimento |
+| [03 · Projeto do sistema](docs/03-projeto-do-sistema/README.md) | arquitetura, modelo de dados, UML e telas |
+| [04 · Ambiente, implementação e versionamento](docs/04-ambiente-implementacao-e-versionamento/README.md) | tecnologias, instalação, estrutura do código, Git e GitHub |
+| [05 · Qualidade e testes](docs/05-qualidade-e-testes/README.md) | plano e casos de teste, resultados, cobertura, pipeline e defeitos |
+| [06 · Gerenciamento do projeto](docs/06-gerenciamento-do-projeto/README.md) | Kit A01 a A12 (planilha e texto), burndown e quadro Kanban |
+| [07 · Sustentação e encerramento](docs/07-sustentacao-e-encerramento/README.md) | release, ADRs, roteiro de retomada, aceite, pendências e lições |
+| [08 · Apresentação e defesa](docs/08-apresentacao-e-defesa/README.md) | slides, roteiro, divisão das falas, demonstração, perguntas e referências |
+| [09 · Fichas do Caderno](docs/09-fichas-do-caderno/README.md) | Fichas 1 a 10, uma por arquivo |
+| [10 · Checklist final](docs/10-checklist-final.md) | o que está concluído, parcial ou pendente |
 | [CHANGELOG.md](CHANGELOG.md) | o que mudou em cada versão |
-| [GUIA_GIT.md](docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md) | como o grupo usa branch, commit, pull request e pipeline |
 
 ## Limitações conhecidas
 
@@ -165,7 +169,7 @@ os-ofb-ceub/
 
 ## Como contribuir
 
-Veja o [GUIA_GIT.md](docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md): o passo a passo de branch, commit, pull request e pipeline que o grupo usa.
+Veja o [guia de Git](docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md): o passo a passo de branch, commit, pull request e pipeline que o grupo usa.
 
 ## Uso de inteligência artificial
 
@@ -173,8 +177,8 @@ O plano de ensino da disciplina lista ferramentas de programação assistida por
 
 - **Ferramenta:** Claude Code (Anthropic), um assistente que lê o repositório, roda comandos e propõe mudanças no código.
 - **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; o Kit de gestão (A01 a A12), o burndown e as fichas do Caderno, a partir do plano de 01/12; configuração do repositório e do pipeline.
-- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/06-gerenciamento-do-projeto/A12-licoes-aprendidas.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
-- **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
+- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso os commits de código estão nessa conta. As exceções são os commits de merge do PR #23 (conta do Matheus) e dos PRs #30, #31, #32 e #34 (conta do Gabriel), feitos pelo botão de merge do GitHub. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/06-gerenciamento-do-projeto/A12-licoes-aprendidas.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
+- **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" no [roteiro de retomada](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
 
 ## Ver o banco com o DB Browser for SQLite
 

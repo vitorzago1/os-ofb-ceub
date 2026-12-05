@@ -1,8 +1,10 @@
 # UML · Máquina de estados da OS/OFB
 
-Diagrama em Mermaid (o GitHub desenha direto na página). Em rosa, o que é novo na Release 2.0.
+Mostra os 12 status por que uma OS/OFB passa, de "Emitida" a "Paga", e a ação que leva de um status para o outro. Entre parênteses está o papel que pode executar a ação; nas voltas de não conformidade e não aderência, é o mesmo papel da avaliação. Os status e as ações são os do dicionário `TRANSITIONS`, no `workflow.py`.
 
-Igual à da v1.0.0: 12 status e 3 voltas (não conformidade, não aderência e pendência documental). A Release 2.0 não mudou a esteira; só passou a validar a entrada (F1) e a marcar o atraso no primeiro estado (F3).
+A esteira é igual à da v1.0.0: 12 status e 3 voltas (não conformidade, não aderência e pendência documental). A Release 2.0 não mudou a esteira; só passou a validar a entrada (F1) e a marcar o atraso no primeiro estado (F3).
+
+O diagrama está em Mermaid, e o GitHub o desenha direto na página.
 
 ```mermaid
 stateDiagram-v2
@@ -39,6 +41,12 @@ stateDiagram-v2
         e a ordem ainda está emitida (RN-05)
     end note
 ```
+
+## A esteira e os requisitos
+
+- **F1 (RN-01 e RN-02):** a validação acontece na seta de entrada. A ordem só passa a existir, em "Emitida", se o valor couber no saldo e o prazo estiver na vigência.
+- **F2 (RN-04):** uma ordem é pendência de um papel quando o status atual tem uma seta que esse papel pode executar. Por isso a tela Minhas pendências usa a mesma tabela `TRANSITIONS` que a tela da ordem.
+- **F3 (RN-05):** a ordem só conta como atrasada em "Emitida", ou seja, enquanto a contratada não entregou. Uma ordem em correção não conta pelo prazo original, porque a contratada já entregou uma vez.
 
 O administrador pode executar todas as transições (defeito D21, registrado como débito para a 3.0). A matriz completa de papel × status está no teste `test_matriz_papel_status_acao`.
 

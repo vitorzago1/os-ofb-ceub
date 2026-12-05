@@ -1,6 +1,8 @@
-# UML · Casos de uso
+# UML · Diagrama de casos de uso
 
-Diagrama em Mermaid (o GitHub desenha direto na página). Em rosa, o que é novo na Release 2.0.
+Mostra quem usa o sistema (os atores) e o que cada um faz nele (os casos de uso). Os atores são os seis papéis do sistema; os três fiscais aparecem juntos porque usam os mesmos casos. **Em rosa, os três casos novos da Release 2.0**, um para cada funcionalidade: F1, F2 e F3.
+
+O diagrama está em Mermaid, e o GitHub o desenha direto na página.
 
 ```mermaid
 flowchart LR
@@ -38,8 +40,20 @@ flowchart LR
     class uc3,uc5,uc6 novo
 ```
 
-- **Validar saldo e vigência** é incluído («include») em "Emitir OS/OFB": toda emissão passa por ele (F1).
-- **Consultar pendências** serve a todos os papéis; cada um vê só o que depende dele (F2).
-- **Acompanhar ordens atrasadas** é do gestor e do administrador, pelo painel e pelo filtro (F3).
-- O administrador pode executar qualquer caso de uso; as linhas mostram só os que ele usa no dia a dia. A contratada não acessa contratos nem relatórios desde a 2.0 (D08 parcial).
+## Os casos novos e os requisitos
 
+| Caso de uso novo | Funcionalidade | Regra | Quem usa |
+| --- | --- | --- | --- |
+| Validar saldo e vigência | F1 · Saldo e vigência | RN-01 e RN-02 | o gestor, toda vez que emite uma OS/OFB |
+| Consultar pendências | F2 · Minhas pendências | RN-04 | todos os papéis |
+| Acompanhar ordens atrasadas | F3 · Alerta de atraso | RN-05 | o gestor e o administrador |
+
+- **Validar saldo e vigência** é incluído («include») em "Emitir OS/OFB": toda emissão passa por ele (F1). O passo a passo está no [diagrama de sequência](05-uml-sequencia.md).
+- **Consultar pendências** serve a todos os papéis; cada um vê só o que depende dele (F2).
+- **Acompanhar ordens atrasadas** é do gestor e do administrador, pelo painel e pelo filtro (F3). O painel e o selo de atraso aparecem para todos os papéis, mas quem cobra a contratada é o gestor (tarefa "Cobrar contratada e registrar ocorrência" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md)).
+
+Os outros cinco casos já existiam na v1.0.0. Dois deles ganharam regras na 2.0: "Emitir OS/OFB" passou a incluir a validação, e "Gerenciar contratos" passou a seguir a RN-03 (o valor do contrato não pode ficar abaixo do que já foi comprometido em ordens).
+
+O administrador pode executar qualquer caso de uso; as linhas mostram só os que ele usa no dia a dia. A contratada não acessa contratos nem relatórios desde a 2.0 (D08 parcial).
+
+Referências: SOMMERVILLE (2018), cap. 5 (Modelagem de sistemas); DENNIS, WIXOM e ROTH (2014), casos de uso.

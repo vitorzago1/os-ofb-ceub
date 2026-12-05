@@ -6,7 +6,7 @@
 
 ## Contexto e problema
 
-Na `v1.0.0`, a regra de quem pode fazer o quê em cada status (o dicionário `TRANSITIONS`) ficava dentro do `app.py`. A mesma checagem aparecia repetida em duas rotas: a tela da ordem e a rota que registra a etapa. As funcionalidades da Release 2.0 acrescentam mais regras: saldo e vigência (F1), pendências por papel (F2) e atraso (F3).
+Na `v1.0.0`, a regra de quem pode fazer o quê em cada status (o dicionário `TRANSITIONS`) ficava dentro do `app.py`. A mesma checagem aparecia repetida em duas rotas: a tela da ordem e a rota que registra a etapa. As funcionalidades da Release 2.0 trazem mais regras: saldo e vigência (F1), pendências por papel (F2) e atraso (F3).
 
 Testar uma regra pela rota exige login, formulário, banco e a leitura do HTML da resposta. Um teste assim é lento e, quando falha, não diz qual regra quebrou.
 
@@ -17,22 +17,22 @@ Tirar as regras do `app.py` e colocá-las em dois módulos que não conhecem o F
 - `workflow.py`: o `TRANSITIONS`, a função `acoes_permitidas(status, papel)` e os nomes por extenso de status, papéis e ações.
 - `services.py`: `saldo(contrato)`, `validar_emissao(contrato, valor, prazo, hoje)`, `validar_edicao_contrato(...)`, `esta_atrasada(ordem, hoje)`, `dias_de_atraso(...)`, `hoje_brasilia()` e a formatação em reais.
 
-As rotas só chamam essas funções e mostram o resultado. As funções recebem a data de hoje como parâmetro, então o teste escolhe a data e não depende do relógio.
+As rotas só chamam essas funções e mostram o resultado. As funções recebem a data de hoje como parâmetro; assim, o teste escolhe a data e não depende do relógio.
 
 ## Alternativas analisadas
 
-1. **Deixar as regras nas rotas.** Descartada: a regra da esteira já estava duplicada, e a F2 precisaria dela num terceiro lugar.
-2. **Colocar as regras como métodos dos modelos** (`Contract.saldo()`). Descartada: mistura regra com mapeamento do banco e obriga a criar objetos do banco para testar uma conta.
+1. **Deixar as regras nas rotas.** Descartada: a regra da esteira já estava repetida, e a F2 precisaria dela num terceiro lugar.
+2. **Colocar as regras como métodos dos modelos** (`Contract.saldo()`). Descartada: mistura a regra com o mapeamento do banco e obriga a criar objetos do banco para testar uma conta.
 
 ## Justificativa
 
-Na arquitetura em camadas, cada camada usa apenas os serviços da camada de baixo, e uma camada pode ser trocada sem reescrever as outras (Sommerville, 2018, cap. 6). Pressman e Maxim (2021) tratam modularidade e separação por interesses como conceitos de projeto: um módulo com uma responsabilidade só é mais fácil de entender, testar e mudar.
+Na arquitetura em camadas, cada camada usa apenas os serviços da camada de baixo, e uma camada pode ser trocada sem reescrever as outras (Sommerville, 2018, cap. 6, Projeto de arquitetura). Pressman e Maxim (2021, conceitos de projeto) tratam a modularidade e a separação por interesses como conceitos de projeto: um módulo com uma responsabilidade só é mais fácil de entender, testar e mudar. Para mexer num código sem testes sem quebrá-lo, Feathers (2004) recomenda escrever antes testes de caracterização, que registram o comportamento atual.
 
 ## Consequências positivas
 
 - Os testes de regra rodam sem navegador e sem banco, em milissegundos. `services.py` e `workflow.py` têm 100% de cobertura.
 - A regra da esteira fica num lugar só e é usada em três: tela da ordem, rota de transição e Minhas pendências.
-- Uma mudança de regra (por exemplo, o prazo de correção da 2.1) mexe em uma função e no seu teste.
+- Uma mudança de regra (por exemplo, o prazo de correção da 2.1) mexe em uma função e no teste dela.
 
 ## Riscos e consequências negativas
 

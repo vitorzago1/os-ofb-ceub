@@ -1,12 +1,18 @@
-# Matriz de rastreabilidade requisito → código → teste (Ficha 3)
+# Matriz de rastreabilidade: requisito → código → teste (Ficha 3)
 
-Todo teste protege um requisito, e todo requisito crítico tem pelo menos um teste. Cada teste leva o código da regra ou do defeito no nome (`test_rn01_...`, `test_d04_...`), então dá para achar o teste de uma regra com `pytest -k rn01`.
+Esta matriz liga cada requisito ao código que o implementa e aos testes que o protegem. A regra é simples: todo teste protege um requisito, e todo requisito crítico tem pelo menos um teste.
 
-A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4): para mudar a RN-02, por exemplo, a tabela mostra a função a mexer e os cinco testes que vão conferir a mudança.
+**Como ler.**
 
-Evidência: todos os testes abaixo rodam no pipeline do GitHub Actions a cada push e a cada pull request. A coluna "Onde entrou" indica o PR que trouxe o código e o teste.
+- Cada teste leva no nome o código da regra ou do defeito (`test_rn01_...`, `test_d04_...`). Para achar os testes de uma regra, basta rodar `pytest -k rn01`.
+- A coluna "Onde entrou" mostra o PR que trouxe o código e o teste. A [linha do tempo](01-linha-do-tempo.md) mostra quando cada PR entrou na `main`.
+- Evidência: todos os testes abaixo rodam no pipeline do GitHub Actions a cada push na `main` e a cada pull request.
+
+**Para que serve.** A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Exemplo: para mudar a RN-02, a tabela mostra a função a alterar e os cinco testes que vão conferir a mudança.
 
 ## Regras de negócio da Release 2.0
+
+As regras vêm das histórias F1, F2 e F3 (issues #25 a #27), descritas em [histórias de usuário](../02-processo-e-requisitos/03-historias-de-usuario.md).
 
 | ID | Regra ou história | Código relacionado | Testes automatizados | Onde entrou |
 | --- | --- | --- | --- | --- |
@@ -17,7 +23,9 @@ Evidência: todos os testes abaixo rodam no pipeline do GitHub Actions a cada pu
 | RN-04 | Uma ordem é pendência de um papel quando o status atual tem pelo menos uma ação permitida a esse papel. Ordem paga nunca é pendência. | `workflow.py`: `acoes_permitidas()`; `app.py`: `pendencias_do_papel()`, rota `/pendencias`, contador do menu | `test_rn04_pendencias_por_papel` (6 papéis), `test_rn04_contratada_ve_a_acao_objeto_entregue`, `test_rn04_recebimento_provisorio_aparece_so_para_o_fiscal_tecnico`, `test_rn04_menu_mostra_o_total_de_pendencias`, `test_rn04_admin_ve_todas_em_aberto`, `test_rn04_ordenacao_pelo_prazo_mais_proximo` | PR #30, issue #26 (F2) |
 | RN-05 | A ordem está atrasada quando hoje passou do prazo e o status ainda é "emitida". Dias de atraso = hoje − prazo. | `services.py`: `esta_atrasada()`, `dias_de_atraso()`; painel e filtro `?atrasadas=1` | `test_rn05_emitida_vencida_esta_atrasada`, `test_rn05_prazo_hoje_ainda_nao_esta_atrasada`, `test_rn05_entregue_nao_esta_atrasada` (3 status), `test_rn05_ordem_sem_prazo_nao_esta_atrasada`, `test_rn05_lista_mostra_atrasada_ha_1_dia`, `test_rn05_painel_conta_as_atrasadas`, `test_rn05_filtro_so_atrasadas`, `test_rn05_atrasadas_vem_primeiro_nas_pendencias` | PR #31, issue #27 (F3) |
 
-## Requisitos que já existiam na v1.0.0
+## Requisitos da v1.0.0 e requisitos de apoio
+
+RF-01 a RF-03 já existiam na v1.0.0, o sistema do professor; os testes deles conferem que a evolução não quebrou o que já funcionava. RF-04 (`/health`) e a linha "Demo" entraram na Release 2.0, como apoio à sustentação e à apresentação.
 
 | ID | Requisito | Código relacionado | Testes automatizados | Onde entrou |
 | --- | --- | --- | --- | --- |
@@ -29,7 +37,7 @@ Evidência: todos os testes abaixo rodam no pipeline do GitHub Actions a cada pu
 
 ## Defeitos tratados
 
-Cada defeito de comportamento ganhou um teste que falhava no código anterior e passa depois da correção. D01 e D07 são de ambiente: a prova deles é o pipeline em Python 3.12 e o teste de retomada numa máquina limpa.
+Cada defeito de comportamento ganhou um teste que falhava no código anterior e passa depois da correção. D01 e D07 são defeitos de ambiente: a prova deles é o pipeline rodando em Python 3.12 e o teste de retomada num clone novo, feito pela ferramenta de IA (M08).
 
 | Defeito | Issue | Correção | Testes ou evidência | PR |
 | --- | --- | --- | --- | --- |
@@ -49,14 +57,14 @@ Cada defeito de comportamento ganhou um teste que falhava no código anterior e 
 | D16 Fórmula no CSV | #16 | Função `celula_segura` | `test_d16_celula_que_viraria_formula_ganha_apostrofo` (4 casos), `test_d16_texto_comum_fica_igual`, `test_d16_csv_neutraliza_formula_na_descricao` | #32 |
 | D18 Ordem sem prazo derruba a lista | #18 | "sem prazo" nos templates | `test_d18_ordem_sem_prazo_nao_derruba_as_telas` | #31 |
 
-Continuam abertos, para a 2.1 ou a 3.0: D08 na parte do vínculo com o contrato (#8), D09 (#9), D10 (#10), D17 (#17), D19 (#19), D20 (#20), D21 (#21) e D22 (#22). Ver "Limitações conhecidas" no README.
+Continuam abertos, para a 2.1 ou a 3.0: D08 na parte do vínculo com o contrato (#8), D09 (#9), D10 (#10), D17 (#17), D19 (#19), D20 (#20), D21 (#21) e D22 (#22). Ver "Limitações conhecidas" no [README](../../README.md) e o [backlog MoSCoW](../02-processo-e-requisitos/04-backlog-moscow.md).
 
 ## As três perguntas da Ficha 3
 
-**Requisito crítico ainda sem teste:** a segregação de funções (D21). Hoje o admin pode executar todos os passos, inclusive os da contratada. Como não há regra, não há teste; a regra e o teste entram junto com o vínculo entre usuário e contrato, na 3.0. O limite de tentativas de login (D09) também não tem teste e continua aberto.
+**Requisito crítico ainda sem teste:** a segregação de funções (D21). Hoje o admin pode executar todos os passos, inclusive os da contratada. Como essa regra não existe no sistema, também não há teste para ela; a regra e o teste entram junto com o vínculo entre usuário e contrato, na 3.0. O limite de tentativas de login (D09) também não tem teste e continua aberto.
 
-**Teste que não aponta requisito identificado:** na v1.0.0, `test_login_page` só conferia um texto da página. Agora ele aponta o RF-02 (acesso autenticado). Os testes de formatação (`test_brl_...`) apontam o D12. Não há teste sem linha nesta matriz.
+**Teste que não aponta requisito identificado:** na v1.0.0, `test_login_page` só conferia um texto da página. Agora ele aponta o RF-02 (acesso autenticado). Os testes de formatação (`test_brl_...`) apontam o D12. Nenhum teste ficou sem linha nesta matriz.
 
-**Correção de rastreabilidade e responsável:** quem abre um PR com regra nova acrescenta a linha aqui no mesmo PR. O Gabriel mantém a matriz; o Vitor confere, na revisão, se cada teste novo leva o código da regra no nome.
+**Correção de rastreabilidade e responsável:** quem abre um PR com regra nova acrescenta a linha aqui, no mesmo PR. O Gabriel mantém a matriz; o Vitor confere, na revisão, se cada teste novo leva o código da regra no nome.
 
 Referências: SOMMERVILLE (2018), cap. 4 (Engenharia de requisitos) e cap. 8 (Teste de software).

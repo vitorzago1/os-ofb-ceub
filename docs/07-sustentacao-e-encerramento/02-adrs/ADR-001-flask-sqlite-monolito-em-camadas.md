@@ -6,13 +6,13 @@
 
 ## Contexto e problema
 
-A Release 2.0 parte do código-base entregue pelo professor (tag `v1.0.0`): Flask, Flask-SQLAlchemy e SQLite, tudo num processo só. O grupo tem seis dias, é do 2º semestre e precisa evoluir o sistema, não reescrevê-lo. O volume de dados é o de uma demonstração: dezenas de contratos e ordens, poucos usuários ao mesmo tempo.
+A Release 2.0 parte do código-base entregue pelo professor (tag `v1.0.0`): Flask, Flask-SQLAlchemy e SQLite, tudo num processo só. O grupo tem seis dias, está no 2º semestre e precisa evoluir o sistema, não reescrevê-lo. O volume de dados é o de uma demonstração: dezenas de contratos e ordens e poucos usuários ao mesmo tempo.
 
-A pergunta é se vale trocar de framework, de banco ou de arquitetura antes de acrescentar as funcionalidades F1, F2 e F3.
+A pergunta é: vale trocar de framework, de banco ou de arquitetura antes de acrescentar as funcionalidades F1, F2 e F3?
 
 ## Decisão
 
-Manter a stack e o monólito, organizado em três camadas:
+Manter as tecnologias e o monólito, organizado em três camadas:
 
 | Camada | Arquivos | Responsabilidade |
 | --- | --- | --- |
@@ -23,12 +23,12 @@ Manter a stack e o monólito, organizado em três camadas:
 ## Alternativas analisadas
 
 1. **Trocar para Django ou FastAPI.** Descartada: reescreveria rotas, formulários e testes no meio do ciclo, sem ganho para o problema.
-2. **Trocar SQLite por PostgreSQL.** Descartada: exigiria um servidor de banco em cada máquina e no pipeline. O volume atual não justifica.
-3. **Separar em API e front-end.** Descartada: dobra o número de partes a implantar e testar.
+2. **Trocar o SQLite pelo PostgreSQL.** Descartada: exigiria um servidor de banco em cada máquina e no pipeline. O volume atual não justifica.
+3. **Separar em API e front-end.** Descartada: dobra o número de partes para implantar e testar.
 
 ## Justificativa
 
-Sommerville (2018, cap. 6) trata a arquitetura como um conjunto de decisões de alto impacto sobre desempenho, segurança, disponibilidade e manutenibilidade. Num sistema pequeno, com prazo curto, o atributo que mais pesa é a manutenibilidade: a arquitetura em camadas separa responsabilidades e permite mudar uma camada sem reescrever as outras. O mesmo autor (cap. 9) lembra que evoluir um sistema que ainda atende costuma ser mais barato e menos arriscado do que substituí-lo.
+Sommerville (2018, cap. 6, Projeto de arquitetura) trata a arquitetura como um conjunto de decisões de alto impacto sobre desempenho, segurança, disponibilidade e manutenibilidade. Num sistema pequeno e com prazo curto, o atributo que mais pesa é a manutenibilidade: a arquitetura em camadas separa responsabilidades e permite mudar uma camada sem reescrever as outras. O mesmo autor (cap. 9, Evolução de software) lembra que evoluir um sistema que ainda atende costuma ser mais barato e menos arriscado do que trocá-lo por outro.
 
 ## Consequências positivas
 
@@ -39,13 +39,13 @@ Sommerville (2018, cap. 6) trata a arquitetura como um conjunto de decisões de 
 ## Riscos e consequências negativas
 
 - O SQLite não serve para muitos usuários gravando ao mesmo tempo. Para uso real, a troca de banco fica para a 3.0.
-- O SQLite guarda valores monetários como ponto flutuante. A soma é feita em `Decimal` na aplicação (ADR-003).
-- É a decisão mais difícil de reverter: trocar banco ou framework depois mexe em modelos, rotas e testes.
+- O SQLite guarda valores em dinheiro como número de ponto flutuante. Por isso a soma é feita em `Decimal`, na aplicação (ADR-003).
+- É a decisão mais difícil de reverter: trocar o banco ou o framework depois mexe em modelos, rotas e testes.
 
 ## Como a decisão é verificada
 
-- O pipeline instala o projeto do zero em Python 3.12 e roda os 95 testes a cada push e a cada pull request.
-- O teste de retomada: um colega de outra equipe sobe o sistema numa máquina limpa só com o README (ver `docs/retomada.md`).
+- O pipeline instala o projeto do zero em Python 3.12 e roda os 95 testes a cada push na `main` e a cada pull request.
+- O teste de retomada de 04/12/2026: num clone novo, seguindo só o README, o sistema subiu em 14 segundos. O teste foi feito pela ferramenta de IA, e não por um colega de outra equipe ([A10](../../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08). O registro está no [roteiro de retomada, seção 9](../03-roteiro-de-retomada.md#9-teste-de-retomada).
 
 ## Referências
 

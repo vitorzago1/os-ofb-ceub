@@ -1,6 +1,10 @@
 # Casos de teste
 
-Resultado de todos: **passou** no pipeline do último commit. Para conferir um caso, rode `pytest -k <nome do teste>`.
+Cada caso de teste diz, em linguagem de negócio, o que um teste automatizado confere: a regra ou o defeito (RN-xx, RF-xx, Dxx), a entrada, o resultado esperado e o nome do teste que executa o caso. As entradas usam as técnicas do [plano de testes](01-plano-de-testes.md): valores-limite (um centavo acima, prazo de ontem), partição de equivalência (valores inválidos do D04) e tabela de decisão (papel × status).
+
+**Resultado:** os 31 casos (CT-01 a CT-31) **passaram**. Todos os testes da coluna "Teste automatizado" estão entre os 95 que passaram na execução local de 04/12/2026, às 23:04 (`pytest --cov --cov-branch`), e no pipeline da `main` (execução 47463462247, merge do PR #38). Detalhes em [03 · Testes automatizados e resultados](03-testes-automatizados-e-resultados.md).
+
+Para conferir um caso, rode `pytest -k <nome do teste>`.
 
 | ID | Requisito | Caso | Entrada | Resultado esperado | Teste automatizado |
 | --- | --- | --- | --- | --- | --- |
@@ -36,5 +40,5 @@ Resultado de todos: **passou** no pipeline do último commit. Para conferir um c
 | CT-30 | Demo | Roteiro da apresentação | dados do seed | cada passo da demo dá o resultado esperado | `test_roteiro_demo` |
 | CT-31 | RF-03 | Etapas com a mesma hora | três etapas gravadas no mesmo instante | a trilha mostra da mais nova para a mais antiga, na ordem de registro | `test_trilha_fica_em_ordem_quando_duas_etapas_tem_a_mesma_hora` |
 
-A lista completa, com todos os 95 testes ligados às regras e aos defeitos, está em [rastreabilidade.md](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
+Esta tabela mostra os casos principais. A lista completa, com todos os 95 testes ligados às regras e aos defeitos, está na [matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
 

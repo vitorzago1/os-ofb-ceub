@@ -1,6 +1,6 @@
 # Roteiro de retomada
 
-Para quem vai assumir o OS/OFB sem a ajuda do grupo: como subir, configurar, verificar, voltar uma versão e o que pode dar errado.
+Para quem vai assumir o OS/OFB sem a ajuda do grupo: como subir o sistema, configurar, verificar se está funcionando, voltar uma versão e o que pode dar errado. Junto com o [README](../../README.md), é o documento de handover da Release 2.0.
 
 ## 1. Versões
 
@@ -10,7 +10,7 @@ Para quem vai assumir o OS/OFB sem a ajuda do grupo: como subir, configurar, ver
 | `v2.0.0-rc1` | Release 2.0 completa, antes do teste de retomada |
 | `v2.0.0` | Release 2.0 confirmada pelo teste de retomada |
 
-As mudanças de cada versão estão no [CHANGELOG.md](../../CHANGELOG.md) e nas notas da release, no GitHub (aba Releases). Com o sistema no ar, `GET /health` mostra a versão que está rodando.
+As mudanças de cada versão estão no [CHANGELOG.md](../../CHANGELOG.md) e nas notas da release, no GitHub (aba Releases). O resumo da versão atual está na [documentação da release](01-documentacao-da-release.md). Com o sistema no ar, `GET /health` mostra a versão que está rodando.
 
 ## 2. Subir do zero
 
@@ -42,7 +42,7 @@ flask --app app seed
 flask --app app run
 ```
 
-Abra `http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`. Para usar outra porta, suba com `flask --app app run --port 5001`. O atalho `python app.py` faz o seed e sobe o sistema num comando só.
+Espere o terminal mostrar `Running on http://127.0.0.1:5000` e abra `http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`. Para usar outra porta, suba com `flask --app app run --port 5001`. O atalho `python app.py` faz o seed e sobe o sistema num comando só.
 
 ## 3. Configurações
 
@@ -74,7 +74,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo combinado do grupo, a main só recebe código por pull request com o pipeline verde (ver [GUIA_GIT.md](../04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md)).
+O GitHub Actions roda os mesmos testes a cada push na `main` e a cada pull request. Pelo combinado do grupo, a `main` só recebe código por pull request com o pipeline verde (ver o [guia de Git](../04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md)).
 
 ## 7. Rollback e recuperação
 
@@ -101,7 +101,7 @@ Os outros defeitos em aberto (D09, D10, D17, D19, D20) estão nas issues do GitH
 
 ## 9. Teste de retomada
 
-Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina limpa seguindo só este roteiro e o README, sem ajuda falada. Organização: Gabriel.
+O que o Caderno pede: um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina limpa seguindo só este roteiro e o README, sem ajuda falada. Organização: Gabriel. O que foi feito até agora está abaixo.
 
 **Ensaio interno em 04/12 (não substitui o teste com outra equipe).** Feito pelo grupo, com a ferramenta de IA, num clone novo do branch do PR #33, num Mac com macOS 26 e Python 3.12, seguindo só o README: o sistema subiu em 13 segundos (o pip usou o cache da máquina; numa máquina limpa ele baixa os pacotes), o `/health` respondeu ok, o login do gestor abriu o painel e "Minhas pendências", e os 95 testes passaram com 93% de cobertura. Achado: `http://localhost:5000` responde 403 no macOS, porque o Receptor AirPlay usa a mesma porta; o README e a seção 8 passaram a avisar.
 
@@ -120,13 +120,15 @@ Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina
 | Resultado | passou, com a ressalva de não ter sido outra equipe (M08) |
 | Ajustes feitos no README depois do teste | o README e a seção 8 avisam para esperar o `Running on` antes de abrir o endereço |
 
-Como passou, a `v2.0.0-rc1` virou a `v2.0.0`. O resultado também entra no A11 (aceite).
+Como passou, a `v2.0.0-rc1` virou a `v2.0.0`. O resultado também entra no [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) (aceite).
 
 ## 10. Quem sabe o quê
 
 | Assunto | Quem procurar |
 | --- | --- |
-| Plano, cronograma, riscos e aceite (docs/gestao) | Felipe |
+| Plano, cronograma, riscos e aceite ([gestão](../06-gerenciamento-do-projeto/)) | Felipe |
 | Processo (BPMN), requisitos, rastreabilidade e diagramas | Gabriel |
 | Funcionalidades F1, F2 e F3 e arquitetura (ADRs) | Matheus |
 | Ambiente, testes, pipeline, issues e release | Vitor |
+
+Referência: SOMMERVILLE (2018), cap. 9 (Evolução de software) e cap. 25 (Gerenciamento de configuração).

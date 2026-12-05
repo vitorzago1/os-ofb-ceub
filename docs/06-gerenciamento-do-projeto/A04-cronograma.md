@@ -1,6 +1,12 @@
-# A04 · Cronograma
+# A04 · Cronograma e caminho crítico
 
-Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real foi conferida no GitHub em 04/12/2026, à noite; "Em revisão" quer dizer PR aberto com o pipeline verde, esperando o merge.
+O cronograma coloca as entregas da EAP ([A03](A03-eap.md)) em tarefas, de A a T, com dependências, responsável e datas. Logo abaixo da tabela estão o gráfico de barras e o caminho crítico.
+
+**Como ler:**
+
+- O cronograma usa dias corridos: sábado e domingo também são dias de trabalho do PI.
+- As colunas Início, Dias e Fim são o plano de 01/12. As colunas Status e Situação real foram conferidas no GitHub em 04/12/2026, à noite.
+- "Depende de" diz quais tarefas precisam terminar antes. A coluna "EAP" liga cada tarefa ao pacote do A03.
 
 | ID | Atividade | EAP | Depende de | Responsável | Início | Dias | Fim | Status | Situação real |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -25,7 +31,50 @@ Dias corridos: sábado e domingo são dias de trabalho do PI. A situação real 
 | S | Envio no AVA | 6.3 | R | Felipe | 06/12 | 1 | 06/12 | A fazer | — |
 | T | Defesa final (marco) | 6 | R, S | Todos | 07/12 | 1 | 07/12 | A fazer | — |
 
-- **Caminho crítico:** A → B → F → H → J → K → M → N → P → R → T, com folga zero. Também têm folga zero a I (F2), que corre no mesmo dia da J e é exigida pelo merge (M), e a Q (slides, A09 a A12 e Ficha 10), porque o ensaio depende dela. Um atraso nessas atividades consome a reserva do A05; quando ela acaba, corta-se escopo pela linha de corte (R1), nunca a data.
-- **Folgas:** BPMN, histórias, UML e plano (C, D, E e G) podem atrasar até o primeiro PR de feature. O envio no AVA (S) tem 1 dia, porque o AVA fecha em 07/12, às 23:59.
-- **Marcos no GitHub:** It1 · Planejamento (02/12), It2 · Construção (04/12, com a tag `v2.0.0-rc1`) e It3 · Entrega (05/12, com a tag `v2.0.0`). Marco não é entregável (Sommerville, 2018, p. 641): o marco marca o fim de uma fase; o entregável é o que se entrega nele.
+## Gráfico de barras
 
+Mostra as datas planejadas em 01/12. As barras com vermelho (borda ou fundo) são as tarefas sem folga: o caminho crítico, mais a I e a Q. Cinza quer dizer concluída; lilás, em andamento; as outras ainda não começaram. A tarefa O foi cancelada (M09). A aba A04 da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx) traz as mesmas barras, dia a dia.
+
+```mermaid
+gantt
+    title Release 2.0 · plano de 01/12
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    tickInterval 1day
+    todayMarker off
+    section Tarefas
+    A · Repositório e issues               :crit, done, a, 2026-12-01, 1d
+    B · PR 0 ambiente e pipeline           :crit, done, b, 2026-12-02, 1d
+    C · BPMN                               :done, c, 2026-12-01, 2d
+    D · Histórias e MoSCoW                 :done, d, 2026-12-02, 1d
+    E · Plano A01 a A08                    :done, e, 2026-12-01, 2d
+    F · Caracterização e camadas           :crit, done, f, 2026-12-02, 1d
+    G · UML, dados e protótipo             :done, g, 2026-12-02, 2d
+    H · F1 Saldo e vigência                :crit, done, h, 2026-12-03, 1d
+    I · F2 Minhas pendências               :crit, done, i, 2026-12-04, 1d
+    J · F3 Alerta de atraso                :crit, done, j, 2026-12-04, 1d
+    K · Defeitos de tela                   :crit, done, k, 2026-12-04, 1d
+    L · ADRs, README e retomada            :done, l, 2026-12-03, 2d
+    M · Merge na main e tag rc1            :crit, done, m, 2026-12-04, 1d
+    N · Teste de retomada                  :crit, done, n, 2026-12-05, 1d
+    O · Vídeo de reserva (cancelada, M09)  :o, 2026-12-05, 1d
+    P · Release v2.0.0                     :crit, done, p, 2026-12-05, 1d
+    Q · Slides, A09 a A12 e Ficha 10       :crit, active, q, 2026-12-05, 1d
+    R · Ensaio                             :crit, r, 2026-12-06, 1d
+    S · Envio no AVA                       :s, 2026-12-06, 1d
+    T · Defesa final                       :milestone, crit, t, 2026-12-07, 0d
+```
+
+## Caminho crítico e folgas
+
+- **Caminho crítico:** A → B → F → H → J → K → M → N → P → R → T, com folga zero. Se uma dessas tarefas atrasa, a defesa atrasa junto.
+- **Também sem folga:** a I (F2), que corre no mesmo dia da J e é exigida pelo merge (M), e a Q (slides, A09 a A12 e Ficha 10), porque o ensaio depende dela.
+- **O que fazer se atrasar:** um atraso nessas tarefas consome a reserva de horas do [A05](A05-estimativas.md). Quando a reserva acaba, corta-se escopo pela linha de corte (R1), nunca a data.
+- **Folgas:** BPMN, histórias, plano e UML (C, D, E e G) podiam atrasar até o primeiro PR de feature. O envio no AVA (S) tem 1 dia de folga, porque o AVA fecha em 07/12, às 23:59.
+- **Em 04/12, à noite:** o caminho crítico está concluído até a P. Faltam o ensaio (R) e a defesa (T); a Q está em andamento.
+
+## Marcos
+
+No GitHub, os marcos são It1 · Planejamento (02/12), It2 · Construção (04/12, com a tag `v2.0.0-rc1`) e It3 · Entrega (05/12, com a tag `v2.0.0`). O último marco é a defesa final (T), em 07/12.
+
+Marco não é entregável (Sommerville, 2018, p. 641): o marco marca o fim de uma fase; o entregável é o que se entrega nele.

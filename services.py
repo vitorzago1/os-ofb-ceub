@@ -1,7 +1,7 @@
 """Regras de negócio da Release 2.0, separadas das rotas para poderem ser testadas sozinhas.
 
 Cada função cita a regra (RN) que implementa. A ligação entre regra, código e teste
-fica na matriz de rastreabilidade (docs/rastreabilidade.md).
+fica na matriz de rastreabilidade (docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
 """
 
 from datetime import datetime, timedelta, timezone
