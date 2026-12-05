@@ -8,7 +8,7 @@ Só documentação; o código é o da `2.0.0`.
 
 ### Alterado
 
-- A pasta `docs/` foi reorganizada pelos oito critérios do Projeto Integrador, em pastas numeradas de `01-jornada-evidenciada` a `08-apresentacao-e-defesa`, mais `09-fichas-do-caderno` e `10-checklist-final.md`. Cada documento ficou num arquivo próprio, e os textos foram revisados para uma linguagem mais simples. O `GUIA_GIT.md` foi para `docs/04-ambiente-implementacao-e-versionamento/`.
+- A pasta `docs/` foi reorganizada pelos oito critérios do Projeto Integrador, em pastas numeradas de `01-jornada-evidenciada` a `08-apresentacao-e-defesa`, mais `09-fichas-do-caderno` e `10-checklist-final.md` (PR #39). Cada documento ficou num arquivo próprio, e os textos foram revisados para uma linguagem mais simples. O `GUIA_GIT.md` foi para `docs/04-ambiente-implementacao-e-versionamento/`.
 - Vídeo de reserva da demonstração fora do plano (A10, M09) (PR #38). A Ficha 10 deixou de dizer que o repositório é privado (PR #37).
 
 ### Adicionado

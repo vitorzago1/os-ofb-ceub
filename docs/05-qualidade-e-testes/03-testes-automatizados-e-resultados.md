@@ -51,7 +51,7 @@ Cada teste leva o código da regra ou do defeito no nome (`test_rn01_...`, `test
 | O quê | Quando | Quem | Por quê |
 | --- | --- | --- | --- |
 | Rodar o roteiro A do README no notebook da apresentação, depois de `flask --app app seed`, no navegador | ensaio de domingo, 06/12/2026 | Matheus, que responde pela demonstração ([A06](../06-gerenciamento-do-projeto/A06-raci.md)); Vitor, dono do risco R2 ([A07](../06-gerenciamento-do-projeto/A07-riscos.md)) | O `test_roteiro_demo` prova os passos no código, mas não a máquina nem o navegador do dia. O seed cria as datas a partir de hoje, então os dados precisam ser gerados no próprio notebook |
-| Conferir o check `testes` verde no PR desta branch (`vitor/entrega-organizada`) antes do merge | antes do envio no AVA (até 07/12/2026, 23:59) | Vitor (M06) | A branch ainda não tem PR; o pipeline só roda quando o PR for aberto |
+| Conferir o check `testes` verde no [PR #39](https://github.com/vitorzago1/os-ofb-ceub/pull/39) antes do merge | antes do envio no AVA (até 07/12/2026, 23:59) | Vitor (M06) | PR aberto em 04/12, à noite; o pipeline roda a cada novo commit nele |
 | Repetir o teste de retomada com um colega de outra equipe | opcional, se der tempo até a defesa | Gabriel organiza ([roteiro de retomada](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md), seção 9) | O teste de 04/12 foi feito pela ferramenta de IA, não por outra equipe ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08). Na ocasião, os 95 testes passaram no clone novo, com 93% de cobertura |
 
 > **Falta:** o resultado do roteiro no notebook da apresentação (06/12). Depois do ensaio, anotar aqui a data, quem rodou e se cada passo deu o resultado esperado.
