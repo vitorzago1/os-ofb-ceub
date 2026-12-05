@@ -10,7 +10,7 @@ Para quem vai assumir o OS/OFB sem a ajuda do grupo: como subir, configurar, ver
 | `v2.0.0-rc1` | Release 2.0 completa, antes do teste de retomada |
 | `v2.0.0` | Release 2.0 confirmada pelo teste de retomada |
 
-As mudanças de cada versão estão no [CHANGELOG.md](../CHANGELOG.md) e nas notas da release, no GitHub (aba Releases). Com o sistema no ar, `GET /health` mostra a versão que está rodando.
+As mudanças de cada versão estão no [CHANGELOG.md](../../CHANGELOG.md) e nas notas da release, no GitHub (aba Releases). Com o sistema no ar, `GET /health` mostra a versão que está rodando.
 
 ## 2. Subir do zero
 
@@ -74,7 +74,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo combinado do grupo, a main só recebe código por pull request com o pipeline verde (ver [GUIA_GIT.md](../GUIA_GIT.md)).
+O GitHub Actions roda os mesmos testes a cada push e a cada pull request. Pelo combinado do grupo, a main só recebe código por pull request com o pipeline verde (ver [GUIA_GIT.md](../04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md)).
 
 ## 7. Rollback e recuperação
 
@@ -105,7 +105,7 @@ Um colega de outra equipe, que nunca viu o projeto, sobe o sistema numa máquina
 
 **Ensaio interno em 04/12 (não substitui o teste com outra equipe).** Feito pelo grupo, com a ferramenta de IA, num clone novo do branch do PR #33, num Mac com macOS 26 e Python 3.12, seguindo só o README: o sistema subiu em 13 segundos (o pip usou o cache da máquina; numa máquina limpa ele baixa os pacotes), o `/health` respondeu ok, o login do gestor abriu o painel e "Minhas pendências", e os 95 testes passaram com 93% de cobertura. Achado: `http://localhost:5000` responde 403 no macOS, porque o Receptor AirPlay usa a mesma porta; o README e a seção 8 passaram a avisar.
 
-**Teste de retomada em 04/12.** Feito pela ferramenta de IA, a pedido do Vitor, e não por um colega de outra equipe: o grupo não tinha tempo de organizar o teste ([A10](gestao/A10_mudancas.md), M08). Por isso ele prova que o README basta para subir o sistema do zero, mas não que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, o teste é repetido com um colega e registrado aqui.
+**Teste de retomada em 04/12.** Feito pela ferramenta de IA, a pedido do Vitor, e não por um colega de outra equipe: o grupo não tinha tempo de organizar o teste ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08). Por isso ele prova que o README basta para subir o sistema do zero, mas não que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, o teste é repetido com um colega e registrado aqui.
 
 | Item | Registro |
 | --- | --- |

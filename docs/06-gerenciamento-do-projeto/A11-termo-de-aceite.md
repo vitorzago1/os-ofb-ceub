@@ -11,6 +11,6 @@ Encerrar é aceitar formalmente, transferir e aprender (Sommerville, 2018, seç�
 | Lições aprendidas registradas | A12 com as lições L1 a L5 | Atendido (PR #34, na main pelo #35) | Felipe |
 | Aceite do patrocinador | Professor Uender Amaral · 07/12/2026, pedido no slide 21 | Pendente: 07/12 | Professor |
 
-**Ensaio interno da retomada (04/12).** Antes do teste oficial, o grupo subiu o sistema num clone novo, seguindo só o README: no ar em 13 segundos, `/health` ok, login ok e 95 testes passando. Ele não substitui o teste com outra equipe, mas achou um problema real: no macOS, `localhost:5000` responde 403 por causa do Receptor AirPlay. O README passou a avisar ([retomada, seção 9](../retomada.md#9-teste-de-retomada)).
+**Ensaio interno da retomada (04/12).** Antes do teste oficial, o grupo subiu o sistema num clone novo, seguindo só o README: no ar em 13 segundos, `/health` ok, login ok e 95 testes passando. Ele não substitui o teste com outra equipe, mas achou um problema real: no macOS, `localhost:5000` responde 403 por causa do Receptor AirPlay. O README passou a avisar ([retomada, seção 9](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md#9-teste-de-retomada)).
 
 **Critério de sucesso do Termo de Abertura:** prazo cumprido, critérios de aceitação atendidos, pipeline verde e aceite do professor. O pedido de aceite é feito no slide 21, em 07/12. Depois da defesa, este arquivo recebe a data e a decisão do professor.

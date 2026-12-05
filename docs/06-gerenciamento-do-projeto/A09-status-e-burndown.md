@@ -6,7 +6,7 @@ Planejado contra feito, dia a dia. Sommerville (2018, seção 23.2.2) pede rever
 
 ## Como é medido
 
-- **Escopo:** as 16 tarefas do [A05](plano.md#a05-estimativas) que têm entrega verificável, somando 70,4 h. As tarefas contínuas, status diário e reuniões, ficam de fora.
+- **Escopo:** as 16 tarefas do [A05](A05-estimativas.md) que têm entrega verificável, somando 70,4 h. As tarefas contínuas, status diário e reuniões, ficam de fora.
 - **Linha ideal:** as 70,4 h caindo por igual nos seis dias.
 - **Feito:** a tarefa conta no dia em que entrou na `main` por um PR com o pipeline verde, que é a definição de pronto da Ficha 7 (até 04/12 ela pedia também a aprovação de outro integrante; ver M06). O que fica fora do repositório conta no dia em que foi publicado.
 - **PR aberto:** a tarefa conta no dia em que o PR foi aberto com o pipeline verde. Mostra o trabalho que esperava o merge.
@@ -34,7 +34,7 @@ VP é o valor planejado e VA o valor agregado, os dois acumulados em horas estim
 
 ## Revisão das iterações
 
-**It1 · Planejamento (marco em 02/12).** Planejado: repositório, issues, PR 0, plano e modelos. Feito: repositório, linha de base `v1.0.0` e as 22 issues em 01/12; o PR 0 foi aberto em 01/12 e entrou na `main` em 03/12, um dia depois do marco. O plano ficou como rascunho no documento da proposta e só entrou no Kit em 04/12 ([A10](A10_mudancas.md), M05). Lição: L1.
+**It1 · Planejamento (marco em 02/12).** Planejado: repositório, issues, PR 0, plano e modelos. Feito: repositório, linha de base `v1.0.0` e as 22 issues em 01/12; o PR 0 foi aberto em 01/12 e entrou na `main` em 03/12, um dia depois do marco. O plano ficou como rascunho no documento da proposta e só entrou no Kit em 04/12 ([A10](A10-registro-de-mudancas.md), M05). Lição: L1.
 
 **It2 · Construção (marco em 04/12).** Planejado: F1, F2, F3, os defeitos Must, a documentação e a tag `v2.0.0-rc1`. Feito: tudo entrou na `main` em 04/12, no fim da tarde, e a tag `v2.0.0-rc1` saiu no dia do marco. Lições: L2 a L5, e a L1 de novo (PRs #30 a #34).
 

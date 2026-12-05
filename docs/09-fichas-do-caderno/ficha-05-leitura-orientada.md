@@ -12,7 +12,7 @@ Sair da opinião e chegar à fundamentação. Responsável: Gabriel (processo, r
 
 **Conceito com minhas palavras:** cada regra precisa de um "endereço". Se eu sei qual função implementa a RN-02 e quais testes conferem a RN-02, consigo responder, antes de mexer, o que pode quebrar e como vou saber que não quebrou. Sem essa ligação, mudar uma regra é adivinhar.
 
-**Decisão do projeto relacionada:** dar um código a cada regra de negócio da Release 2.0 (RN-01 a RN-05) e a cada defeito (D01 a D22), e usar esse código no nome dos testes (`test_rn01_...`, `test_d04_...`). A ligação regra → código → teste → PR fica em [docs/rastreabilidade.md](../rastreabilidade.md), e os testes de uma regra rodam com `pytest -k rn02`.
+**Decisão do projeto relacionada:** dar um código a cada regra de negócio da Release 2.0 (RN-01 a RN-05) e a cada defeito (D01 a D22), e usar esse código no nome dos testes (`test_rn01_...`, `test_d04_...`). A ligação regra → código → teste → PR fica em [docs/rastreabilidade.md](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md), e os testes de uma regra rodam com `pytest -k rn02`.
 
 **Alternativa considerada e motivo do descarte:** deixar os requisitos só como histórias nas issues, sem código e sem ligação com os testes. Foi descartada porque não responde à pergunta "qual requisito este teste protege?": seria preciso ler cada teste para descobrir. Também não mostraria quais regras críticas estão sem teste, como a segregação de funções (D21).
 

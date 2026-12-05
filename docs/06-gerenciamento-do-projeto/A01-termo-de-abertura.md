@@ -1,6 +1,6 @@
 # A01 · Termo de Abertura do Projeto
 
-Autoriza o projeto e nomeia quem decide (Sommerville, 2018, seção 23.2.1). Linha de base de 01/12/2026; o que mudou depois está no [A10](A10_mudancas.md).
+Autoriza o projeto e nomeia quem decide (Sommerville, 2018, seção 23.2.1). Linha de base de 01/12/2026; o que mudou depois está no [A10](A10-registro-de-mudancas.md).
 
 | Campo | Conteúdo |
 | --- | --- |

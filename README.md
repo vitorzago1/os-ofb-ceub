@@ -14,7 +14,7 @@ Projeto Integrador de Engenharia de Software (CEUB, 2026), evolução do código
 | **F2 · Minhas pendências** | Cada papel vê numa tela só as ordens que esperam uma ação dele, com o total no menu. Para o admin, a tela se chama "Todas em aberto". | RN-04 |
 | **F3 · Alerta de atraso** | Ordem emitida com prazo vencido ganha o selo "Atrasada há N dias". O painel conta as atrasadas e a lista tem o filtro "Só atrasadas". | RN-05 |
 
-Também entraram: as regras separadas em `workflow.py` e `services.py` (ADR-002), 15 dos 22 defeitos levantados tratados, o D08 em parte (ver [rastreabilidade](docs/rastreabilidade.md)), telas no padrão brasileiro (valores, datas, status com acento, hora de Brasília), CSV que abre em colunas no Excel, telas de erro próprias e a rota `/health`.
+Também entraram: as regras separadas em `workflow.py` e `services.py` (ADR-002), 15 dos 22 defeitos levantados tratados, o D08 em parte (ver [rastreabilidade](docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md)), telas no padrão brasileiro (valores, datas, status com acento, hora de Brasília), CSV que abre em colunas no Excel, telas de erro próprias e a rota `/health`.
 
 ## Requisitos
 
@@ -41,7 +41,7 @@ cp .env.example .env
 python app.py
 ```
 
-Acesse `http://127.0.0.1:5000` depois que o terminal mostrar `Running on http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost` (e em `127.0.0.1`, enquanto o sistema ainda não subiu). Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/retomada.md).
+Acesse `http://127.0.0.1:5000` depois que o terminal mostrar `Running on http://127.0.0.1:5000`. No macOS, use esse endereço, e não `localhost:5000`: o Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost` (e em `127.0.0.1`, enquanto o sistema ainda não subiu). Para usar outra porta, suba com `flask --app app run --port 5001`. O `python app.py` cria o banco e os dados de demonstração e sobe o sistema. Para só preparar o banco, sem subir o servidor, use `flask --app app seed`; para subir depois, `flask --app app run`. O passo a passo completo, com rollback e riscos, está em [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md).
 
 ## Usuários de demonstração
 
@@ -83,7 +83,7 @@ São 95 testes. Eles usam um banco em memória, recriado a cada teste, e não to
 | `workflow.py` | 100% |
 | Total | 93% |
 
-A estratégia, as técnicas e a planilha de casos estão em [docs/testes.md](docs/testes.md). Cada teste leva o código da regra ou do defeito no nome: `pytest -k rn01` roda só os testes da RN-01.
+A estratégia, as técnicas e a planilha de casos estão em [docs/testes.md](docs/05-qualidade-e-testes/01-plano-de-testes.md). Cada teste leva o código da regra ou do defeito no nome: `pytest -k rn01` roda só os testes da RN-01.
 
 ## Roteiro da demonstração
 
@@ -143,15 +143,15 @@ os-ofb-ceub/
 
 | Documento | Conteúdo |
 | --- | --- |
-| [docs/gestao/](docs/gestao/README.md) | plano de gestão: Kit A01 a A12 (planilha e texto), riscos, status com burndown, mudanças, aceite e lições |
-| [docs/retomada.md](docs/retomada.md) | subir do zero, configurações, saúde, rollback, riscos e teste de retomada |
-| [docs/adr/](docs/adr/) | decisões de arquitetura (ADR-001 a ADR-003) |
-| [docs/diagramas/](docs/diagramas/) | BPMN antes e depois, arquitetura, casos de uso, classes, sequência, estados, modelo de dados e capturas das telas novas |
-| [docs/rastreabilidade.md](docs/rastreabilidade.md) | regra → código → teste → PR (Ficha 3) |
-| [docs/testes.md](docs/testes.md) | estratégia e planilha de casos de teste |
-| [docs/fichas/](docs/fichas/) | fichas do Caderno de Dinâmicas |
+| [docs/gestao/](docs/06-gerenciamento-do-projeto/README.md) | plano de gestão: Kit A01 a A12 (planilha e texto), riscos, status com burndown, mudanças, aceite e lições |
+| [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md) | subir do zero, configurações, saúde, rollback, riscos e teste de retomada |
+| [docs/adr/](docs/07-sustentacao-e-encerramento/02-adrs/) | decisões de arquitetura (ADR-001 a ADR-003) |
+| [docs/diagramas/](docs/03-projeto-do-sistema/README.md) | BPMN antes e depois, arquitetura, casos de uso, classes, sequência, estados, modelo de dados e capturas das telas novas |
+| [docs/rastreabilidade.md](docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md) | regra → código → teste → PR (Ficha 3) |
+| [docs/testes.md](docs/05-qualidade-e-testes/01-plano-de-testes.md) | estratégia e planilha de casos de teste |
+| [docs/fichas/](docs/09-fichas-do-caderno/README.md) | fichas do Caderno de Dinâmicas |
 | [CHANGELOG.md](CHANGELOG.md) | o que mudou em cada versão |
-| [GUIA_GIT.md](GUIA_GIT.md) | como o grupo usa branch, commit, pull request e pipeline |
+| [GUIA_GIT.md](docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md) | como o grupo usa branch, commit, pull request e pipeline |
 
 ## Limitações conhecidas
 
@@ -165,7 +165,7 @@ os-ofb-ceub/
 
 ## Como contribuir
 
-Veja o [GUIA_GIT.md](GUIA_GIT.md): o passo a passo de branch, commit, pull request e pipeline que o grupo usa.
+Veja o [GUIA_GIT.md](docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md): o passo a passo de branch, commit, pull request e pipeline que o grupo usa.
 
 ## Uso de inteligência artificial
 
@@ -173,8 +173,8 @@ O plano de ensino da disciplina lista ferramentas de programação assistida por
 
 - **Ferramenta:** Claude Code (Anthropic), um assistente que lê o repositório, roda comandos e propõe mudanças no código.
 - **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; o Kit de gestão (A01 a A12), o burndown e as fichas do Caderno, a partir do plano de 01/12; configuração do repositório e do pipeline.
-- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/gestao/A12_licoes.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/gestao/A10_mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
-- **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
+- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso todos os commits estão nessa conta. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/06-gerenciamento-do-projeto/A12-licoes-aprendidas.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
+- **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" em [docs/retomada.md](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
 
 ## Ver o banco com o DB Browser for SQLite
 

@@ -1,6 +1,6 @@
 # Guia de Git do grupo
 
-Desde 04/12 o grupo usa só a conta do GitHub do Vitor ([A10](docs/gestao/A10_mudancas.md), M06). As mudanças são feitas pelo Vitor, com a ferramenta de IA, e os outros integrantes não precisam mexer no Git. Este guia mostra o caminho que toda mudança faz, para qualquer um saber explicar na arguição e para quem for retomar o projeto.
+Desde 04/12 o grupo usa só a conta do GitHub do Vitor ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). As mudanças são feitas pelo Vitor, com a ferramenta de IA, e os outros integrantes não precisam mexer no Git. Este guia mostra o caminho que toda mudança faz, para qualquer um saber explicar na arguição e para quem for retomar o projeto.
 
 ## Para rodar o projeto na sua máquina
 
@@ -9,7 +9,7 @@ git clone https://github.com/vitorzago1/os-ofb-ceub.git
 cd os-ofb-ceub
 ```
 
-Depois siga a seção de execução do [README.md](README.md) para criar a `.venv` e instalar as dependências.
+Depois siga a seção de execução do [README.md](../../README.md) para criar a `.venv` e instalar as dependências.
 
 ## O caminho de uma mudança: 8 passos
 
@@ -26,7 +26,7 @@ Depois siga a seção de execução do [README.md](README.md) para criar a `.ven
 
 Na mensagem do commit, comece com `feat:` quando for algo novo e com `fix:` quando for correção. Pode fazer quantos commits quiser na mesma branch: repita os passos 5 e 6.
 
-**Combinado do grupo:** nada entra na `main` sem PR e sem o pipeline verde. Como a conta é uma só, o GitHub não deixa o autor aprovar o próprio PR; por isso a aprovação de outro integrante saiu da definição de pronto (M06). Quando um PR é aberto em cima de outro (uma pilha), o merge vai de baixo para cima: primeiro o PR que aponta para a `main`. A lição [L1](docs/gestao/A12_licoes.md) conta o que aconteceu quando isso não foi seguido.
+**Combinado do grupo:** nada entra na `main` sem PR e sem o pipeline verde. Como a conta é uma só, o GitHub não deixa o autor aprovar o próprio PR; por isso a aprovação de outro integrante saiu da definição de pronto (M06). Quando um PR é aberto em cima de outro (uma pilha), o merge vai de baixo para cima: primeiro o PR que aponta para a `main`. A lição [L1](../06-gerenciamento-do-projeto/A12-licoes-aprendidas.md) conta o que aconteceu quando isso não foi seguido.
 
 ## Deu erro, e agora?
 

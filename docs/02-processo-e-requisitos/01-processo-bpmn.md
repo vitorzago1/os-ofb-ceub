@@ -96,7 +96,7 @@ O que mudou (em rosa):
 
 O evento é **não interruptivo** (borda tracejada no BPMN): quando o prazo vence, a tarefa "Entregar objeto" continua aberta e a contratada ainda pode entregar; o evento só abre o caminho da cobrança em paralelo.
 
-"Minhas pendências" (F2) não aparece no BPMN porque não é uma atividade do processo: é uma tela que mostra a cada papel as tarefas da sua raia. Ela está no diagrama de casos de uso ([uml.md](uml.md)).
+"Minhas pendências" (F2) não aparece no BPMN porque não é uma atividade do processo: é uma tela que mostra a cada papel as tarefas da sua raia. Ela está no diagrama de casos de uso ([uml.md](../03-projeto-do-sistema/README.md)).
 
 Base legal: emitir acima do saldo seria executar além do valor contratado sem a alteração formal que a lei exige (Lei 14.133/2021, arts. 124 e 125); o atraso injustificado sujeita a contratada a multa de mora (art. 162); os recebimentos provisório e definitivo estão no art. 140.
 
