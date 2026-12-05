@@ -16,7 +16,7 @@ Um incremento pequeno, testável e sustentável: a Release 2.0 "Saldo, prazos e 
 
 - It1 · Planejamento (01 a 03/12): repositório com a linha de base `v1.0.0`, os 22 defeitos registrados como issues, PR 0 com ambiente reproduzível, testes isolados e pipeline (#23), e o fluxo de Git simplificado para o grupo (#24).
 - It2 · Construção (04/12): testes de caracterização e camadas (#28), F1 (#29), F2 (#30), F3 (#31) e defeitos de tela (#32). Fecha com a tag `v2.0.0-rc1`.
-- It3 · Entrega (05/12): documentação, teste de retomada, vídeo reserva da demonstração e a tag `v2.0.0`.
+- It3 · Entrega (05/12): documentação, teste de retomada, vídeo reserva da demonstração e a tag `v2.0.0`. A retomada e a tag saíram em 04/12; o vídeo saiu do plano ([A10](../gestao/A10_mudancas.md), M09).
 
 **Funcionalidades explicitamente fora do escopo:** glosa com valor e valor líquido a pagar, cancelamento de OS/OFB, fiscais designados por contrato, anexos de evidência, termos de recebimento em PDF, notificações por e-mail, segregação de funções (D21) e publicação na nuvem.
 

@@ -44,11 +44,11 @@ O repositório está público desde 04/12, à noite (o Vitor mudou a visibilidad
 
 ## Próxima ação
 
-**Próxima ação da equipe:** gravar o vídeo de reserva da demonstração, ensaiar e enviar no AVA. Se der tempo, repetir o teste de retomada com um colega de outra equipe (M08).
+**Próxima ação da equipe:** ensaiar e enviar no AVA. O vídeo de reserva saiu do plano ([A10](../gestao/A10_mudancas.md), M09): se a demonstração falhar, o Matheus segue pelas telas do slide de Plano B. Se der tempo, repetir o teste de retomada com um colega de outra equipe (M08).
 
-**Responsável:** Matheus grava o vídeo; Felipe conduz o ensaio e envia no AVA. O repositório já está público (Vitor, 04/12).
+**Responsável:** Felipe conduz o ensaio e envia no AVA. O repositório já está público (Vitor, 04/12).
 
-**Prazo:** vídeo no sábado, 05/12; ensaio no domingo, 06/12; envio no AVA até 07/12, às 23:59.
+**Prazo:** ensaio no domingo, 06/12; envio no AVA até 07/12, às 23:59.
 
 **Link do repositório:** https://github.com/vitorzago1/os-ofb-ceub
 
