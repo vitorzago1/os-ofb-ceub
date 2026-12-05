@@ -20,8 +20,8 @@ Tudo o que era Must entrou na Release 2.0, menos uma parte do D08.
 | Item | Issue | Situação | Evidência |
 | --- | --- | --- | --- |
 | F1 · Saldo e vigência na emissão (RN-01, RN-02, RN-03) | [#25][i25] | Feito; issue fechada | PR #29 |
-| F2 · Minhas pendências (RN-04) | [#26][i26] | Feito; a issue ainda aparece aberta | PR #30, na `main` pelo PR #29 |
-| F3 · Alerta de atraso (RN-05) | [#27][i27] | Feito; a issue ainda aparece aberta | PR #31, na `main` pelo PR #29 |
+| F2 · Minhas pendências (RN-04) | [#26][i26] | Feito; issue fechada à mão em 04/12 | PR #30, na `main` pelo PR #29 |
+| F3 · Alerta de atraso (RN-05) | [#27][i27] | Feito; issue fechada à mão em 04/12 | PR #31, na `main` pelo PR #29 |
 | D01 · Python 3.9 do macOS sem `scrypt` | [#1][i1] | Feito; issue fechada | PR #23 |
 | D02 · testes no banco de desenvolvimento | [#2][i2] | Feito; issue fechada | PR #23 |
 | D03 · emissão sem saldo nem vigência | [#3][i3] | Feito; issue fechada | PR #29 (a própria F1) |
@@ -37,13 +37,13 @@ Os defeitos de tela e a rota `/health` entraram na 2.0. Três defeitos com rótu
 
 | Item | Issue | Situação | Evidência |
 | --- | --- | --- | --- |
-| D11 · hora em UTC nas telas | [#11][i11] | Feito; a issue ainda aparece aberta | PR #32 |
-| D12 · valores, status e CSV fora do padrão brasileiro | [#12][i12] | Feito; a issue ainda aparece aberta | PRs #31 e #32 |
+| D11 · hora em UTC nas telas | [#11][i11] | Feito; issue fechada à mão em 04/12 | PR #32 |
+| D12 · valores, status e CSV fora do padrão brasileiro | [#12][i12] | Feito; issue fechada à mão em 04/12 | PRs #31 e #32 |
 | D13 · evidência de 5 espaços aceita | [#13][i13] | Feito; issue fechada | PR #29 |
-| D14 · erros crus em inglês | [#14][i14] | Feito; a issue ainda aparece aberta | PR #32 |
-| D15 · roteiro do README incompleto | [#15][i15] | Feito; a issue ainda aparece aberta | PR #33, na `main` pelo PR #35 |
-| D16 · fórmula no CSV | [#16][i16] | Feito; a issue ainda aparece aberta | PR #32 |
-| D18 · ordem sem prazo derruba a lista | [#18][i18] | Feito; a issue ainda aparece aberta | PR #31 |
+| D14 · erros crus em inglês | [#14][i14] | Feito; issue fechada à mão em 04/12 | PR #32 |
+| D15 · roteiro do README incompleto | [#15][i15] | Feito; issue fechada à mão em 04/12 | PR #33, na `main` pelo PR #35 |
+| D16 · fórmula no CSV | [#16][i16] | Feito; issue fechada à mão em 04/12 | PR #32 |
+| D18 · ordem sem prazo derruba a lista | [#18][i18] | Feito; issue fechada à mão em 04/12 | PR #31 |
 | Rota `/health` (verificação de saúde, Fichas 4 e 8) | sem issue | Feito | PR #32 |
 | D09 · limite de login por IP | [#9][i9] | Não entrou; fica para a 2.1 | README, "Limitações conhecidas" |
 | D10 · auditoria aceita IP do cliente e não registra falhas | [#10][i10] | Não entrou; fica para a 2.1 | README, "Limitações conhecidas" |
@@ -78,7 +78,7 @@ O README registra ainda duas limitações da esteira que ficam para a 2.1: depoi
 - **A prioridade protege a data.** Pelo risco R1 ([A07](../06-gerenciamento-do-projeto/A07-riscos.md)), se o trabalho atrasar, corta-se escopo, nunca a data. Nenhum item Must foi cortado; o D08 ficou em parte (M04).
 - **Toda mudança de escopo passa pelo [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).** Das nove mudanças registradas, nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo, e as outras mudam o processo de trabalho.
 
-> **Falta:** fechar no GitHub as issues #26 (F2), #27 (F3), #11, #12, #14, #15, #16 e #18. O código delas já está na `main` desde 04/12, mas os PRs #30 a #33 foram juntados nas branches da pilha, e não na `main`, e o GitHub só fecha uma issue sozinho quando o PR entra na branch principal.
+As issues #26 (F2), #27 (F3), #11, #12, #14, #15, #16 e #18 foram fechadas à mão em 04/12, às 23:38. O código delas já estava na `main`, mas os PRs #30 a #33 foram juntados nas branches da pilha, e não na `main`, e o GitHub só fecha uma issue sozinho quando o PR entra na branch principal.
 
 > **Falta:** o motivo de D09, D10 e D22 (rótulo Should) e de D17, D19 e D20 (rótulo Could) terem ficado para a 2.1. Esse motivo não está registrado na Ficha 7, no A10 nem nas issues.
 

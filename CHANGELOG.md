@@ -21,6 +21,7 @@ Só documentação; o código é o da `2.0.0`.
 - Vários textos diziam que o pipeline roda "a cada push". Ele roda a cada push na `main` e a cada pull request, como está no `testes.yml` desde o PR #23.
 - O README dizia que todos os commits estão na conta do Vitor. Os commits de merge dos PRs #23, #30, #31, #32 e #34 saíram das contas do Matheus e do Gabriel.
 - Referência completa de Humble e Farley (2010), que a Ficha 8 já citava.
+- As issues #11, #12, #14, #15, #16, #18, #26 e #27, resolvidas na `2.0.0`, tinham ficado abertas porque os PRs delas entraram em branches da pilha. Foram fechadas à mão no GitHub, e os documentos passaram a mostrar isso.
 
 ## [2.0.0] - 2026-12-04
 

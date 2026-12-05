@@ -42,7 +42,7 @@ O [A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md) define sucesso 
 | Registrar a data e a decisão do professor | depois da defesa | Felipe | [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) |
 | Opcional: repetir o teste de retomada com um colega de outra equipe (M08) | se der tempo até a defesa | Gabriel organiza | [roteiro de retomada, seção 9](03-roteiro-de-retomada.md#9-teste-de-retomada) e A11 |
 
-> **Falta:** fechar no GitHub as issues que o CHANGELOG dá como resolvidas na 2.0, mas que continuam abertas: #11 (D11), #12 (D12), #14 (D14), #15 (D15), #16 (D16), #18 (D18), #26 (F2) e #27 (F3). Ao fechar, citar o PR da correção (ver a [documentação da release](01-documentacao-da-release.md)). Pela RACI do [A06](../06-gerenciamento-do-projeto/A06-raci.md), as issues são do Vitor.
+As issues que o CHANGELOG dá como resolvidas na 2.0 e que tinham ficado abertas, #11 (D11), #12 (D12), #14 (D14), #15 (D15), #16 (D16), #18 (D18), #26 (F2) e #27 (F3), foram fechadas à mão em 04/12, às 23:38, cada uma com o PR da correção (ver a [documentação da release](01-documentacao-da-release.md)). Pela RACI do [A06](../06-gerenciamento-do-projeto/A06-raci.md), as issues são do Vitor.
 
 ### Para as próximas versões
 

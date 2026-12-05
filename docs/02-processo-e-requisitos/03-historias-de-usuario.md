@@ -7,8 +7,8 @@ O texto das histórias, das regras e dos critérios é o mesmo das issues [#25](
 | História | Papel | Prioridade | Marco | Implementada em | Issue no GitHub |
 | --- | --- | --- | --- | --- | --- |
 | F1 · Saldo e vigência na emissão de OS/OFB | gestor do contrato | Must | It2 · Construção | PR #29, na `main` em 04/12 | #25, fechada |
-| F2 · Minhas pendências | fiscal técnico | Must | It2 · Construção | PR #30, na `main` em 04/12 pelo PR #29 | #26, ainda aberta (ver a nota no [backlog](04-backlog-moscow.md)) |
-| F3 · Alerta de atraso | gestor do contrato | Must | It2 · Construção | PR #31, na `main` em 04/12 pelo PR #29 | #27, ainda aberta (ver a nota no [backlog](04-backlog-moscow.md)) |
+| F2 · Minhas pendências | fiscal técnico | Must | It2 · Construção | PR #30, na `main` em 04/12 pelo PR #29 | #26, fechada à mão em 04/12 (ver a nota no [backlog](04-backlog-moscow.md)) |
+| F3 · Alerta de atraso | gestor do contrato | Must | It2 · Construção | PR #31, na `main` em 04/12 pelo PR #29 | #27, fechada à mão em 04/12 (ver a nota no [backlog](04-backlog-moscow.md)) |
 
 ## F1 · Saldo e vigência na emissão de OS/OFB (issue #25)
 

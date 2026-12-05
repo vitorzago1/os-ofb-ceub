@@ -17,6 +17,6 @@ Critério 5 da rubrica do PI: suíte de testes passando no pipeline, cobertura m
 | --- | --- |
 | Suíte passando no pipeline | 95 testes, 95 passaram na máquina local (`pytest -q`, 23:03) e no pipeline da `main` (execução 47463462247, 22:46) |
 | Cobertura medida | 93% no total (linha e ramo), 90% no `app.py` e 100% no `models.py`; medida em toda execução do pipeline |
-| Defeitos registrados como issues | 22 issues (#1 a #22): 14 corrigidos, 1 em parte (D08) e 7 abertos. No GitHub, 8 estão fechadas e 14 abertas, porque 6 corrigidas ainda não foram fechadas |
+| Defeitos registrados como issues | 22 issues (#1 a #22): 14 corrigidos e fechados no GitHub, 1 em parte (D08) e 7 abertos |
 
-> **Falta:** o resultado do roteiro da demonstração no notebook da apresentação (ensaio de 06/12) e o fechamento das issues #11, #12, #14, #15, #16 e #18 no GitHub. Detalhes em [03](03-testes-automatizados-e-resultados.md) e [06](06-registro-de-defeitos.md).
+> **Falta:** o resultado do roteiro da demonstração no notebook da apresentação (ensaio de 06/12). Detalhes em [03](03-testes-automatizados-e-resultados.md).
