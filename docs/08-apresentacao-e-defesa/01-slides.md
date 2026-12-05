@@ -169,7 +169,7 @@ História da F1, com critério no formato Dado, Quando, Então:
 | Contratada | Consultar pendências |
 | Administrador | Consultar pendências; Acompanhar ordens atrasadas |
 
-- Os outros quatro casos de uso não mudaram.
+- Os outros quatro casos de uso já existiam na v1.0.0 ("Gerenciar contratos" ganhou a RN-03).
 
 Versão completa: [casos de uso](../03-projeto-do-sistema/03-uml-casos-de-uso.md).
 

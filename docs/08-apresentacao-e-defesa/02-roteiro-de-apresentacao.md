@@ -75,7 +75,7 @@ Para citar: Vazquez e Simões (2016), regras de negócio e histórias; Sommervil
 
 ### Slide 10 · Casos de uso (UML) — Gabriel, cerca de 35 s
 
-"No diagrama de casos de uso, em rosa, estão os três casos novos. 'Validar saldo e vigência' é incluído, com include, em 'Emitir OS/OFB': toda emissão passa por ele. Essa é a F1. 'Consultar pendências' serve a todos os papéis, e cada um vê só o que depende dele: é a F2. 'Acompanhar ordens atrasadas' é do gestor e do administrador, pelo painel e pelo filtro: é a F3. Os outros quatro casos, gerenciar contratos, registrar etapa da esteira, exportar relatórios e consultar auditoria, não mudaram."
+"No diagrama de casos de uso, em rosa, estão os três casos novos. 'Validar saldo e vigência' é incluído, com include, em 'Emitir OS/OFB': toda emissão passa por ele. Essa é a F1. 'Consultar pendências' serve a todos os papéis, e cada um vê só o que depende dele: é a F2. 'Acompanhar ordens atrasadas' é do gestor e do administrador, pelo painel e pelo filtro: é a F3. Os outros quatro casos já existiam: gerenciar contratos, que ganhou a RN-03, registrar etapa da esteira, exportar relatórios e consultar auditoria."
 
 Para citar: Dennis, Wixom e Roth (2014), modelagem; Sommerville (2018), cap. 5, modelagem de sistemas.
 
