@@ -110,9 +110,9 @@ O que mudou em cada versão está no [CHANGELOG.md](../../CHANGELOG.md). Para vo
 O PR que resolve uma issue leva `Closes #N` na descrição, para o GitHub fechar a issue no merge. Em 04/12, à noite, 9 issues estavam fechadas (#1 a #7, #13 e #25) e 16 abertas. Das abertas:
 
 - **Continuam abertas de propósito**, para a 2.1 ou a 3.0: #8 (D08, na parte do vínculo da contratada com o contrato), #9, #10, #17, #19, #20, #21 e #22.
-- **Já estão resolvidas na `v2.0.0`, mas ficaram abertas:** #11, #12, #14 e #16 (PR #32), #15 (PR #33), #18 e #27 (PR #31) e #26 (PR #30). Esses PRs tinham `Closes`, mas foram juntados em branches da pilha, e o GitHub só fecha a issue sozinho quando o PR entra na branch principal.
+- **Já estavam resolvidas na `v2.0.0`, mas tinham ficado abertas:** #11, #12, #14 e #16 (PR #32), #15 (PR #33), #18 e #27 (PR #31) e #26 (PR #30). Esses PRs tinham `Closes`, mas foram juntados em branches da pilha, e o GitHub só fecha a issue sozinho quando o PR entra na branch principal.
 
-> **Falta:** fechar à mão, no GitHub, as issues #11, #12, #14, #15, #16, #18, #26 e #27, com um comentário que aponte o PR da correção e a `v2.0.0`.
+Às 23:38 de 04/12, essas oito foram fechadas à mão, cada uma com um comentário que aponta o PR da correção e a `v2.0.0`. Desde então são 17 issues fechadas e 8 abertas, todas de propósito.
 
 ## O pipeline como condição para o merge
 
