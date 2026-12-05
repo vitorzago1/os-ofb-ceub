@@ -1,0 +1,30 @@
+# Ficha 3 · Matriz de rastreabilidade requisito-teste
+
+**Ficha 3 de 10** · Tema: rastreabilidade requisito-teste · Responsável: Gabriel · Situação em 04/12/2026
+
+*Todo teste protege um requisito; todo requisito crítico tem um teste.*
+
+Esta ficha traz só os requisitos críticos do OS/OFB: as cinco regras de negócio da Release 2.0 (RN-01 a RN-05) e três requisitos que já existiam na `v1.0.0` (senha, acesso com login e esteira de fiscalização). A matriz completa, que inclui também a tela da F1, a rota `/health`, o roteiro da demonstração e os defeitos tratados, está em [Matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
+
+A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Por exemplo: para mudar a RN-02, a tabela mostra a função a mexer (`validar_emissao()`) e os testes que vão conferir a mudança. Cada teste leva o código da regra no nome, então `pytest -k rn02` roda só os testes da RN-02.
+
+Todos os testes abaixo rodam no pipeline do GitHub Actions a cada push na `main` e a cada pull request, e estão verdes na `main`.
+
+| ID | História ou regra | Código relacionado | Teste automatizado | Resultado / evidência |
+| --- | --- | --- | --- | --- |
+| RN-01 | O valor da nova OS/OFB não pode passar do saldo do contrato. Saldo = valor total − soma das ordens já emitidas. | `services.py`: `saldo()`, `validar_emissao()`; `app.py`: rota `order_new` | `test_rn01_valor_igual_ao_saldo_passa`, `test_rn01_valor_acima_do_saldo_e_bloqueado`, `test_rn01_saldo_soma_centavos_sem_erro_de_arredondamento`, `test_rn01_emissao_acima_do_saldo_nao_grava_e_mostra_o_aviso`, `test_rn01_emissao_dentro_do_saldo_grava` | Verde no pipeline. Entrou no PR #29 (issue #25, F1). |
+| RN-02 | O prazo fica entre a emissão (ou o início da vigência, se for depois) e o fim da vigência. Contrato vencido não recebe ordem. | `services.py`: `validar_emissao()`, `hoje_brasilia()` | `test_rn02_prazo_igual_a_hoje_passa_e_ontem_bloqueia`, `test_rn02_prazo_igual_ao_fim_passa_e_o_dia_seguinte_bloqueia`, `test_rn02_prazo_antes_do_inicio_da_vigencia_e_bloqueado`, `test_rn02_contrato_vencido_nao_recebe_ordem`, `test_rn02_emissao_com_prazo_vencido_nao_grava`, `test_hoje_segue_o_horario_de_brasilia` | Verde no pipeline. Entrou no PR #29 (issue #25, F1). |
+| RN-03 | Na edição do contrato, o valor total não fica abaixo do comprometido e a vigência não termina antes do maior prazo emitido. | `services.py`: `validar_edicao_contrato()`; `app.py`: rota `contract_edit` | `test_rn03_reducao_abaixo_do_comprometido_e_bloqueada`, `test_rn03_vigencia_antes_do_maior_prazo_e_bloqueada`, `test_rn03_edicao_abaixo_do_comprometido_nao_grava` | Verde no pipeline. Entrou no PR #29 (issue #25, F1). |
+| RN-04 | Uma ordem é pendência de um papel quando o status atual tem pelo menos uma ação permitida a esse papel. Ordem paga nunca é pendência. | `workflow.py`: `acoes_permitidas()`; `app.py`: `pendencias_do_papel()`, rota `/pendencias`, contador do menu | `test_rn04_pendencias_por_papel` (6 papéis), `test_rn04_contratada_ve_a_acao_objeto_entregue`, `test_rn04_recebimento_provisorio_aparece_so_para_o_fiscal_tecnico`, `test_rn04_menu_mostra_o_total_de_pendencias`, `test_rn04_admin_ve_todas_em_aberto`, `test_rn04_ordenacao_pelo_prazo_mais_proximo` | Verde no pipeline. Entrou no PR #30 (issue #26, F2). |
+| RN-05 | A ordem está atrasada quando hoje passou do prazo e o status ainda é "emitida". Dias de atraso = hoje − prazo. | `services.py`: `esta_atrasada()`, `dias_de_atraso()`; painel e filtro `?atrasadas=1` | `test_rn05_emitida_vencida_esta_atrasada`, `test_rn05_prazo_hoje_ainda_nao_esta_atrasada`, `test_rn05_entregue_nao_esta_atrasada` (3 status), `test_rn05_ordem_sem_prazo_nao_esta_atrasada`, `test_rn05_lista_mostra_atrasada_ha_1_dia`, `test_rn05_painel_conta_as_atrasadas`, `test_rn05_filtro_so_atrasadas`, `test_rn05_atrasadas_vem_primeiro_nas_pendencias` | Verde no pipeline. Entrou no PR #31 (issue #27, F3). |
+| RF-01 | A senha do usuário nunca é guardada em texto puro (o exemplo do Caderno). | `models.py`: `User.set_password()` | `test_senha_nao_fica_em_texto_puro` | Verde no pipeline. Entrou no PR #23. |
+| RF-02 | Só usuário autenticado acessa o sistema. | `app.py`: `@login_required`, rota `login_view` | `test_login_page`, `test_protected_redirect`, `test_login_and_dashboard` (os 3 testes originais) | Verde no pipeline. Já existia na `v1.0.0`. |
+| RF-03 | Esteira de fiscalização: cada status tem as ações e os papéis certos, de "emitida" a "paga", com as três voltas (não conformidade, não aderência, pendência documental). | `workflow.py`: `TRANSITIONS`, `acoes_permitidas()`; `app.py`: rota `transition` | `test_fluxo_completo_de_emitida_ate_paga`, `test_as_tres_voltas_da_esteira` (4 casos, 3 voltas), `test_matriz_papel_status_acao` (6 papéis), `test_papel_sem_permissao_recebe_aviso_e_a_ordem_nao_muda`, `test_evidencia_curta_nao_registra_a_etapa`, `test_ordem_paga_nao_tem_acao_para_ninguem`, `test_trilha_fica_em_ordem_quando_duas_etapas_tem_a_mesma_hora` | Verde no pipeline. Entrou no PR #28 (testes de caracterização) e no PR #32 (ordem da trilha). |
+
+**Requisito crítico ainda sem teste:** a segregação de funções (D21). Hoje o admin pode executar todos os passos, inclusive os da contratada. Como não há regra, não há teste; a regra e o teste entram junto com o vínculo entre usuário e contrato, na 3.0. O limite de tentativas de login (D09) também não tem teste e continua aberto.
+
+**Teste que não aponta requisito identificado:** na `v1.0.0`, o `test_login_page` só conferia um texto da página. Agora ele aponta o RF-02 (acesso com login). Os testes de formatação (`test_brl_...`) apontam o D12. Não há teste sem linha na [matriz completa](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
+
+**Correção de rastreabilidade a ser realizada e responsável:** quem abre um PR com regra nova acrescenta a linha na matriz no mesmo PR. O Gabriel mantém a matriz; o Vitor confere, na revisão, se cada teste novo leva o código da regra no nome.
+
+Referência: SOMMERVILLE (2018), cap. 4 — Engenharia de requisitos; cap. 8 — Teste de software.

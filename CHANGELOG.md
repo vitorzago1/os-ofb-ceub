@@ -2,6 +2,26 @@
 
 Formato baseado no Keep a Changelog. As versões seguem o versionamento semântico (SemVer).
 
+## [Não lançado]
+
+Só documentação; o código é o da `2.0.0`.
+
+### Alterado
+
+- A pasta `docs/` foi reorganizada pelos oito critérios do Projeto Integrador, em pastas numeradas de `01-jornada-evidenciada` a `08-apresentacao-e-defesa`, mais `09-fichas-do-caderno` e `10-checklist-final.md` (PR #39). Cada documento ficou num arquivo próprio, e os textos foram revisados para uma linguagem mais simples. O `GUIA_GIT.md` foi para `docs/04-ambiente-implementacao-e-versionamento/`.
+- Vídeo de reserva da demonstração fora do plano (A10, M09) (PR #38). A Ficha 10 deixou de dizer que o repositório é privado (PR #37).
+
+### Adicionado
+
+- Mapa de requisitos, histórias de usuário, backlog MoSCoW, modelo de desenvolvimento, linha do tempo, tecnologias, estrutura do código, organização do Git, resultados dos testes, cobertura, pipeline, registro de defeitos, quadro Kanban, documentação da release, roteiro da apresentação e Fichas 3 e 6 em arquivos próprios.
+- `docs/README.md`, com o índice das pastas, e `docs/10-checklist-final.md`, com o que está concluído, parcial ou pendente.
+
+### Corrigido
+
+- Vários textos diziam que o pipeline roda "a cada push". Ele roda a cada push na `main` e a cada pull request, como está no `testes.yml` desde o PR #23.
+- O README dizia que todos os commits estão na conta do Vitor. Os commits de merge dos PRs #23, #30, #31, #32 e #34 saíram das contas do Matheus e do Gabriel.
+- Referência completa de Humble e Farley (2010), que a Ficha 8 já citava.
+
 ## [2.0.0] - 2026-12-04
 
 Versão final da Release 2.0 "Saldo, prazos e pendências". Tem o mesmo código da `2.0.0-rc1`; muda só a documentação.
@@ -27,7 +47,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 - Documentação: roteiro de retomada, ADR-001 a ADR-003, diagramas, matriz de rastreabilidade, planilha de testes e fichas do Caderno.
 - Plano de gestão em `docs/gestao`: Kit A01 a A12 preenchido (planilha e texto), burndown do A09 e lições L1 a L5; fichas 1, 2, 9 e 10 (PR #34, na `main` pelo PR #35).
 - `GUIA_GIT.md` com o fluxo de trabalho do grupo (PR #24).
-- Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), a cada push e pull request (PR #23).
+- Pipeline de testes no GitHub Actions (`.github/workflows/testes.yml`), a cada push na `main` e a cada pull request (PR #23).
 - `.python-version`, `.gitignore`, `.env.example`, `requirements-dev.txt` e `pyproject.toml` (PR #23).
 
 ### Alterado
