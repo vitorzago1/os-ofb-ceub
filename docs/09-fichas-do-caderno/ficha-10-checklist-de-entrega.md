@@ -37,7 +37,7 @@ O Felipe envia até 07/12, às 23:59:
 
 - Link do repositório: https://github.com/vitorzago1/os-ofb-ceub
 - Link da release: https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0
-- Slides em PDF, exportados da apresentação.
+- Slides em PDF: [01-slides.pdf](../08-apresentacao-e-defesa/01-slides.pdf).
 - Kit de Artefatos preenchido: [Kit_Artefatos_OS_OFB_2.0.xlsx](../06-gerenciamento-do-projeto/Kit_Artefatos_OS_OFB_2.0.xlsx)
 - Nome dos arquivos e identificação do grupo no padrão que o AVA pedir.
 

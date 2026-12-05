@@ -1,6 +1,6 @@
 # Slides da apresentação (versão em texto)
 
-> **Falta:** exportar os slides em PDF e salvar nesta pasta como 01-slides.pdf.
+> Os 23 slides em PDF, um por página e sem as notas de fala, estão em [01-slides.pdf](01-slides.pdf). Se os slides mudarem, o PDF precisa ser gerado de novo.
 
 Apresentação de 07/12/2026: 23 slides. Os slides 1 a 21 são apresentados em cerca de 15 minutos; os slides 22 (Referências) e 23 (Plano B) são de apoio para a arguição. Este arquivo traz o texto principal de cada slide, para ler no GitHub. As falas estão no [roteiro de apresentação](02-roteiro-de-apresentacao.md).
 

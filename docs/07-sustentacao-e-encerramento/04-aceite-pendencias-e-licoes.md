@@ -34,8 +34,7 @@ O [A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md) define sucesso 
 | Pendência | Quando | Responsável | Onde fica registrado |
 | --- | --- | --- | --- |
 | Ensaio com o banco de perguntas: cada um explica a sua parte e a de um colega | domingo, 06/12 | Felipe conduz | [perguntas e respostas](../08-apresentacao-e-defesa/05-perguntas-e-respostas.md) |
-| Exportar os slides em PDF | até o envio no AVA | Felipe | `docs/08-apresentacao-e-defesa/01-slides.pdf` |
-| Envio no AVA: link do repositório, link da release, slides em PDF e Kit de Artefatos | até 07/12, às 23:59 | Felipe | [Ficha 10](../09-fichas-do-caderno/ficha-10-checklist-de-entrega.md) |
+| Envio no AVA: link do repositório, link da release, slides em PDF ([01-slides.pdf](../08-apresentacao-e-defesa/01-slides.pdf)) e Kit de Artefatos | até 07/12, às 23:59 | Felipe | [Ficha 10](../09-fichas-do-caderno/ficha-10-checklist-de-entrega.md) |
 | Defesa e pedido de aceite da Release 2.0 | segunda, 07/12 | os quatro; o pedido é no slide 21 | [roteiro da apresentação](../08-apresentacao-e-defesa/02-roteiro-de-apresentacao.md) |
 | Registrar a data e a decisão do professor | depois da defesa | Felipe | [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) |
 | Opcional: repetir o teste de retomada com um colega de outra equipe (M08) | se der tempo até a defesa | Gabriel organiza | [roteiro de retomada, seção 9](03-roteiro-de-retomada.md#9-teste-de-retomada) e A11 |
