@@ -24,9 +24,7 @@ Há um detalhe do SQLite: ele não tem um tipo decimal de verdade e guarda os va
 
 ## Justificativa
 
-Guardar um dado que pode ser calculado a partir de outros cria redundância, e um dado redundante pode ficar diferente da origem quando alguém esquece de atualizá-lo. É o problema que a normalização evita na modelagem de dados (Dennis, Wixom e Roth, 2014). Com o volume da demonstração, calcular na hora custa milissegundos. A escolha também segue a camada de serviço do ADR-002 (Sommerville, 2018, cap. 6, Projeto de arquitetura): a regra vira uma função pura, fácil de testar com datas e valores fixos.
-
-> **Falta:** indicar o capítulo de Dennis, Wixom e Roth (2014) que trata de modelagem de dados e normalização. O repositório cita só o tema, e o Caderno pede autor, obra e capítulo.
+Guardar um dado que pode ser calculado a partir de outros cria redundância, e um dado redundante pode ficar diferente da origem quando alguém esquece de atualizá-lo. É o problema que a normalização evita na modelagem de dados (Dennis, Wixom e Roth, 2014, cap. 6, Modelagem de dados). Com o volume da demonstração, calcular na hora custa milissegundos. A escolha também segue a camada de serviço do ADR-002 (Sommerville, 2018, cap. 6, Projeto de arquitetura): a regra vira uma função pura, fácil de testar com datas e valores fixos.
 
 ## Consequências positivas
 

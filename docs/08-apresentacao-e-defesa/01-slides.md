@@ -347,6 +347,7 @@ Situação do aceite: [aceite, pendências e lições](../07-sustentacao-e-encer
 - OBJECT MANAGEMENT GROUP. Business Process Model and Notation (BPMN): version 2.0, 2011.
 - POLO, Rodrigo Cantú. Validação e teste de software, 2020.
 - PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 9. ed., 2021.
+- PROJECT MANAGEMENT INSTITUTE. A guide to the project management body of knowledge (PMBOK guide). 8. ed., 2025.
 - SOMMERVILLE, Ian. Engenharia de software. 10. ed., 2018.
 - VARGAS, Ricardo Viana. Gerenciamento de projetos: estabelecendo diferenciais competitivos. 9. ed., 2018.
 - VAZQUEZ, Carlos Eduardo; SIMÕES, Guilherme Siqueira. Engenharia de requisitos: software orientado ao negócio, 2016.

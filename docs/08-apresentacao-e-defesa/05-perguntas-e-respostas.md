@@ -158,13 +158,11 @@ Pelo `.env.example`, que é o modelo do arquivo `.env`, e pela tabela de variáv
 | SQLite | o volume atual não justifica um servidor de banco; banco gerenciado na 3.0 | ADR-001 |
 | Saldo somado a cada abertura da lista de contratos | com o volume da demonstração, calcular custa milissegundos | ADR-003 |
 | Regras da esteira: fila depois de "Pendência documental" e ordem em correção sem prazo próprio | ficam para a 2.1 | README |
-| Rotas ainda leem os modelos direto para listar e gravar | não registrado | [arquitetura](../03-projeto-do-sistema/01-arquitetura.md) |
-| Log só no terminal, sem arquivo nem serviço central | não registrado | Ficha 4 |
-| Fuso fixo UTC−3 | não registrado | roteiro de retomada, seção 8 |
+| Rotas ainda leem os modelos direto para listar e gravar | o ADR-002 decidiu tirar das rotas só as regras (as decisões), e mover mais código aumentaria o risco de quebrar o que funcionava, o principal risco técnico do plano de 01/12 | [arquitetura](../03-projeto-do-sistema/01-arquitetura.md) |
+| Log só no terminal, sem arquivo nem serviço central | o plano de 01/12 pedia "rota /health e log de erros" (item Should, das Fichas 4 e 8); o log de erros no terminal atende isso, e arquivo ou serviço central não estavam no escopo | Ficha 4 |
+| Fuso fixo UTC−3 | o plano de 01/12 registra que o horário de Brasília é UTC−3, "sem horário de verão desde 2019"; se o horário de verão voltar, basta mudar `FUSO_BRASILIA` em `services.py` | roteiro de retomada, seção 8 |
 
 **Evidência:** [README](../../README.md), "Limitações conhecidas"; [roteiro de retomada, seção 8](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md#8-riscos-conhecidos); [Ficha 4](../09-fichas-do-caderno/ficha-04-clinica-de-sustentacao.md).
-
-> **Falta:** o motivo de três débitos não está registrado: as rotas que ainda leem os modelos direto, o log só no terminal e o fuso fixo UTC−3. O grupo precisa dizer por que os aceitou nesta entrega.
 
 ### B8. Qual autor e capítulo sustentam a escolha realizada?
 

@@ -9,13 +9,13 @@ A entrega é coletiva, mas na defesa cada integrante responde por qualquer parte
 | Integrante | Responsabilidade principal | Responsabilidade de apoio | Evidência de contribuição |
 | --- | --- | --- | --- |
 | Felipe | Gerente do projeto: Kit A01 a A12, quadro, riscos, status e envio no AVA | Par do Gabriel nos requisitos | Defesa da gestão (slides 1 a 7, 20 e 21) e envio no AVA. Os documentos de gestão foram redigidos com a ferramenta de IA a partir do plano do grupo ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M05). |
-| Gabriel | Processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | Par do Felipe; organização do teste de retomada com outra equipe | Defesa dos slides 8 a 14. O teste de retomada não foi feito com outra equipe: foi feito pela ferramenta de IA, a pedido do Vitor ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08). |
-| Matheus | Desenvolvimento da evolução: F1, F2, F3, camadas e ADRs | Par do Vitor | Merge do PR 0 (#23); demonstração (slides 15 a 17). |
+| Gabriel | Processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | Par do Felipe; organização do teste de retomada com outra equipe | Merges dos PRs #30, #31, #32 e #34 pela conta dele, em 04/12, entre 15h38 e 15h40 (sem aprovação, lição L1); defesa dos slides 8 a 14. O teste de retomada não foi feito com outra equipe: foi feito pela ferramenta de IA, a pedido do Vitor ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08). |
+| Matheus | Desenvolvimento da evolução: F1, F2, F3, camadas e ADRs | Par do Vitor | Aprovação e merge do PR 0 (#23), em 03/12; demonstração (slides 15 a 17). |
 | Vitor | Qualidade, ambiente e release: pipeline, testes, issues, tags e roteiro de retomada | Par do Matheus | Diagnóstico do D01 no Ciclo 1 (03/11); execução das mudanças com a ferramenta de IA, pela conta dele ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M03 e M06); merges e tag `v2.0.0-rc1` (04/12); slides 18 e 19. |
 
-Todos os commits estão na conta do Vitor, porque o grupo decidiu executar as mudanças com a ferramenta de IA (M03), e desde 04/12 só essa conta mexe no repositório (M06). A contribuição de cada um fica na apresentação e na arguição.
+Os commits de código estão na conta do Vitor, porque o grupo decidiu executar as mudanças com a ferramenta de IA (M03), e desde 04/12 só essa conta mexe no repositório (M06). As exceções são os merges citados acima, do Gabriel e do Matheus. A contribuição de cada um fica na apresentação e na arguição.
 
-> **Falta:** evidência que já exista da contribuição do Felipe e do Gabriel. Hoje a coluna aponta só a apresentação, que ainda vai acontecer. Se o grupo não tiver outra evidência, a coluna fica como está e a contribuição é provada na arguição.
+> **Falta:** evidência que já exista da contribuição do Felipe. Ele não tem atividade registrada no GitHub, e a coluna aponta só a apresentação, que ainda vai acontecer. Se o grupo não tiver outra evidência, a coluna fica como está e a contribuição é provada na arguição.
 
 | Marco | Objetivo da apresentação | Entrega mínima | Data pactuada |
 | --- | --- | --- | --- |

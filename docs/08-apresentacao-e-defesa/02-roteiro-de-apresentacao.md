@@ -158,7 +158,7 @@ Para citar: Sommerville (2018), seção 23.2.2 (A12).
 
 "Para fechar: o Termo de Abertura definiu o sucesso como prazo cumprido, critérios de aceitação atendidos, pipeline verde e o aceite do professor. Os três primeiros estão aqui, com evidência no repositório, e o registro está no A11. Por isso pedimos o seu aceite da Release 2.0. Obrigado! Estamos à disposição para as perguntas."
 
-Para citar: Sommerville (2018, p. 607), critérios de sucesso. O slide também cita o PMBOK para o encerramento; a referência completa ainda falta (ver [06-referencias.md](06-referencias.md)).
+Para citar: Sommerville (2018, p. 607), critérios de sucesso. As notas do slide também citam o PMBOK (PMI, 2025) para o encerramento; a referência completa está em [06-referencias.md](06-referencias.md).
 
 ---
 

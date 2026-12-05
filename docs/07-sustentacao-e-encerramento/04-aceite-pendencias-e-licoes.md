@@ -24,10 +24,8 @@ O [A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md) define sucesso 
 | Prazo cumprido | Atendido: a `v2.0.0` saiu em 04/12; o objetivo era até 06/12 | [página da release](https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0) |
 | Critérios de aceitação de F1, F2 e F3 | Atendido | testes `test_rn01` a `test_rn05` ([matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md)) |
 | Pipeline verde | Atendido: 95 testes e 93% de cobertura; `app.py` com 90% e `models.py` com 100%, acima da meta de 70% | aba Actions do repositório |
-| Grupo coeso | Sem registro próprio no A11 | ver a falta abaixo |
+| Grupo coeso | Pendente: os quatro apresentam e respondem à arguição individual em 07/12, cada um pela sua parte (A06) | A11, depois da defesa |
 | Aceite do professor | Pendente: pedido na defesa de 07/12 | A11, depois da defesa |
-
-> **Falta:** o A01 lista "grupo coeso" como critério de sucesso, mas o A11 não traz evidência para ele. O grupo precisa dizer como mostra esse critério ou tirá-lo da lista.
 
 ## 2. Pendências
 
