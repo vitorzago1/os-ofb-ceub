@@ -10,6 +10,9 @@ Só documentação; o código é o da `2.0.0`.
 
 - A pasta `docs/` foi reorganizada pelos oito critérios do Projeto Integrador, em pastas numeradas de `01-jornada-evidenciada` a `08-apresentacao-e-defesa`, mais `09-fichas-do-caderno` e `10-checklist-final.md` (PR #39). Cada documento ficou num arquivo próprio, e os textos foram revisados para uma linguagem mais simples. O `GUIA_GIT.md` foi para `docs/04-ambiente-implementacao-e-versionamento/`.
 - Vídeo de reserva da demonstração fora do plano (A10, M09) (PR #38). A Ficha 10 deixou de dizer que o repositório é privado (PR #37).
+- Pendências da documentação resolvidas a partir do plano de 01/12 e do histórico do GitHub: o motivo de D09, D10, D17, D19, D20 e D22 ficarem para a 2.1 (backlog) e dos três débitos aceitos (perguntas, B7); o critério "grupo coeso" do A01, que vira a arguição individual de 07/12; e a evidência do Gabriel e do Matheus na Ficha 9.
+- Planilha do Kit com os caminhos novos da `docs/` e os cards dos PRs #37 a #40 no quadro Kanban.
+- Referências: PMBOK (PMI, 2025), onde Vargas (2018) é usado (A01 e A03) e o capítulo de Dennis, Wixom e Roth no ADR-003. O slide de referências ganhou o PMBOK.
 
 ### Adicionado
 
@@ -22,6 +25,7 @@ Só documentação; o código é o da `2.0.0`.
 - O README dizia que todos os commits estão na conta do Vitor. Os commits de merge dos PRs #23, #30, #31, #32 e #34 saíram das contas do Matheus e do Gabriel.
 - Referência completa de Humble e Farley (2010), que a Ficha 8 já citava.
 - As issues #11, #12, #14, #15, #16, #18, #26 e #27, resolvidas na `2.0.0`, tinham ficado abertas porque os PRs delas entraram em branches da pilha. Foram fechadas à mão no GitHub, e os documentos passaram a mostrar isso.
+- O README e o registro de defeitos passam a dizer que o D22 fica para a 2.1, como o backlog e o CHANGELOG. A Ficha 8 deixou de chamar a publicação na nuvem de item Could: ela está fora do escopo no A01 e na Ficha 7.
 
 ## [2.0.0] - 2026-12-04
 

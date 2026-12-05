@@ -75,7 +75,7 @@ Para citar: Vazquez e Simões (2016), regras de negócio e histórias; Sommervil
 
 ### Slide 10 · Casos de uso (UML) — Gabriel, cerca de 35 s
 
-"No diagrama de casos de uso, em rosa, estão os três casos novos. 'Validar saldo e vigência' é incluído, com include, em 'Emitir OS/OFB': toda emissão passa por ele. Essa é a F1. 'Consultar pendências' serve a todos os papéis, e cada um vê só o que depende dele: é a F2. 'Acompanhar ordens atrasadas' é do gestor e do administrador, pelo painel e pelo filtro: é a F3. Os outros quatro casos, gerenciar contratos, registrar etapa da esteira, exportar relatórios e consultar auditoria, não mudaram."
+"No diagrama de casos de uso, em rosa, estão os três casos novos. 'Validar saldo e vigência' é incluído, com include, em 'Emitir OS/OFB': toda emissão passa por ele. Essa é a F1. 'Consultar pendências' serve a todos os papéis, e cada um vê só o que depende dele: é a F2. 'Acompanhar ordens atrasadas' é do gestor e do administrador, pelo painel e pelo filtro: é a F3. Os outros quatro casos já existiam: gerenciar contratos, que ganhou a RN-03, registrar etapa da esteira, exportar relatórios e consultar auditoria."
 
 Para citar: Dennis, Wixom e Roth (2014), modelagem; Sommerville (2018), cap. 5, modelagem de sistemas.
 
@@ -158,7 +158,7 @@ Para citar: Sommerville (2018), seção 23.2.2 (A12).
 
 "Para fechar: o Termo de Abertura definiu o sucesso como prazo cumprido, critérios de aceitação atendidos, pipeline verde e o aceite do professor. Os três primeiros estão aqui, com evidência no repositório, e o registro está no A11. Por isso pedimos o seu aceite da Release 2.0. Obrigado! Estamos à disposição para as perguntas."
 
-Para citar: Sommerville (2018, p. 607), critérios de sucesso. O slide também cita o PMBOK para o encerramento; a referência completa ainda falta (ver [06-referencias.md](06-referencias.md)).
+Para citar: Sommerville (2018, p. 607), critérios de sucesso. As notas do slide também citam o PMBOK (PMI, 2025) para o encerramento; a referência completa está em [06-referencias.md](06-referencias.md).
 
 ---
 

@@ -6,7 +6,7 @@
 
 | Elemento | Definição atual | Responsável | Evidência ou local |
 | --- | --- | --- | --- |
-| Ambiente de publicação | Máquina local com Python 3.12 (Windows, macOS ou Linux), servidor do Flask em `http://127.0.0.1:5000`. Não há publicação na nuvem nesta release (item Could, fora do escopo). | Vitor | README, [roteiro de retomada](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md) |
+| Ambiente de publicação | Máquina local com Python 3.12 (Windows, macOS ou Linux), servidor do Flask em `http://127.0.0.1:5000`. Não há publicação na nuvem nesta release (fora do escopo, como na Ficha 7 e no A01). | Vitor | README, [roteiro de retomada](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md) |
 | Versão e tag da release | `v2.0.0-rc1` marcada na `main` com o pipeline verde ao fim da It2; `v2.0.0` depois do teste de retomada, as duas em 04/12. Versionamento semântico. | Vitor | GitHub Releases, `CHANGELOG.md`, `GET /health` |
 | Configurações e segredos | Variáveis no `.env` (fora do Git), com modelo no `.env.example`, lidas pelo `config.py`. Risco aberto: chave padrão e senhas de demonstração no código (D22). | Vitor | `.env.example`, `config.py`, issue #22 |
 | Banco e dados iniciais | SQLite num arquivo (`os_ofb.db`). O comando `flask --app app seed` cria as tabelas, os usuários e o cenário da demonstração, e pode rodar de novo sem duplicar nada. O esquema é igual ao da `v1.0.0`. | Matheus (cenário), Vitor (comando) | `dados_demo.py`, [roteiro de retomada, seção 4](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md) |

@@ -64,7 +64,7 @@ Do README, seção "Limitações conhecidas":
 | --- | --- | --- |
 | D08, parte do vínculo com o contrato | 3.0 | o sistema não liga usuário a contrato; a contratada já não acessa Contratos nem Relatórios, mas ainda vê ordens de todos os contratos (M04) |
 | D21, segregação de funções | 3.0 | registrado como débito; a regra e o teste entram junto com o vínculo entre usuário e contrato |
-| D22, credenciais de demonstração | o README não define versão | chave secreta padrão no código e senhas na tela de login; a orientação é usar um `.env` com `SECRET_KEY` própria |
+| D22, credenciais de demonstração | 2.1 | chave secreta padrão no código e senhas na tela de login; as senhas servem à demonstração em sala, e a orientação é usar um `.env` com `SECRET_KEY` própria |
 | D09, D10, D17, D19 e D20 | 2.1 | limite de login, auditoria de falhas de login, clique duplo, busca e integridade do Bootstrap |
 
 ## Como registrar um defeito

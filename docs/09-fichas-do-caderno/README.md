@@ -40,4 +40,4 @@ Onde o modelo pede algo que o grupo ainda não tem, a ficha mostra um aviso **Fa
 | --- | --- | --- |
 | [1](ficha-01-jornada-do-ciclo-1.md) | As entregas do Ciclo 1 do Felipe, do Gabriel e do Matheus (atividade, data e onde estão no AVA) | Felipe, Gabriel e Matheus |
 | [2](ficha-02-radar-de-dominio.md) | A confirmação do próprio nível em cada dimensão do radar | Felipe, Gabriel e Matheus, no ensaio de 06/12 |
-| [9](ficha-09-acordo-de-equipe.md) | Evidência que já exista da contribuição do Felipe e do Gabriel (hoje a coluna aponta só a apresentação) | Felipe e Gabriel |
+| [9](ficha-09-acordo-de-equipe.md) | Evidência que já exista da contribuição do Felipe (hoje a coluna dele aponta só a apresentação e os documentos de gestão) | Felipe |

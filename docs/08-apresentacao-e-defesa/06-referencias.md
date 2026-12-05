@@ -22,13 +22,14 @@ POLO, Rodrigo Cantú. *Validação e teste de software*. 1. ed. Curitiba: Conten
 
 PRESSMAN, Roger S.; MAXIM, Bruce R. *Engenharia de software*: uma abordagem profissional. 9. ed. Porto Alegre: AMGH, 2021.
 
+PROJECT MANAGEMENT INSTITUTE. *A guide to the project management body of knowledge (PMBOK guide)*. 8. ed. Newtown Square: PMI, 2025.
+
 SOMMERVILLE, Ian. *Engenharia de software*. 10. ed. São Paulo: Pearson Education do Brasil, 2018.
 
 VARGAS, Ricardo Viana. *Gerenciamento de projetos*: estabelecendo diferenciais competitivos. 9. ed. Rio de Janeiro: Brasport, 2018.
 
 VAZQUEZ, Carlos Eduardo; SIMÕES, Guilherme Siqueira. *Engenharia de requisitos*: software orientado ao negócio. 1. ed. Rio de Janeiro: Brasport, 2016.
 
-Também é citado, mas sem a referência completa no repositório, o PMBOK (ver "Referências incompletas", abaixo).
 
 ## Onde cada referência é usada
 
@@ -44,7 +45,8 @@ Também é citado, mas sem a referência completa no repositório, o PMBOK (ver 
 | Polo (2020) | técnicas de casos de teste: valores-limite, partição de equivalência, tabela de decisão e regressão | slide 22; [roteiro](02-roteiro-de-apresentacao.md), slide 18; [plano de testes](../05-qualidade-e-testes/01-plano-de-testes.md) |
 | Pressman e Maxim (2021) | conceitos de projeto: modularidade e separação por interesses; prática profissional | slides 16 e 22; [ADR-002](../07-sustentacao-e-encerramento/02-adrs/ADR-002-regras-numa-camada-de-servico.md); [arquitetura](../03-projeto-do-sistema/01-arquitetura.md); [linha do tempo](../01-jornada-evidenciada/01-linha-do-tempo.md); [Ficha 1](../09-fichas-do-caderno/ficha-01-jornada-do-ciclo-1.md); [Ficha 2](../09-fichas-do-caderno/ficha-02-radar-de-dominio.md) |
 | Sommerville (2018) | o livro-texto: requisitos, modelagem, arquitetura, teste, evolução, gestão e configuração | quase todos os slides e documentos; ver a tabela por capítulo abaixo |
-| Vargas (2018) | não indicado | só na lista do slide 22 |
+| Vargas (2018) | gestão do projeto: Termo de Abertura e EAP (a parte do Felipe, pelo plano de 01/12) | slide 22; [A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md); [A03](../06-gerenciamento-do-projeto/A03-eap.md) |
+| PMI, PMBOK (2025) | encerramento do projeto e áreas de foco do Kit, que fala em "PMBOK 8" | fala do slide 21; [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) |
 | Vazquez e Simões (2016) | histórias de usuário e regras de negócio | slides 9 e 22 |
 
 ## Sommerville (2018), por capítulo
@@ -74,11 +76,9 @@ Também é citado, mas sem a referência completa no repositório, o PMBOK (ver 
 | seção 25.3 | registro de mudanças | [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md) |
 | seção 25.4 | encerramento: aceitar, transferir e aprender | [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md); aceite, pendências e lições |
 
-## Referências incompletas
+## Sobre os capítulos
 
-> **Falta:** completar a referência do PMBOK (qual guia e qual edição). Ele é citado na fala do slide 21 ("PMBOK para o encerramento") e a planilha do Kit fala em "Áreas de foco (PMBOK 8)", mas o PMBOK não está na lista do slide 22.
-
-> **Falta:** dizer onde o grupo usa Vargas (2018). Ele está na lista do slide 22, mas nenhum slide nem documento do repositório o cita. Se não for usado, tirar da lista.
+O número do capítulo de Dennis, Wixom e Roth (cap. 6, Modelagem de dados, com o diagrama entidade-relacionamento e a normalização) vem do sumário da 5ª edição em inglês (Wiley, 2012), da qual a edição da LTC é a tradução. Vale conferir o número na edição da biblioteca antes de citar.
 
 ## Outros materiais citados
 

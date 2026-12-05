@@ -55,4 +55,4 @@ O grupo escolheu uma abordagem híbrida, que junta plano e agilidade. É a abord
 
 Os documentos foram redigidos em 04/12 com a ferramenta de IA (Claude Code), a partir do plano de 01/12 que está no documento da proposta (Termo de Abertura, EAP, estimativas, cronograma, RACI e riscos) e das datas reais do repositório: commits, pull requests, issues e execuções do pipeline. Nada foi retrodatado. A mudança está no [A10](A10-registro-de-mudancas.md) (M05); o Felipe continua apresentando e respondendo pela gestão. O uso da ferramenta está na seção "Uso de inteligência artificial" do [README](../../README.md).
 
-Na noite de 04/12, a pasta `docs/` foi reorganizada pelos oito critérios do PI. A planilha do Kit é anterior a isso e ainda cita os caminhos antigos: `docs/gestao/` é esta pasta, `docs/gestao/plano.md` virou os arquivos A02 a A08, e `docs/retomada.md` é o [roteiro de retomada](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md).
+Na noite de 04/12, a pasta `docs/` foi reorganizada pelos oito critérios do PI, e a planilha do Kit foi atualizada na mesma noite com os caminhos novos e os cards dos PRs #37 a #40 no quadro.

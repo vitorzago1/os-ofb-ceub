@@ -80,7 +80,7 @@ O README registra ainda duas limitações da esteira que ficam para a 2.1: depoi
 
 As issues #26 (F2), #27 (F3), #11, #12, #14, #15, #16 e #18 foram fechadas à mão em 04/12, às 23:38. O código delas já estava na `main`, mas os PRs #30 a #33 foram juntados nas branches da pilha, e não na `main`, e o GitHub só fecha uma issue sozinho quando o PR entra na branch principal.
 
-> **Falta:** o motivo de D09, D10 e D22 (rótulo Should) e de D17, D19 e D20 (rótulo Could) terem ficado para a 2.1. Esse motivo não está registrado na Ficha 7, no A10 nem nas issues.
+**Por que D09, D10, D22, D17, D19 e D20 ficaram para a 2.1.** O motivo está nas regras do plano de 01/12 (documento da proposta, fora do repositório). Pela regra de prioridade, Should é "o resto de severidade média e o que aparece na demonstração ou no README", e Could é baixa severidade. E pela linha de corte, "os itens Should só entram se a reserva de horas do A05 permitir". Com F1, F2 e F3 prontos, a reserva deu para os defeitos que aparecem nas telas e no README (D11, D12, D14 e D15), e D16 e D18 entraram nos mesmos PRs das telas (#31 e #32). D09 (limite de login) e D10 (auditoria de falhas de login) não aparecem no roteiro; D22 ficou porque as senhas na tela de login servem à demonstração em sala (README); e D17, D19 e D20 são de baixa severidade. O plano não registra a escolha defeito por defeito, mas são essas regras que explicam por que esses seis ficaram para a 2.1.
 
 Referência: SOMMERVILLE (2018), cap. 4 (gestão e priorização de requisitos) e cap. 9 (evolução de software).
 

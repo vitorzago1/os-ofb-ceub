@@ -1,6 +1,6 @@
 # A03 · Estrutura Analítica do Projeto (EAP)
 
-A EAP divide todo o trabalho da Release 2.0 em pacotes de entrega. Vale a regra dos 100%: tudo o que o grupo precisa entregar está aqui, e só isso.
+A EAP divide todo o trabalho da Release 2.0 em pacotes de entrega, do maior para o menor, até chegar a uma entrega que dá para estimar e dar a um responsável (Vargas, 2018). Vale a regra dos 100%: tudo o que o grupo precisa entregar está aqui, e só isso.
 
 **Como ler:** as linhas em negrito são os seis pacotes principais; as outras são as entregas de cada um. Cada entrega tem um critério de aceitação (como saber que ficou pronta) e um responsável. Os códigos (1.1, 2.3 etc.) aparecem na coluna "EAP" do cronograma ([A04](A04-cronograma.md)). Esta é a linha de base de 01/12.
 

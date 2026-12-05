@@ -17,7 +17,7 @@ Os oito itens da seção 6 do enunciado.
 | Mapa de requisitos e backlog priorizado (Miro ou similar; Trello ou similar) | Concluído | [mapa de requisitos](02-processo-e-requisitos/02-mapa-de-requisitos.md), [backlog MoSCoW](02-processo-e-requisitos/04-backlog-moscow.md), issues #1 a #22 e #25 a #27 | O mapa é um diagrama Mermaid, não um quadro do Miro. O backlog está no documento e nas issues. |
 | Arquitetura, modelo de dados, UML e protótipo de interface | Parcial | [pasta 03](03-projeto-do-sistema/README.md) | Arquitetura, modelo de dados e UML estão completos. As telas são capturas do sistema pronto, não um protótipo feito antes do código (lição L5). |
 | Suíte de testes passando no pipeline e defeitos registrados | Concluído | [pasta 05](05-qualidade-e-testes/README.md), aba Actions, issues #1 a #22 | 95 testes e 93% de cobertura, verdes na `main`. No GitHub ficam abertas só as 8 issues que vão para a 2.1 e a 3.0. |
-| Plano Simplificado de Gerenciamento (A01 a A12) e quadro Kanban atualizado | Parcial | [pasta 06](06-gerenciamento-do-projeto/README.md) | A01 a A12 completos, em planilha e em texto. O quadro é uma foto na aba Kanban da planilha (o "Plano B" do Kit), não um quadro vivo, e ainda não tem os cards dos PRs #37, #38 e #39 ([quadro Kanban](06-gerenciamento-do-projeto/quadro-kanban.md)). |
+| Plano Simplificado de Gerenciamento (A01 a A12) e quadro Kanban atualizado | Parcial | [pasta 06](06-gerenciamento-do-projeto/README.md) | A01 a A12 completos, em planilha e em texto. O quadro é uma foto na aba Kanban da planilha (o "Plano B" do Kit), não um quadro vivo. A foto tem os cards até o PR #40 ([quadro Kanban](06-gerenciamento-do-projeto/quadro-kanban.md)). |
 | Release publicada, roteiro de retomada e lições aprendidas | Concluído | [release v2.0.0](https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0), [roteiro de retomada](07-sustentacao-e-encerramento/03-roteiro-de-retomada.md), [A12](06-gerenciamento-do-projeto/A12-licoes-aprendidas.md) | O teste de retomada foi feito pela ferramenta de IA num clone novo, e não por outra equipe (M08). |
 | Fichas do Caderno de Dinâmicas preenchidas (1 a 10) | Parcial | [pasta 09](09-fichas-do-caderno/README.md) | As dez estão preenchidas. As Fichas 1, 2 e 9 têm um aviso **Falta** com o que só os outros integrantes podem dar. |
 
@@ -26,11 +26,11 @@ Os oito itens da seção 6 do enunciado.
 | # | Critério | Peso | Situação | O que já tem | O que falta |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Jornada evidenciada](01-jornada-evidenciada/README.md) | 15% | Parcial | Linha do tempo de U1 a U7 e da Release 2.0, com evidência em cada etapa; matriz de rastreabilidade do requisito ao teste | As entregas do Ciclo 1 do Felipe, do Gabriel e do Matheus; a data da aula da U4 e a evidência da U7 |
-| 2 | [Processo e requisitos](02-processo-e-requisitos/README.md) | 15% | Concluído | BPMN, mapa de requisitos, histórias F1 a F3 com critérios de aceitação, backlog MoSCoW, modelo de desenvolvimento justificado | O motivo de seis defeitos terem ficado para a 2.1 não está registrado ([backlog](02-processo-e-requisitos/04-backlog-moscow.md)) |
+| 2 | [Processo e requisitos](02-processo-e-requisitos/README.md) | 15% | Concluído | BPMN, mapa de requisitos, histórias F1 a F3 com critérios de aceitação, backlog MoSCoW com o motivo dos defeitos adiados, modelo de desenvolvimento justificado | Nada |
 | 3 | [Projeto do sistema](03-projeto-do-sistema/README.md) | 10% | Parcial | Arquitetura justificada pelos ADRs, modelo de dados, diagramas de casos de uso, classes, sequência e estados, telas | O protótipo veio depois do código (L5) |
 | 4 | [Ambiente, implementação e versionamento](04-ambiente-implementacao-e-versionamento/README.md) | 15% | Concluído | Tecnologias com versões fixadas, instalação passo a passo, estrutura do código, 13 PRs, tags e releases, pipeline | O teste de "reproduzível por terceiros" foi feito pela ferramenta, não por outra pessoa (M08) |
 | 5 | [Qualidade e testes](05-qualidade-e-testes/README.md) | 10% | Concluído | Plano e casos de teste, 95 testes automatizados, 93% de cobertura, pipeline no GitHub Actions, 22 defeitos como issues | Rodar o roteiro da demonstração no notebook da apresentação (06/12) |
-| 6 | [Gerenciamento do Projeto Integrador](06-gerenciamento-do-projeto/README.md) | 20% | Parcial | A01 a A12, EAP, cronograma com caminho crítico, RACI, riscos com dono e indicador, burndown e valor agregado, abordagem justificada | Quadro coerente com o repositório: pôr os PRs #37, #38 e #39 no quadro |
+| 6 | [Gerenciamento do Projeto Integrador](06-gerenciamento-do-projeto/README.md) | 20% | Parcial | A01 a A12, EAP, cronograma com caminho crítico, RACI, riscos com dono e indicador, burndown e valor agregado, abordagem justificada | O quadro é uma foto na planilha (o "Plano B" do Kit), não um quadro vivo |
 | 7 | [Sustentação e encerramento](07-sustentacao-e-encerramento/README.md) | 5% | Parcial | Release `v2.0.0` rastreável, README, ADR-001 a ADR-003, roteiro de retomada, lições L1 a L5 | O aceite do professor (A11), que só acontece na apresentação |
 | 8 | [Apresentação e defesa](08-apresentacao-e-defesa/README.md) | 10% | Pendente | 23 slides, roteiro de 14 min 55 s com a fala de cada um, demonstração, perguntas e respostas, referências com autor e obra | O ensaio (06/12), o PDF dos slides e a apresentação (07/12) |
 
@@ -48,7 +48,7 @@ O roteiro tem cerca de 15 minutos, o tempo que o grupo combinou no Termo de Aber
 | [6 · Registro de decisão (ADR)](09-fichas-do-caderno/ficha-06-registro-de-decisao-adr.md) | Concluído | |
 | [7 · Escopo da evolução](09-fichas-do-caderno/ficha-07-escopo-da-evolucao.md) | Concluído | |
 | [8 · Prontidão para release](09-fichas-do-caderno/ficha-08-prontidao-para-release.md) | Concluído | |
-| [9 · Acordo de equipe](09-fichas-do-caderno/ficha-09-acordo-de-equipe.md) | Parcial | Falta uma evidência que já exista da contribuição do Felipe e do Gabriel |
+| [9 · Acordo de equipe](09-fichas-do-caderno/ficha-09-acordo-de-equipe.md) | Parcial | Falta uma evidência que já exista da contribuição do Felipe |
 | [10 · Checklist de entrega](09-fichas-do-caderno/ficha-10-checklist-de-entrega.md) | Concluído | O Felipe confere de novo no domingo |
 
 ## Pendências
@@ -58,10 +58,9 @@ O roteiro tem cerca de 15 minutos, o tempo que o grupo combinou no Termo de Aber
 1. Entregas do Ciclo 1 do Felipe, do Gabriel e do Matheus no AVA, com a data ([Ficha 1](09-fichas-do-caderno/ficha-01-jornada-do-ciclo-1.md) e [linha do tempo](01-jornada-evidenciada/01-linha-do-tempo.md)).
 2. A data da aula da U4 e a atividade da U7 no Ciclo 1 ([linha do tempo](01-jornada-evidenciada/01-linha-do-tempo.md)).
 3. A confirmação do nível de cada um no radar ([Ficha 2](09-fichas-do-caderno/ficha-02-radar-de-dominio.md)).
-4. Uma evidência da contribuição do Felipe e do Gabriel ([Ficha 9](09-fichas-do-caderno/ficha-09-acordo-de-equipe.md)).
-5. O motivo de D09, D10, D17, D19, D20 e D22 terem ficado para a 2.1 ([backlog](02-processo-e-requisitos/04-backlog-moscow.md)) e de três débitos aceitos ([perguntas](08-apresentacao-e-defesa/05-perguntas-e-respostas.md), B7).
-6. Como o grupo mostra o critério "grupo coeso" do A01, ou se ele sai da lista ([aceite](07-sustentacao-e-encerramento/04-aceite-pendencias-e-licoes.md)).
-7. Referências: a edição do PMBOK citada, onde Vargas (2018) é usado e o capítulo de Dennis, Wixom e Roth sobre normalização ([referências](08-apresentacao-e-defesa/06-referencias.md), [ADR-003](07-sustentacao-e-encerramento/02-adrs/ADR-003-saldo-e-atraso-calculados-na-consulta.md)).
+4. Uma evidência que já exista da contribuição do Felipe, como uma mensagem, um arquivo ou uma versão do plano com data ([Ficha 9](09-fichas-do-caderno/ficha-09-acordo-de-equipe.md)).
+
+Resolvidos em 04/12, à noite, a partir do plano de 01/12 e do histórico do GitHub: o motivo dos defeitos adiados ([backlog](02-processo-e-requisitos/04-backlog-moscow.md)) e dos três débitos ([perguntas](08-apresentacao-e-defesa/05-perguntas-e-respostas.md), B7); o critério "grupo coeso", que vira a arguição individual de 07/12 ([aceite](07-sustentacao-e-encerramento/04-aceite-pendencias-e-licoes.md)); as referências que faltavam, com o PMBOK, o uso de Vargas (2018) e o capítulo de Dennis, Wixom e Roth ([referências](08-apresentacao-e-defesa/06-referencias.md)); a evidência do Gabriel na Ficha 9 (os merges dos PRs #30, #31, #32 e #34); e o quadro Kanban com os PRs #37 a #40.
 
 **O que ainda precisa ser feito:**
 

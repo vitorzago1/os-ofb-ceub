@@ -169,7 +169,7 @@ História da F1, com critério no formato Dado, Quando, Então:
 | Contratada | Consultar pendências |
 | Administrador | Consultar pendências; Acompanhar ordens atrasadas |
 
-- Os outros quatro casos de uso não mudaram.
+- Os outros quatro casos de uso já existiam na v1.0.0 ("Gerenciar contratos" ganhou a RN-03).
 
 Versão completa: [casos de uso](../03-projeto-do-sistema/03-uml-casos-de-uso.md).
 
@@ -347,6 +347,7 @@ Situação do aceite: [aceite, pendências e lições](../07-sustentacao-e-encer
 - OBJECT MANAGEMENT GROUP. Business Process Model and Notation (BPMN): version 2.0, 2011.
 - POLO, Rodrigo Cantú. Validação e teste de software, 2020.
 - PRESSMAN, Roger S.; MAXIM, Bruce R. Engenharia de software: uma abordagem profissional. 9. ed., 2021.
+- PROJECT MANAGEMENT INSTITUTE. A guide to the project management body of knowledge (PMBOK guide). 8. ed., 2025.
 - SOMMERVILLE, Ian. Engenharia de software. 10. ed., 2018.
 - VARGAS, Ricardo Viana. Gerenciamento de projetos: estabelecendo diferenciais competitivos. 9. ed., 2018.
 - VAZQUEZ, Carlos Eduardo; SIMÕES, Guilherme Siqueira. Engenharia de requisitos: software orientado ao negócio, 2016.

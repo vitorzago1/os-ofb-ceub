@@ -16,7 +16,7 @@ O quadro mostra em que coluna estava cada tarefa da Release 2.0 em 04/12, à noi
 
 | A fazer | Fazendo | Em revisão | Feito |
 | --- | --- | --- | --- |
-| 2 cards | 1 card | nenhum | 9 cards |
+| 2 cards | 1 card | nenhum | 13 cards |
 
 **Limite de WIP:** 1 item em "Fazendo" e nenhum em "Em revisão": dentro do limite.
 
@@ -50,6 +50,10 @@ Nenhum card: não havia PR aberto em 04/12, à noite.
 | Tag v2.0.0-rc1 (04/12) | M | [Release v2.0.0-rc1](https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0-rc1) |
 | Teste de retomada num clone novo, pela ferramenta (04/12, M08) | N | [Roteiro de retomada, seção 9](../07-sustentacao-e-encerramento/03-roteiro-de-retomada.md#9-teste-de-retomada) e [PR #36](https://github.com/vitorzago1/os-ofb-ceub/pull/36) |
 | PR #36 e tag v2.0.0 (04/12) | P | [PR #36](https://github.com/vitorzago1/os-ofb-ceub/pull/36) e [release v2.0.0](https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0) |
+| PR #37 · Ficha 10 com o repositório público (04/12) | Q, em parte | [PR #37](https://github.com/vitorzago1/os-ofb-ceub/pull/37) |
+| PR #38 · vídeo de reserva fora do plano, M09 (04/12) | Q, em parte (A10 e burndown) | [PR #38](https://github.com/vitorzago1/os-ofb-ceub/pull/38) |
+| PR #39 · docs/ organizada pelos 8 critérios do PI (04/12) | fora do cronograma | [PR #39](https://github.com/vitorzago1/os-ofb-ceub/pull/39) |
+| PR #40 · issues fechadas e documentos acertados (04/12) | fora do cronograma | [PR #40](https://github.com/vitorzago1/os-ofb-ceub/pull/40) |
 
 A tarefa O (vídeo de reserva) não aparece no quadro: saiu do plano em 04/12 (M09).
 
@@ -58,6 +62,5 @@ A tarefa O (vídeo de reserva) não aparece no quadro: saiu do plano em 04/12 (M
 Conferido no GitHub em 04/12, à noite:
 
 - **Issues que ficaram abertas com o código já na `main` (fechadas depois):** F2 ([#26](https://github.com/vitorzago1/os-ofb-ceub/issues/26)), F3 ([#27](https://github.com/vitorzago1/os-ofb-ceub/issues/27)) e os defeitos D11, D12, D14, D15, D16 e D18 ([#11](https://github.com/vitorzago1/os-ofb-ceub/issues/11), [#12](https://github.com/vitorzago1/os-ofb-ceub/issues/12), [#14](https://github.com/vitorzago1/os-ofb-ceub/issues/14), [#15](https://github.com/vitorzago1/os-ofb-ceub/issues/15), [#16](https://github.com/vitorzago1/os-ofb-ceub/issues/16) e [#18](https://github.com/vitorzago1/os-ofb-ceub/issues/18)). Os PRs #30, #31 e #32 dizem "Closes" para essas issues, mas foram juntados nas branches da pilha, e não na `main` (L1). O GitHub só fecha a issue sozinho quando o PR entra na branch principal, por isso elas ficaram abertas. Foram fechadas à mão em 04/12, às 23:38, e agora batem com o quadro. A issue [#8](https://github.com/vitorzago1/os-ofb-ceub/issues/8) (D08) continua aberta de propósito (M04).
-- **PRs sem card:** o [PR #37](https://github.com/vitorzago1/os-ofb-ceub/pull/37) (Ficha 10 com o repositório público) e o [PR #38](https://github.com/vitorzago1/os-ofb-ceub/pull/38) (M09) entraram na `main` em 04/12, à noite, e não têm card no "Feito". O mesmo vale para o [PR #39](https://github.com/vitorzago1/os-ofb-ceub/pull/39), que reorganizou esta pasta `docs/`.
-
-> **Falta:** pôr os cards dos PRs #37, #38 e #39 no "Feito" na próxima atualização da planilha, para o quadro e o repositório contarem a mesma história.
+- **PRs #37 a #40:** entraram na `main` em 04/12, à noite, e ganharam card no "Feito" quando a planilha foi atualizada, na mesma noite. Os PRs #39 e #40 não têm tarefa no cronograma: reorganizaram e acertaram a documentação depois do plano.
+- **O PR que trouxe esta atualização** não tem card: a foto foi tirada antes de ele ser aberto.

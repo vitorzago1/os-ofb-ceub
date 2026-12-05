@@ -1,6 +1,6 @@
 # A01 · Termo de Abertura do Projeto
 
-O Termo de Abertura (TAP) autoriza o projeto e diz quem decide (Sommerville, 2018, seção 23.2.1). Ele resume, numa tabela, o porquê do projeto, o objetivo, o escopo, os marcos e os riscos iniciais.
+O Termo de Abertura (TAP) autoriza o projeto e diz quem decide (Sommerville, 2018, seção 23.2.1; Vargas, 2018). Ele resume, numa tabela, o porquê do projeto, o objetivo, o escopo, os marcos e os riscos iniciais.
 
 Esta é a linha de base de 01/12/2026, tirada do plano do grupo. O que mudou depois está no [A10](A10-registro-de-mudancas.md). Grupo: Felipe Moura (gerente do projeto), Gabriel Guimarães, Matheus Santiago e Vitor Zago.
 

@@ -1,6 +1,6 @@
 # A11 · Termo de aceite e encerramento
 
-Encerrar é aceitar formalmente, transferir e aprender (Sommerville, 2018, seção 25.4). A tabela confere, item por item, o que precisa estar pronto para a Release 2.0 ser encerrada, com a evidência de cada item.
+Encerrar é aceitar formalmente, transferir e aprender (Sommerville, 2018, seção 25.4; PMI, 2025). A tabela confere, item por item, o que precisa estar pronto para a Release 2.0 ser encerrada, com a evidência de cada item.
 
 Situação em 04/12/2026, à noite. O que falta se completa até a defesa de 07/12.
 
