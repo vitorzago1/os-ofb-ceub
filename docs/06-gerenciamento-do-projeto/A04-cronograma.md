@@ -15,7 +15,7 @@ O cronograma junta os pacotes da EAP em dez blocos, com o que cada um precisa es
 | I | Ensaio e envio no AVA | G e H | 06/12 | Todos |
 | J | Defesa final (marco) | I | 07/12 | Todos |
 
-O caminho crítico é A, D, E, G, I e J, com a borda destacada no gráfico: se um desses blocos atrasa, a defesa atrasa junto. As barras cinza são os blocos já feitos.
+O caminho crítico é A, D, E, G, H, I e J, com a borda destacada no gráfico: se um desses blocos atrasa, a defesa atrasa junto. O H também entra porque o ensaio e o envio (I) dependem dos slides e do A09 a A12, e entre o H, em 05/12, e o I, em 06/12, não sobra folga. As barras cinza são os blocos já feitos.
 
 Os blocos de A a H estão concluídos; I e J ainda vão acontecer. Na vida real, o PR #23 só entrou na main em 03/12, um dia depois do plano, e toda a construção entrou em 04/12, junto com a tag v2.0.0-rc1. A v2.0.0 saiu no mesmo dia, adiantada.
 
@@ -34,7 +34,7 @@ gantt
     E Camadas, F1, F2 e F3         :crit, done, e, 2026-12-02, 3d
     F ADRs, README e retomada      :done, f, 2026-12-03, 2d
     G Merge, retomada e release    :crit, done, g, 2026-12-04, 2d
-    H Slides e A09 a A12           :done, h, 2026-12-05, 1d
+    H Slides e A09 a A12           :crit, done, h, 2026-12-05, 1d
     I Ensaio e envio no AVA        :crit, i, 2026-12-06, 1d
     J Defesa final                 :milestone, crit, j, 2026-12-07, 0d
 ```
