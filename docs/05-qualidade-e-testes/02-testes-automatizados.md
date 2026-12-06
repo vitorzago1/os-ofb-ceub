@@ -2,7 +2,7 @@
 
 Os testes ficam na pasta `tests/` e rodam com o pytest. Eles usam um banco em memória, criado do zero em cada teste, e não mexem no `os_ofb.db`.
 
-Nessa etapa, o Claude escreveu e rodou os testes das regras definidas pelo grupo, pela conta do Vitor no GitHub.
+Nessa etapa, entraram os testes das regras definidas pelo grupo, pela conta do Vitor no GitHub.
 
 ## Como rodar
 

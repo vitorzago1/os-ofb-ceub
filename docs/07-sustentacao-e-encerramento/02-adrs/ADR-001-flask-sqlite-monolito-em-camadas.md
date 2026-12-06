@@ -32,7 +32,7 @@ Pontos bons:
 
 - Nenhuma migração de dados nem de framework, e os 3 testes originais continuam valendo.
 - Qualquer máquina com Python 3.12 sobe o sistema com `pip install` e um comando. O banco é um arquivo.
-- O pipeline instala tudo do zero e roda os testes em cerca de 1 minuto. O teste de retomada de 04/12, feito pelo Claude em um clone novo, subiu o sistema em 14 segundos ([roteiro de retomada](../01-roteiro-de-retomada.md)).
+- O pipeline instala tudo do zero e roda os testes em cerca de 1 minuto. O teste de retomada de 04/12, feito em um clone novo, subiu o sistema em 14 segundos ([roteiro de retomada](../01-roteiro-de-retomada.md)).
 
 Pontos de atenção:
 

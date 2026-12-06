@@ -1,6 +1,6 @@
 # Prints da instalação e dos testes
 
-Para mostrar que o ambiente sobe fora da máquina de quem fez o projeto, a gente seguiu o README numa cópia nova do repositório, baixada do GitHub. A pedido do Gabriel, o Claude rodou os comandos no Terminal do Mac do Vitor, em 06/12/2026, e os prints abaixo são dessa execução.
+Para mostrar que o ambiente sobe fora da máquina de quem fez o projeto, o README foi seguido numa cópia nova do repositório, baixada do GitHub. A pedido do Gabriel, os comandos rodaram no Terminal do Mac do Vitor, em 06/12/2026, e os prints abaixo são dessa execução.
 
 ## 1. Clone e ambiente virtual
 

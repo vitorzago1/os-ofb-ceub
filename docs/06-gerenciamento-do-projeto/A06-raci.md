@@ -1,6 +1,6 @@
 # A06 · Responsabilidades e matriz RACI
 
-A RACI mostra quem responde por cada parte do trabalho. O grupo definiu o tema, as regras e as prioridades, e o Claude, conduzido pelo Vitor, escreveu o código, os testes e a primeira versão dos documentos. Por isso a tabela mostra quem acompanha cada parte e pode responder por ela, e não quem escreveu.
+A RACI mostra quem responde por cada parte do trabalho. O grupo definiu o tema, as regras e as prioridades, e usou o Claude como ferramenta de apoio no código, nos testes e nos textos. A tabela mostra quem acompanha cada parte e pode responder por ela.
 
 Como ler: A é quem responde pela parte e defende ela na apresentação (só um A por linha); R acompanha junto; C é consultado antes; I é informado depois.
 

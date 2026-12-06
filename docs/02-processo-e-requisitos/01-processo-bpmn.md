@@ -26,4 +26,4 @@ A parte 2 não mudou. O que mudou está em laranja:
 - "Prazo vencido" é um evento de tempo preso na tarefa "Entregar objeto". Ele não interrompe a tarefa (a contratada ainda pode entregar), mas abre para o gestor o caminho "Cobrar a contratada" (F3).
 - Minhas pendências (F2) é uma tela, não um passo do processo. Por isso ela aparece nos [casos de uso](../03-projeto-do-sistema/03-uml-casos-de-uso.md), e não aqui.
 
-Os diagramas foram desenhados por um script (`bpmn/gerar_bpmn.py`) escrito pelo Claude para seguir a notação BPMN 2.0. Assim o desenho fica em texto no Git e muda junto com o código.
+Os diagramas foram desenhados por um script (`bpmn/gerar_bpmn.py`) feito para seguir a notação BPMN 2.0. Assim o desenho fica em texto no Git e muda junto com o código.

@@ -6,9 +6,9 @@ O Felipe acompanhou os critérios de aceitação. Os testes das melhorias F1, F2
 
 O Vitor ficou com a publicação e a retomada. A versão final saiu em 04/12, com a tag v2.0.0, as notas da versão e o CHANGELOG. O PR #23 é a evidência dos arquivos de instalação e configuração: README, .env.example, .python-version e requirements.txt.
 
-A retomada ficou parcialmente concluída. O Claude fez o teste em um clone novo. O registro ficou no roteiro de retomada, sob acompanhamento do Vitor. O aceite formal ainda estava pendente e seria pedido ao professor Uender Amaral na defesa de 07/12.
+A retomada ficou parcialmente concluída. O teste foi feito em um clone novo, a pedido do Vitor. O registro ficou no roteiro de retomada. O aceite formal ainda estava pendente e seria pedido ao professor Uender Amaral na defesa de 07/12.
 
-O handover ficou "em parte" porque o modelo pede outra equipe. A gente não conseguiu organizar isso a tempo, então, em 04/12, o Claude fez o teste em uma pasta vazia, seguindo só o README. Deu certo e ainda achou um problema real: no Mac, abrir o endereço antes de o servidor terminar de subir dá erro 403 por causa do AirPlay, e o README passou a avisar. Os detalhes estão no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
+O handover ficou "em parte" porque o modelo pede outra equipe. A gente não conseguiu organizar isso a tempo, então, em 04/12, o teste foi feito em uma pasta vazia, seguindo só o README. Deu certo e ainda achou um problema real: no Mac, abrir o endereço antes de o servidor terminar de subir dá erro 403 por causa do AirPlay, e o README passou a avisar. Os detalhes estão no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
 
 No Termo de Abertura, a gente definiu cinco condições para considerar o projeto bem-sucedido. A versão 2.0.0 saiu em 04/12, antes do prazo de 06/12. Os critérios de aceitação foram atendidos e o pipeline ficou verde. O trabalho em equipe na apresentação e o aceite do professor ainda dependiam da defesa.
 

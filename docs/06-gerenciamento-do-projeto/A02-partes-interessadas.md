@@ -10,6 +10,6 @@ A contratada executa as ordens e ficou com 1 de poder e 2 de interesse. Ela prec
 
 No sistema, quem usa a ferramenta são o gestor do contrato, os fiscais e a contratada, conforme a IN SGD/ME 94/2022. No Projeto Integrador, o professor é quem representa esses papéis, porque o estudo de caso é dele.
 
-O colega de outra equipe acabou não entrando: o Claude fez o teste de retomada em um clone novo, e essa troca está no [registro de mudanças](A10-registro-de-mudancas.md). O resultado está no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
+O colega de outra equipe acabou não entrando: o teste de retomada foi feito em um clone novo, e essa troca está no [registro de mudanças](A10-registro-de-mudancas.md). O resultado está no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
 
 Ainda falta, se der tempo até a defesa: repetir o teste de retomada com um colega de outra equipe.

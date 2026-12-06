@@ -32,9 +32,9 @@ Os outros defeitos que ficaram abertos estão nas issues do GitHub.
 
 ## O teste de retomada (04/12)
 
-O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A gente não conseguiu organizar isso a tempo, então o Claude fez o teste, pela conta do Vitor e a pedido dele. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
+O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A gente não conseguiu organizar isso a tempo, então o teste foi feito num clone novo, a pedido do Vitor. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
 
-No teste feito pelo Claude, a `v2.0.0-rc1` foi clonada em uma pasta vazia de um Mac com Python 3.12 e com o cache do pip vazio. O teste seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
+No teste, a `v2.0.0-rc1` foi clonada em uma pasta vazia de um Mac com Python 3.12 e com o cache do pip vazio. O teste seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
 
 Sendo honestos: isso mostra que o README basta para subir o sistema do zero, mas não mostra que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, a gente repete com um colega de outra equipe.
 

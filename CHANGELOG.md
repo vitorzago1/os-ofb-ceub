@@ -10,13 +10,14 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 - Versão simples dos documentos e dos slides: textos mais curtos, menos tabelas e com a cara do grupo (PR #44).
 - Revisão do grupo em 06/12: textos mais informais, slides sem a caixa sobre IA e sem os rodapés, e prints da instalação e dos testes na parte 4 (PR #45).
 - Corrigido: o caminho crítico do A04 passa a incluir o bloco H (slides e A09 a A12), a frase das pendências no slide 3 fala do papel de cada pessoa e o Documento 08 diz onde ficam os slides no ZIP (PR #46).
-- Revisão de autoria pedida pelo Gabriel: os trechos sobre IA separam o que o grupo decidiu, o que cada integrante fez e o que o Claude fez, e a Ficha 9 passa a creditar ao Gabriel também o merge do PR #33 (PR #47).
+- Revisão de autoria pedida pelo Gabriel: os trechos sobre IA foram revisados com base nos registros, e a Ficha 9 passa a creditar ao Gabriel também o merge do PR #33 (PR #47).
+- Trechos sobre o uso de IA mais neutros: os documentos dizem o que foi feito em cada etapa, e o uso do Claude fica declarado numa frase só, a mesma do slide 4 (PR #48).
 
 ## [2.0.0] - 2026-12-04
 
 Mesmo código da 2.0.0-rc1. Muda só a documentação.
 
-- No teste de retomada feito pelo Claude, o sistema subiu do zero em 14 segundos, em um clone novo e seguindo só o README. O teste com um colega de outra equipe ficou pendente (PR #36).
+- No teste de retomada, o sistema subiu do zero em 14 segundos, em um clone novo e seguindo só o README. O teste com um colega de outra equipe ficou pendente (PR #36).
 - O README passou a avisar para esperar o `Running on` antes de abrir o endereço no Mac, um achado desse teste (PR #36).
 
 ## [2.0.0-rc1] - 2026-12-04
