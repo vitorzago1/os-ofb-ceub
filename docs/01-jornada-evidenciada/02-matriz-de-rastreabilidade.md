@@ -4,11 +4,11 @@ Esta matriz liga cada requisito ao código que o implementa e aos testes que o p
 
 **Como ler.**
 
-- Cada teste leva no nome o código da regra ou do defeito (`test_rn01_...`, `test_d04_...`). Para achar os testes de uma regra, basta rodar `pytest -k rn01`.
+- A maioria dos testes leva no nome o código da regra ou do defeito (`test_rn01_...`, `test_d04_...`), e `pytest -k rn01` roda esses. Alguns não têm o código no nome, como `test_hoje_segue_o_horario_de_brasilia` (RN-02) e os testes do D01, do D02 e parte dos do D12. Por isso a lista completa é a das tabelas abaixo, e não só o `-k`.
 - A coluna "Onde entrou" mostra o PR que trouxe o código e o teste. A [linha do tempo](01-linha-do-tempo.md) mostra quando cada PR entrou na `main`.
 - Evidência: todos os testes abaixo rodam no pipeline do GitHub Actions a cada push na `main` e a cada pull request.
 
-**Para que serve.** A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Exemplo: para mudar a RN-02, a tabela mostra a função a alterar e os cinco testes que vão conferir a mudança.
+**Para que serve.** A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Exemplo: para mudar a RN-02, a tabela mostra a função a alterar e os seis testes que vão conferir a mudança.
 
 ## Regras de negócio da Release 2.0
 
@@ -48,12 +48,12 @@ Cada defeito de comportamento ganhou um teste que falhava no código anterior e 
 | D05 Edição de contrato sem validação | #5 | Mesma validação do cadastro | `test_d05_edicao_com_fim_antes_do_inicio_e_recusada`, `test_d05_edicao_tira_os_espacos_do_numero` | #29 |
 | D06 Número repetido gera erro 500 | #6 | Checagem antes de gravar | `test_d06_contrato_com_numero_repetido_mostra_aviso`, `test_d06_ordem_com_numero_repetido_mostra_aviso` | #29 |
 | D07 Ambiente diferente em cada máquina | #7 | Versões fixadas, `requirements-dev.txt`, `.gitignore` | pipeline; teste de retomada | #23 |
-| D08 Contratada vê contratos e relatórios (parcial) | #8 | `@roles` e menu; vínculo por contrato fica para a 3.0 | `test_d08_contratada_nao_acessa_contratos_nem_relatorios` (3 rotas), `test_d08_menu_da_contratada_esconde_contratos_e_relatorios` | #30 |
+| D08 Contratada vê, exporta e movimenta ordens de qualquer contrato (feito em parte: Contratos, Relatórios e CSV bloqueados) | #8 | `@roles` e menu; vínculo por contrato fica para a 3.0 | `test_d08_contratada_nao_acessa_contratos_nem_relatorios` (3 rotas), `test_d08_menu_da_contratada_esconde_contratos_e_relatorios` | #30 |
 | D11 Hora em UTC nas telas | #11 | Filtro `data_hora` com o horário de Brasília | `test_d11_hora_em_utc_aparece_no_horario_de_brasilia`, `test_d11_trilha_da_ordem_mostra_o_horario_de_brasilia` | #32 |
 | D12 Valores, status e CSV fora do padrão brasileiro | #12 | Filtros `brl` e `rotulo_status`; CSV com ponto e vírgula | `test_valores_em_reais_no_padrao_brasileiro_em_todas_as_telas`, `test_brl_formata_no_padrao_brasileiro`, `test_d12_todo_status_papel_e_acao_tem_nome_por_extenso`, `test_d12_status_aparece_por_extenso_na_lista`, `test_d12_csv_usa_ponto_e_virgula_e_virgula_decimal` | #31 e #32 |
 | D13 Evidência de 5 espaços aceita | #13 | Tirar espaços antes de validar | `test_d13_evidencia_com_espacos_nao_registra_a_etapa` | #29 |
 | D14 Erros crus em inglês | #14 | Telas de erro para CSRF e 500 | `test_d14_formulario_sem_token_mostra_a_tela_de_erro`, `test_d14_erro_inesperado_mostra_a_tela_de_erro` | #32 |
-| D15 Roteiro do README incompleto | #15 | Roteiro reescrito com todos os passos da esteira | revisão no PR; o roteiro da apresentação é executado por `test_roteiro_demo` | PR da documentação |
+| D15 Roteiro do README incompleto | #15 | Roteiro reescrito com todos os passos da esteira | revisão no PR; o roteiro da apresentação é executado por `test_roteiro_demo` | #33 |
 | D16 Fórmula no CSV | #16 | Função `celula_segura` | `test_d16_celula_que_viraria_formula_ganha_apostrofo` (4 casos), `test_d16_texto_comum_fica_igual`, `test_d16_csv_neutraliza_formula_na_descricao` | #32 |
 | D18 Ordem sem prazo derruba a lista | #18 | "sem prazo" nos templates | `test_d18_ordem_sem_prazo_nao_derruba_as_telas` | #31 |
 

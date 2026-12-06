@@ -46,7 +46,7 @@ Espere o terminal mostrar `Running on http://127.0.0.1:5000` e abra **`http://12
 
 No macOS, use esse endereço, e não `localhost:5000`. O Receptor AirPlay do macOS também usa a porta 5000 e responde 403 em `localhost`, e também em `127.0.0.1` enquanto o sistema ainda não subiu. Por isso é preciso esperar o `Running on`. Para usar outra porta, suba com `flask --app app run --port 5001`.
 
-Para conferir se o sistema e o banco estão no ar, abra `http://127.0.0.1:5000/health`. A resposta esperada é `{"status": "ok", "banco": "ok", "versao": "2.0.0"}`; essa rota não pede login.
+Para conferir se o sistema e o banco estão no ar, abra `http://127.0.0.1:5000/health`. A resposta esperada é `{"banco":"ok","status":"ok","versao":"2.0.0"}`; essa rota não pede login.
 
 ## 5. Preparar o banco sem subir o servidor (comando `seed`)
 
@@ -90,7 +90,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-São 95 testes, com 93% de cobertura. Eles usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. Cada teste leva no nome o código da regra ou do defeito: `pytest -k rn01` roda só os testes da RN-01. O GitHub Actions roda os mesmos testes a cada push na `main` e a cada pull request.
+São 95 testes, com 93% de cobertura. Eles usam um banco em memória, recriado a cada teste, e não tocam no `os_ofb.db`. A maioria dos testes leva no nome o código da regra ou do defeito: `pytest -k rn01` roda os testes da RN-01 que têm esse código no nome. A ligação completa entre testes e regras está na [matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md). O GitHub Actions roda os mesmos testes a cada push na `main` e a cada pull request.
 
 ## 9. Quando algo dá errado
 

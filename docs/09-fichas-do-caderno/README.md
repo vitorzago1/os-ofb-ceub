@@ -28,7 +28,7 @@ As 10 fichas do *Caderno de Dinâmicas e Modelos de Entrega* (Prof. Uender Amara
 
 ## Observações
 
-- As Fichas 1 e 2 foram fechadas pelo Vitor, porque os colegas não tinham tempo ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M07). A Ficha 1 tem só as entregas do Ciclo 1 do Vitor, e o radar da Ficha 2 é a avaliação dele; cada integrante confirma o próprio nível no ensaio.
+- As Fichas 1 e 2 foram fechadas pelo Vitor, porque os colegas não tinham tempo ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M07). A Ficha 1 tem só as entregas do Ciclo 1 do Vitor, e o radar da Ficha 2 é a avaliação dele; a confirmação de cada integrante foi pedida por mensagem (M11).
 - A Ficha 3 resume os requisitos críticos da [matriz de rastreabilidade completa](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md). A Ficha 6 traz o ADR-001 e aponta para os outros [ADRs](../07-sustentacao-e-encerramento/02-adrs/).
 - O teste de retomada citado em várias fichas foi feito pela ferramenta de IA num clone novo, e não por outra equipe ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M08).
 
@@ -39,5 +39,5 @@ Onde o modelo pede algo que o grupo ainda não tem, a ficha mostra um aviso **Fa
 | Ficha | O que falta | Quem fornece |
 | --- | --- | --- |
 | [1](ficha-01-jornada-do-ciclo-1.md) | As entregas do Ciclo 1 do Felipe, do Gabriel e do Matheus (atividade, data e onde estão no AVA) | Felipe, Gabriel e Matheus |
-| [2](ficha-02-radar-de-dominio.md) | A confirmação do próprio nível em cada dimensão do radar | Felipe, Gabriel e Matheus, no ensaio de 06/12 |
+| [2](ficha-02-radar-de-dominio.md) | A confirmação do próprio nível em cada dimensão do radar | Felipe, Gabriel e Matheus, por mensagem (M11) |
 | [9](ficha-09-acordo-de-equipe.md) | Evidência que já exista da contribuição do Felipe (hoje a coluna dele aponta só a apresentação e os documentos de gestão) | Felipe |

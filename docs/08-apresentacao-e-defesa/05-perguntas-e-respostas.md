@@ -28,7 +28,7 @@ OS é a Ordem de Serviço; OFB, a Ordem de Fornecimento de Bens (IN SGD/ME 94/20
 
 Cada slide usa uma aula do Ciclo 1: processos (BPMN), requisitos (histórias e casos de uso), projeto em camadas, teste e gerência de configuração.
 
-**Evidência:** [Ficha 1](../09-fichas-do-caderno/ficha-01-jornada-do-ciclo-1.md), que liga cada unidade (U1 a U7) a uma evidência; slide 3.
+**Evidência:** [Ficha 1](../09-fichas-do-caderno/ficha-01-jornada-do-ciclo-1.md), que liga cada unidade (U1 a U7) a uma evidência; slide 4.
 
 ### A4. O que ficou de fora, e por quê?
 
@@ -36,7 +36,7 @@ Cada slide usa uma aula do Ciclo 1: processos (BPMN), requisitos (histórias e c
 
 Glosa com valor e cancelamento de OS ficaram para a 2.1; fiscais por contrato, anexos, PDF, e-mail e segregação de funções, para a 3.0. Foi a priorização MoSCoW dentro do prazo.
 
-**Evidência:** [Ficha 7](../09-fichas-do-caderno/ficha-07-escopo-da-evolucao.md); slide 9.
+**Evidência:** [Ficha 7](../09-fichas-do-caderno/ficha-07-escopo-da-evolucao.md); slide 11.
 
 ### A5. Como vocês sabem que a F1 funciona?
 
@@ -93,6 +93,14 @@ O Git e o GitHub, sendo do segundo semestre. Simplificamos o fluxo (M02 e liçã
 Decidir desde o primeiro dia quem junta os PRs e em que ordem, e começar a demonstração e os slides mais cedo.
 
 **Evidência:** [A12](../06-gerenciamento-do-projeto/A12-licoes-aprendidas.md), ações das lições L1 e L5.
+
+### A12. O BPMN mostra só o que mudou?
+
+**Quem responde:** Gabriel.
+
+Não. Ele mostra o processo inteiro de fiscalização, da emissão ao pagamento, em BPMN 2.0. Como são 12 passos, a gente dividiu em duas partes ligadas pelo evento de link "A". A parte 1 tem o antes (as-is) e o depois (to-be); em rosa está o que a 2.0 colocou: o gateway "Cabe no saldo e na vigência?" antes de emitir (F1) e o evento de tempo "Prazo vencido", preso na borda de "Entregar objeto", que abre o caminho de cobrar a contratada (F3). Ele é não interruptivo: a contratada ainda pode entregar. A parte 2 não mudou. A F2 não aparece porque é uma tela, não uma atividade do processo.
+
+**Evidência:** [processo em BPMN](../02-processo-e-requisitos/01-processo-bpmn.md), com a legenda dos símbolos e a tabela que liga cada tarefa ao botão do sistema; slides 9 e 10. Notação: OMG (2011).
 
 ## Parte B · Banco de perguntas do Caderno
 
@@ -179,7 +187,7 @@ Pelo `.env.example`, que é o modelo do arquivo `.env`, e pela tabela de variáv
 | Abordagem híbrida | Sommerville (2018), seção 23.2 | gestão, A04 |
 | Riscos com dono e indicador | Sommerville (2018), Fig. 22.3, 22.5 e 22.6 | A07 |
 | Testes por nível e técnica | Sommerville (2018), cap. 8; Polo (2020) | plano de testes |
-| Release e controle de versão | Sommerville (2018), cap. 25 | slide 19, Ficha 8 |
+| Release e controle de versão | Sommerville (2018), cap. 25 | slide 20, Ficha 8 |
 | Formato dos ADRs | Nygard (2011) | ADR-001 |
 
 **Evidência:** [referências](06-referencias.md); [Ficha 5](../09-fichas-do-caderno/ficha-05-leitura-orientada.md); [ADRs](../07-sustentacao-e-encerramento/02-adrs/).

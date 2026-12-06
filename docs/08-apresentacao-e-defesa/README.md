@@ -1,10 +1,10 @@
 # 08 · Apresentação e defesa
 
-Critério 8 do Projeto Integrador: todos respondem sobre qualquer parte do projeto e justificam as decisões citando autor e obra. A apresentação é em 07/12/2026, com cerca de 15 minutos e os quatro integrantes falando, seguida das perguntas individuais.
+Critério 8 do Projeto Integrador: todos respondem sobre qualquer parte do projeto e justificam as decisões citando autor e obra. A apresentação é em 07/12/2026, com cerca de 17 minutos e meio de fala e os quatro integrantes falando, seguida das perguntas individuais.
 
 | # | Arquivo | O que tem |
 | --- | --- | --- |
-| 1 | [01-slides.md](01-slides.md) e [01-slides.pdf](01-slides.pdf) | os 23 slides em texto, um por um, e em PDF |
+| 1 | [01-slides.md](01-slides.md) e [01-slides.pdf](01-slides.pdf) | os 27 slides em texto, um por um, e em PDF (24 para falar e 3 de apoio) |
 | 2 | [02-roteiro-de-apresentacao.md](02-roteiro-de-apresentacao.md) | a fala de cada slide, com quem fala, o tempo e o autor para citar |
 | 3 | [03-divisao-das-falas.md](03-divisao-das-falas.md) | quem apresenta o quê e o que cada um precisa estar pronto para responder |
 | 4 | [04-demonstracao.md](04-demonstracao.md) | preparação, os cinco passos da demonstração ao vivo, o teste `test_roteiro_demo` e o Plano B |

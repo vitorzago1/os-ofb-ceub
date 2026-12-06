@@ -1,6 +1,6 @@
 # Demonstração ao vivo
 
-Slide 15, apresentado pelo Matheus, em cerca de 2 minutos e 20 segundos. A demonstração mostra as três melhorias funcionando com os dados de demonstração: F1 (saldo e vigência), F3 (alerta de atraso) e F2 (Minhas pendências). Se algo falhar, o Plano B é o último slide.
+Slide 16, apresentado pelo Matheus, em cerca de 2 minutos e 20 segundos. A demonstração mostra as três melhorias funcionando com os dados de demonstração: F1 (saldo e vigência), F3 (alerta de atraso) e F2 (Minhas pendências). Se algo falhar, o Plano B é o último slide.
 
 ## 1. Preparação, no dia
 
@@ -73,15 +73,15 @@ pytest tests/test_roteiro_demo.py
 
 ## 4. Plano B: se a demonstração falhar
 
-O vídeo de reserva saiu do plano em 04/12 ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M09). A contingência do risco R2 ([A07](../06-gerenciamento-do-projeto/A07-riscos.md)) é o **slide 23 (Plano B)**, com 7 capturas da demonstração, e o sistema no notebook da apresentação, com os dados do dia.
+O vídeo de reserva saiu do plano em 04/12 ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M09). A contingência do risco R2 ([A07](../06-gerenciamento-do-projeto/A07-riscos.md)) é o **slide 27 (Plano B)**, com 7 capturas da demonstração, e o sistema no notebook da apresentação, com os dados do dia.
 
 Como usar:
 
-1. Dizer: "Vou mostrar pelas telas que capturamos, com os mesmos dados." e ir para o slide 23.
-2. Seguir os números das telas, que são os passos do slide 15, no mesmo tempo, cerca de 2 minutos. A fala está no [roteiro de apresentação](02-roteiro-de-apresentacao.md#slide-23--plano-b--matheus-só-se-a-demonstração-falhar).
-3. Ao terminar, voltar para o slide 16 (arquitetura) e seguir normalmente.
+1. Dizer: "Vou mostrar pelas telas que capturamos, com os mesmos dados." e ir para o slide 27.
+2. Seguir os números das telas, que são os passos do slide 16, no mesmo tempo, cerca de 2 minutos. A fala está no [roteiro de apresentação](02-roteiro-de-apresentacao.md#slide-27--plano-b-da-demonstração--matheus-só-se-a-demonstração-falhar).
+3. Ao terminar, voltar para o slide 17 (arquitetura) e seguir normalmente.
 
-| Passo | Tela no slide 23 | Captura no repositório |
+| Passo | Tela no slide 27 | Captura no repositório |
 | --- | --- | --- |
 | 1 | Saldo de R$ 5.000,00 | [02-contratos-saldo.jpg](../03-projeto-do-sistema/telas/02-contratos-saldo.jpg) |
 | 2 | OS de R$ 6.000,00 recusada | [03-emissao-bloqueada.jpg](../03-projeto-do-sistema/telas/03-emissao-bloqueada.jpg) |

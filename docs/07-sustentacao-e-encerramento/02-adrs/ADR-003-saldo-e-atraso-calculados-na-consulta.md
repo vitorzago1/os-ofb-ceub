@@ -36,6 +36,7 @@ Guardar um dado que pode ser calculado a partir de outros cria redundância, e u
 
 - A lista de contratos soma as ordens de cada contrato toda vez que é aberta. Com milhares de ordens, seria preciso otimizar a consulta ou usar um banco com tipo decimal (3.0).
 - Ordem sem prazo nunca conta como atrasada. É o comportamento correto, mas precisa estar escrito (README, limitações).
+- **Exceção que ficou no código:** dois totais só de exibição ainda somam no SQL, com `func.sum(ServiceOrder.value)`: o cartão "Valor emitido" do painel (`app.py`, rota `dashboard`) e a coluna Valor dos Relatórios (`app.py`, rota `reports`). Eles não decidem nada: nenhuma regra de emissão usa esses números, e o saldo da RN-01 continua vindo de `services.saldo`, em `Decimal`. Na tela, os dois passam pelo filtro `brl`, que converte para `Decimal` e arredonda para 2 casas antes de mostrar. Percebemos essa diferença entre o ADR e o código na revisão final (05/12/2026); trocar essas duas somas por uma soma em `Decimal` é uma melhoria simples para uma próxima versão, ainda sem issue aberta.
 
 ## Como a decisão é verificada
 

@@ -6,7 +6,7 @@
 
 Esta ficha traz só os requisitos críticos do OS/OFB: as cinco regras de negócio da Release 2.0 (RN-01 a RN-05) e três requisitos que já existiam na `v1.0.0` (senha, acesso com login e esteira de fiscalização). A matriz completa, que inclui também a tela da F1, a rota `/health`, o roteiro da demonstração e os defeitos tratados, está em [Matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
 
-A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Por exemplo: para mudar a RN-02, a tabela mostra a função a mexer (`validar_emissao()`) e os testes que vão conferir a mudança. Cada teste leva o código da regra no nome, então `pytest -k rn02` roda só os testes da RN-02.
+A rastreabilidade permite avaliar o impacto de uma mudança antes de fazê-la (Sommerville, 2018, cap. 4). Por exemplo: para mudar a RN-02, a tabela mostra a função a mexer (`validar_emissao()`) e os testes que vão conferir a mudança. Quase todos os testes levam o código da regra no nome, então `pytest -k rn02` roda os testes da RN-02; o único da RN-02 sem o código no nome é `test_hoje_segue_o_horario_de_brasilia`, que está na tabela.
 
 Todos os testes abaixo rodam no pipeline do GitHub Actions a cada push na `main` e a cada pull request, e estão verdes na `main`.
 

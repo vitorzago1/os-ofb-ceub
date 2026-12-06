@@ -1,15 +1,15 @@
 # Ficha 10 · Checklist de entrega
 
-**Ficha 10 de 10** · Tema: fechamento · Responsável: Felipe · Situação em 04/12/2026
+**Ficha 10 de 10** · Tema: fechamento · Responsável: Felipe · Situação em 05/12/2026
 
 *Fechamento da Aula 8 e condição de partida para o Ciclo 2.*
 
-Situação de 04/12, à noite. O Felipe confere de novo no domingo, antes do envio no AVA. ☒ = feito; ☐ = ainda não está completo.
+Situação de 05/12, às 19h30, revista à noite com as mudanças M10 e M11. O Vitor confere de novo antes do envio no AVA. ☒ = feito; ☐ = ainda não está completo.
 
 | # | Item do Caderno | Situação | Evidência |
 | --- | --- | --- | --- |
 | 1 | Jornada do Ciclo 1 reconstruída com evidências localizáveis. | ☐ Em parte: feita com as entregas do Vitor; as dos outros integrantes não foram levantadas (M07) | [Ficha 1](ficha-01-jornada-do-ciclo-1.md) |
-| 2 | Radar de domínio técnico preenchido com honestidade. | ☐ Em parte: preenchido pelo Vitor; cada integrante confirma o próprio nível no ensaio (M07) | [Ficha 2](ficha-02-radar-de-dominio.md) |
+| 2 | Radar de domínio técnico preenchido com honestidade. | ☐ Em parte: preenchido pelo Vitor; cada integrante confirma o próprio nível por mensagem (M07 e M11) | [Ficha 2](ficha-02-radar-de-dominio.md) |
 | 3 | Requisitos críticos conectados aos testes que os protegem. | ☒ Feito | [Ficha 3](ficha-03-matriz-de-rastreabilidade.md) e [matriz completa](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md) |
 | 4 | Lacunas de sustentação identificadas e priorizadas. | ☒ Feito | [Ficha 4](ficha-04-clinica-de-sustentacao.md) |
 | 5 | Leitura orientada vinculada a uma decisão real do projeto. | ☒ Feito | [Ficha 5](ficha-05-leitura-orientada.md) |
@@ -25,15 +25,15 @@ Situação de 04/12, à noite. O Felipe confere de novo no domingo, antes do env
 
 **Próxima ação da equipe:** ensaiar e enviar no AVA. O vídeo de reserva saiu do plano ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M09): se a demonstração falhar, o Matheus segue pelas telas do slide de Plano B. Se der tempo, repetir o teste de retomada com um colega de outra equipe (M08).
 
-**Responsável:** o Felipe conduz o ensaio e envia no AVA. O repositório já está público (Vitor, 04/12).
+**Responsável:** cada integrante ensaia a própria fala sozinho, e o Vitor envia no AVA (M11). O repositório já está público (Vitor, 04/12).
 
-**Prazo:** ensaio no domingo, 06/12; envio no AVA até 07/12, às 23:59.
+**Prazo:** ensaio individual no domingo, 06/12; envio no AVA até 07/12, às 23:59.
 
 **Link do repositório:** https://github.com/vitorzago1/os-ofb-ceub
 
 ## Pacote do AVA
 
-O Felipe envia até 07/12, às 23:59:
+O Vitor envia pela conta dele até 07/12, às 23:59 (M11). Se o AVA pedir o envio de cada integrante, cada um envia o mesmo pacote:
 
 - Link do repositório: https://github.com/vitorzago1/os-ofb-ceub
 - Link da release: https://github.com/vitorzago1/os-ofb-ceub/releases/tag/v2.0.0

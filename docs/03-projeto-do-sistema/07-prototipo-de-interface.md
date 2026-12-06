@@ -32,7 +32,7 @@ O CT-002/2026 vale R$ 100.000,00 e já tem R$ 95.000,00 comprometidos em ordens;
 
 ![Formulário de emissão recusando uma OS de R$ 6.000,00 com o aviso de saldo](telas/03-emissao-bloqueada.jpg)
 
-Uma OS de R$ 6.000,00 no CT-002/2026 é recusada com o aviso "Valor excede o saldo de R$ 5.000,00." e nada é gravado (F1, RN-01). É o gateway "Valor dentro do saldo e prazo na vigência?" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md), e o caminho está no [diagrama de sequência](05-uml-sequencia.md). Na lista de escolha do contrato, o formulário mostra o saldo de cada um.
+Uma OS de R$ 6.000,00 no CT-002/2026 é recusada com o aviso "Valor excede o saldo de R$ 5.000,00." e nada é gravado (F1, RN-01). É o gateway "Cabe no saldo e na vigência?" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md), e o caminho está no [diagrama de sequência](05-uml-sequencia.md). Na lista de escolha do contrato, o formulário mostra o saldo de cada um.
 
 ## Lista de OS/OFB com o selo de atraso
 

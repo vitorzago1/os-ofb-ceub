@@ -34,7 +34,7 @@ flowchart LR
     subgraph DEFEITOS["Defeitos tratados junto"]
         D03["D03 · emissão sem saldo nem vigência"]
         DF1["D04, D05, D06 e D13 · validação dos formulários<br/>testes test_d04_, test_d05_, test_d06_ e test_d13_"]
-        DF2["D08 em parte · contratada fora de<br/>Contratos e Relatórios · testes test_d08_"]
+        DF2["D08 em parte · contratada fora de<br/>Contratos, Relatórios e CSV · testes test_d08_"]
         DF3["D18 · ordem sem prazo derrubava a lista<br/>teste test_d18_"]
     end
     subgraph FORA["Fora do escopo da 2.0"]

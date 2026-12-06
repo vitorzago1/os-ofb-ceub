@@ -83,7 +83,7 @@ São 95 testes. Eles usam um banco em memória, recriado a cada teste, e não to
 | `workflow.py` | 100% |
 | Total | 93% |
 
-A estratégia, as técnicas e a planilha de casos estão em [docs/05-qualidade-e-testes](docs/05-qualidade-e-testes/README.md). Cada teste leva o código da regra ou do defeito no nome: `pytest -k rn01` roda só os testes da RN-01.
+A estratégia, as técnicas e a planilha de casos estão em [docs/05-qualidade-e-testes](docs/05-qualidade-e-testes/README.md). A maioria dos testes leva no nome o código da regra ou do defeito: `pytest -k rn01` roda os testes da RN-01 que têm esse código no nome. A ligação completa entre testes e regras está na [matriz de rastreabilidade](docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
 
 ## Roteiro da demonstração
 
@@ -177,7 +177,7 @@ O plano de ensino da disciplina lista ferramentas de programação assistida por
 
 - **Ferramenta:** Claude Code (Anthropic), um assistente que lê o repositório, roda comandos e propõe mudanças no código.
 - **Onde:** análise do código-base e levantamento dos 22 defeitos; rascunho do plano do projeto; código, testes e documentação da Release 2.0; o Kit de gestão (A01 a A12), o burndown e as fichas do Caderno, a partir do plano de 01/12; configuração do repositório e do pipeline.
-- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso os commits de código estão nessa conta. As exceções são os commits de merge do PR #23 (conta do Matheus) e dos PRs #30, #31, #32 e #34 (conta do Gabriel), feitos pelo botão de merge do GitHub. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/06-gerenciamento-do-projeto/A12-licoes-aprendidas.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
+- **Como:** o grupo escolheu o tema, definiu as regras e as prioridades e decidiu o que entrava em cada versão. A ferramenta executou as mudanças a partir da conta do GitHub do Vitor, um pull request por tarefa; por isso os commits de código estão nessa conta. As exceções são os commits de merge do PR #23 (conta do Matheus) e dos PRs #30, #31, #32 e #34 (conta do Gabriel), feitos pelo botão de merge do GitHub. O merge do PR #33 também saiu da conta do Gabriel, mas ficou fora do caminho que chega à `main`. Até 04/12, cada pull request precisava da aprovação de outro integrante; os merges sem aprovação (o PR #23 e os PRs #30 a #34) estão na lição L1 ([A12](docs/06-gerenciamento-do-projeto/A12-licoes-aprendidas.md)). Desde 04/12 o grupo usa só a conta do Vitor, e o merge acontece com os testes verdes no pipeline ([A10](docs/06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). Por decisão do grupo, os commits não levam coautoria de ferramenta; este registro existe para deixar o uso claro.
 - **Responsabilidade:** cada integrante responde pela sua parte (ver "Quem sabe o quê" no [roteiro de retomada](docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md)) e precisa saber explicá-la, porque a arguição é individual.
 
 ## Ver o banco com o DB Browser for SQLite

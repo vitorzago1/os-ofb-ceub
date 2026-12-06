@@ -29,7 +29,7 @@ Tudo o que era Must entrou na Release 2.0, menos uma parte do D08.
 | D05 · edição de contrato sem validação | [#5][i5] | Feito; issue fechada | PR #29 |
 | D06 · número repetido gera erro 500 | [#6][i6] | Feito; issue fechada | PR #29 |
 | D07 · ambiente diferente em cada máquina | [#7][i7] | Feito; issue fechada | PR #23 |
-| D08 · contratada vê ordens de qualquer contrato | [#8][i8] | Feito em parte; issue aberta de propósito | PR #30: a contratada não acessa mais Contratos nem Relatórios. O vínculo da contratada com os contratos dela fica para a 3.0, porque o sistema não liga usuário a contrato ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M04). |
+| D08 · contratada vê, exporta e movimenta ordens de qualquer contrato | [#8][i8] | Feito em parte; issue aberta de propósito | PR #30: a contratada não acessa mais Contratos, Relatórios nem o CSV. O vínculo da contratada com os contratos dela fica para a 3.0, porque o sistema não liga usuário a contrato ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M04). |
 
 ## Should: importante
 
@@ -76,7 +76,7 @@ O README registra ainda duas limitações da esteira que ficam para a 2.1: depoi
 
 - **O Must é o objetivo do projeto.** O Termo de Abertura ([A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md)) pede a v2.0.0 com F1, F2 e F3 e os defeitos D01 a D08 corrigidos, com a suíte verde no pipeline.
 - **A prioridade protege a data.** Pelo risco R1 ([A07](../06-gerenciamento-do-projeto/A07-riscos.md)), se o trabalho atrasar, corta-se escopo, nunca a data. Nenhum item Must foi cortado; o D08 ficou em parte (M04).
-- **Toda mudança de escopo passa pelo [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).** Das nove mudanças registradas, nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo, e as outras mudam o processo de trabalho.
+- **Toda mudança de escopo passa pelo [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).** Das onze mudanças registradas, nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo, e as outras mudam o processo de trabalho.
 
 As issues #26 (F2), #27 (F3), #11, #12, #14, #15, #16 e #18 foram fechadas à mão em 04/12, às 23:38. O código delas já estava na `main`, mas os PRs #30 a #33 foram juntados nas branches da pilha, e não na `main`, e o GitHub só fecha uma issue sozinho quando o PR entra na branch principal.
 

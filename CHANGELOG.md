@@ -4,26 +4,42 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 
 ## [Não lançado]
 
-Só documentação; o código é o da `2.0.0`.
+Só documentação e testes. No código do sistema, mudaram apenas dois comentários de documentação (docstrings), em `services.py` e `dados_demo.py`, que apontavam para caminhos antigos; o comportamento é o da `2.0.0`.
 
 ### Alterado
 
 - A pasta `docs/` foi reorganizada pelos oito critérios do Projeto Integrador, em pastas numeradas de `01-jornada-evidenciada` a `08-apresentacao-e-defesa`, mais `09-fichas-do-caderno` e `10-checklist-final.md` (PR #39). Cada documento ficou num arquivo próprio, e os textos foram revisados para uma linguagem mais simples. O `GUIA_GIT.md` foi para `docs/04-ambiente-implementacao-e-versionamento/`.
+- Para onde foram os caminhos antigos, citados nas seções `2.0.0` e `2.0.0-rc1` abaixo e nas notas das releases no GitHub (em 05/12, as notas das duas releases ganharam um aviso com estes caminhos novos):
+  - `docs/rastreabilidade.md` → `docs/01-jornada-evidenciada/02-matriz-de-rastreabilidade.md`
+  - `docs/diagramas/processo-bpmn.md` → `docs/02-processo-e-requisitos/01-processo-bpmn.md`
+  - `docs/diagramas/` (arquitetura, modelo de dados, UML e telas) → `docs/03-projeto-do-sistema/`
+  - `GUIA_GIT.md` → `docs/04-ambiente-implementacao-e-versionamento/05-guia-git-passo-a-passo.md`
+  - `docs/testes.md` → `docs/05-qualidade-e-testes/02-casos-de-teste.md`
+  - `docs/gestao/` → `docs/06-gerenciamento-do-projeto/`
+  - `docs/adr/` → `docs/07-sustentacao-e-encerramento/02-adrs/`
+  - `docs/retomada.md` → `docs/07-sustentacao-e-encerramento/03-roteiro-de-retomada.md`
+  - `docs/fichas/` → `docs/09-fichas-do-caderno/`
+- No GitHub, em 05/12, à noite: os marcos It1, It2 e It3 foram fechados (a issue #8, do D08, continua aberta no It2, de propósito, M04); nas notas da `v2.0.0-rc1`, o pipeline passou a dizer "a cada push na `main` e a cada pull request", como no arquivo `testes.yml` da tag.
 - Vídeo de reserva da demonstração fora do plano (A10, M09) (PR #38). A Ficha 10 deixou de dizer que o repositório é privado (PR #37).
 - Pendências da documentação resolvidas a partir do plano de 01/12 e do histórico do GitHub: o motivo de D09, D10, D17, D19, D20 e D22 ficarem para a 2.1 (backlog) e dos três débitos aceitos (perguntas, B7); o critério "grupo coeso" do A01, que vira a arguição individual de 07/12; e a evidência do Gabriel e do Matheus na Ficha 9.
 - Planilha do Kit com os caminhos novos da `docs/` e os cards dos PRs #37 a #40 no quadro Kanban.
 - Referências: PMBOK (PMI, 2025), onde Vargas (2018) é usado (A01 e A03) e o capítulo de Dennis, Wixom e Roth no ADR-003. O slide de referências ganhou o PMBOK.
+- Revisão final da documentação (05/12): números do Git, do pipeline e dos testes atualizados até o PR #42, com o resultado registrado antes separado da execução local de 05/12 (95 testes passaram, 93% de cobertura); ressalvas do merge do PR #29 e do horário das tags `v2.0.0-rc1` e `v2.0.0`; resposta literal do `/health`; e a exceção da soma em SQL do painel e dos Relatórios registrada no ADR-003. Também nesta revisão: o processo foi redesenhado em BPMN 2.0 (pool, raias, gateways com X, evento de tempo de borda não interruptivo e eventos de link), em duas partes, com o as-is e o to-be e uma tabela que liga cada tarefa ao botão do sistema; o diagrama de classes, os casos de uso e o diagrama de sequência foram conferidos com o código; a matriz de rastreabilidade, o backlog e a Ficha 7 passaram a dizer o que o D08 cobre em parte; no gerenciamento, o caminho crítico do A04, a tabela do A09 no formato do Kit (com IDC e custo real como "não medido"), a situação dos riscos no A07 e as mudanças M01 e M04 no A10 foram corrigidos; e os slides foram refeitos (27 páginas: 24 para falar e 3 de apoio).
 
 ### Adicionado
 
+- Testes do ensaio, em 05/12, feitos pela ferramenta de IA no Mac do Vitor: a suíte completa (95 testes, 93% de cobertura) e os cinco passos da demonstração no navegador, todos com o resultado esperado (`docs/05-qualidade-e-testes/03-testes-automatizados-e-resultados.md`).
+- Mudanças M10 e M11 no A10: sem contato com o professor antes da defesa, os quatro apresentam juntos em 07/12, com um plano para o caso de o professor pedir para seguir o sorteio de 10/11; o ensaio passa a ser individual, e o envio no AVA passa para a conta do Vitor. Riscos R7 e R8, cronograma, comunicação, burndown, pendências, linha do tempo e Fichas 2, 9 e 10 atualizados.
 - Mapa de requisitos, histórias de usuário, backlog MoSCoW, modelo de desenvolvimento, linha do tempo, tecnologias, estrutura do código, organização do Git, resultados dos testes, cobertura, pipeline, registro de defeitos, quadro Kanban, documentação da release, roteiro da apresentação e Fichas 3 e 6 em arquivos próprios.
 - `docs/README.md`, com o índice das pastas, e `docs/10-checklist-final.md`, com o que está concluído, parcial ou pendente.
-- `docs/08-apresentacao-e-defesa/01-slides.pdf`: os 23 slides em PDF, sem as notas de fala.
+- `docs/08-apresentacao-e-defesa/01-slides.pdf`: os slides em PDF, sem as notas de fala (27 páginas na revisão de 05/12).
+- `docs/02-processo-e-requisitos/bpmn/`: as figuras do BPMN em SVG (as-is e to-be da parte 1, e a parte 2) e o script `gerar_bpmn.py`, que as gera.
 
 ### Corrigido
 
+- O teste `test_rn02_prazo_igual_ao_fim_passa_e_o_dia_seguinte_bloqueia` usava como prazo 15/01/2027, e não o dia seguinte ao fim do contrato (01/01/2027). Agora confere a fronteira que o nome diz.
 - Vários textos diziam que o pipeline roda "a cada push". Ele roda a cada push na `main` e a cada pull request, como está no `testes.yml` desde o PR #23.
-- O README dizia que todos os commits estão na conta do Vitor. Os commits de merge dos PRs #23, #30, #31, #32 e #34 saíram das contas do Matheus e do Gabriel.
+- O README dizia que todos os commits estão na conta do Vitor. Os commits de merge dos PRs #23, #30, #31, #32 e #34 saíram das contas do Matheus e do Gabriel. O merge do PR #33 também saiu da conta do Gabriel, mas ficou fora do caminho que chega à `main`.
 - Referência completa de Humble e Farley (2010), que a Ficha 8 já citava.
 - As issues #11, #12, #14, #15, #16, #18, #26 e #27, resolvidas na `2.0.0`, tinham ficado abertas porque os PRs delas entraram em branches da pilha. Foram fechadas à mão no GitHub, e os documentos passaram a mostrar isso.
 - O README e o registro de defeitos passam a dizer que o D22 fica para a 2.1, como o backlog e o CHANGELOG. A Ficha 8 deixou de chamar a publicação na nuvem de item Could: ela está fora do escopo no A01 e na Ficha 7.
@@ -81,7 +97,7 @@ Release 2.0 "Saldo, prazos e pendências", candidata a versão final. Vira a `2.
 - D12: valores em reais no padrão brasileiro em todas as telas e CSV com ponto e vírgula, que abre em colunas no Excel (PRs #31 e #32).
 - D13: evidência feita só de espaços não registra a etapa (PR #29).
 - D14: formulário expirado e erro 500 usam a tela de erro do sistema (PR #32).
-- D15: roteiro de demonstração do README com todos os passos da esteira.
+- D15: roteiro de demonstração do README com todos os passos da esteira (PR #33).
 - D16: no CSV, texto que começa com `=`, `+`, `-` ou `@` não vira fórmula (PR #32).
 - D18: ordem sem prazo não derruba mais a lista nem a tela da ordem (PR #31).
 

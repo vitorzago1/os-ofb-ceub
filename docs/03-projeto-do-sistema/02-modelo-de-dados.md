@@ -76,7 +76,7 @@ erDiagram
 | `contract` | os contratos: número, contratada, objeto, valor total e vigência (início e fim) | F1: saldo e vigência |
 | `service_order` | as OS/OFB: contrato, tipo, valor, status atual e prazo | F1, F2 e F3 |
 | `workflow_event` | cada etapa da esteira: a ação, de qual status para qual, a evidência escrita e quem fez | trilha da ordem |
-| `audit_log` | a trilha de auditoria: login, saída, cadastros, emissões, exportações e etapas | tela Auditoria |
+| `audit_log` | a trilha de auditoria: login, saída, cadastro e edição de contratos, emissões, exportações e etapas | tela Auditoria |
 
 ## Valores calculados
 

@@ -21,6 +21,8 @@ O `pytest-cov` mede a cobertura com a configuração do `pyproject.toml`:
 
 Comando: `pytest --cov --cov-branch`, rodado em 04/12/2026, às 23:04 (horário de Brasília), na máquina local. Os 95 testes passaram. As colunas de linha e de ramo separadas foram calculadas com `coverage json` sobre a mesma execução.
 
+Na revisão final, em 05/12/2026, às 19:20, rodamos de novo `pytest --cov` na máquina local, com a `main` no merge do PR #42 (`b236041`): 95 passaram em 46,94 s e a tabela de cobertura saiu igual, linha por linha (mesmas 517 linhas, 29 sem teste, 90 ramos, 12 parciais, 93%). Às 19:51, depois de corrigir a data de um teste da RN-02 na branch `vitor/revisao-final`, rodamos `pytest --cov --cov-branch` mais uma vez: 95 passaram em 45,25 s, com a mesma tabela.
+
 | Arquivo | Linhas | Linhas sem teste | Ramos | Ramos parciais | Cobertura de linha | Cobertura de ramo | **Cobertura (linha e ramo)** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `app.py` | 298 | 27 | 56 | 10 | 90,9% | 82,1% (46 de 56) | **90%** |
@@ -37,7 +39,7 @@ Como ler:
 - **Ramo parcial** é um `if` que só foi por um dos caminhos.
 - A coluna em negrito é a que o `pytest --cov` mostra. Ela junta linhas e ramos: (488 linhas cobertas + 78 ramos cobertos) ÷ (517 linhas + 90 ramos) = 566 ÷ 607 = 93%.
 - **Meta:** pelo menos 70% em `app.py` e `models.py` ([A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md)). Ficou em 90% e 100%: **meta cumprida**.
-- O pipeline da `main` deu os mesmos números (execução [47463462247](https://github.com/vitorzago1/os-ofb-ceub/actions/runs/47463462247), 04/12/2026, 22:46): `app.py` com 298 linhas, 27 sem teste, 56 ramos, 10 parciais, 90%; total de 93%.
+- O pipeline da `main` deu os mesmos números (execução [47463462247](https://github.com/vitorzago1/os-ofb-ceub/actions/runs/47463462247), 04/12/2026, 22:46): `app.py` com 298 linhas, 27 sem teste, 56 ramos, 10 parciais, 90%; total de 93%. A última execução da `main` até agora ([47475988493](https://github.com/vitorzago1/os-ofb-ceub/actions/runs/47475988493), merge do PR #42, 05/12/2026, 00:56) mostra a mesma tabela.
 
 ## O que ficou sem cobertura
 
