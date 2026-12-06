@@ -18,6 +18,7 @@ As colunas são A fazer, Fazendo, Em revisão e Feito. Em revisão quer dizer PR
 | Feito | Ajustes da análise do Gabriel: caminho crítico, slide 3 e Documento 08 | PR #46 |
 | Feito | Revisão de autoria e Word do Gabriel | PR #47 |
 | Feito | Texto neutro sobre IA e revisão do pacote pelo Felipe | PRs #48 e #49 |
+| Feito | Plano B fora da demonstração | Commit 8fda97c e PR #50 |
 
 Agora não há item em Fazendo nem em Em revisão, então está dentro do limite.
 

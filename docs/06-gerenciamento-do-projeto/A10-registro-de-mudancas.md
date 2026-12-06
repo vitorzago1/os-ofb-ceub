@@ -19,10 +19,11 @@ Toda mudança no plano depois de 01/12 passa por este registro: o que mudou, o i
 | M13 | 06/12 | Revisão do grupo: o Gabriel deixou os textos mais informais, e o Felipe pediu para tirar dos slides a caixa sobre IA e os rodapés. A frase sobre o uso de IA passa a ser dita na apresentação, no slide 4. A parte 4 ganhou prints da instalação e dos testes. | Sem custo de prazo. | Grupo; PR #45. |
 | M14 | 06/12 | A pedido do Gabriel: o caminho crítico passa a incluir o H, a frase das pendências no slide fala do papel de cada pessoa, os trechos sobre IA foram revisados com base nos registros, e os Word da entrega passam a ser os do Gabriel. | Sem custo de prazo. | Grupo, a pedido do Gabriel; PRs #46 e #47. |
 | M15 | 06/12 | A pedido do Gabriel, os trechos sobre o uso de IA ficam mais neutros: os documentos dizem o que foi feito em cada etapa, e o uso do Claude fica declarado numa frase só, a mesma do slide 4. | Sem custo de prazo. | Grupo, a pedido do Gabriel; PR #48. |
+| M16 | 06/12 | O Plano B sai do roteiro da demonstração: se o sistema não abrir, a gente não volta mais para as telas do slide 10. O que segura o risco é o teste `test_roteiro_demo`, que roda os mesmos passos a cada PR. | Sem custo de prazo. | Gabriel, no commit 8fda97c; o resto saiu no PR #50. |
 
-Todas as quinze mudanças foram aprovadas. Nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo da 2.0, e as outras mudam o jeito de trabalhar. O sinal combinado para o risco de escopo crescer era ter mais de duas mudanças; ele disparou, mas sem escopo novo.
+Todas as dezesseis mudanças foram aprovadas. Nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo da 2.0, e as outras mudam o jeito de trabalhar. O sinal combinado para o risco de escopo crescer era ter mais de duas mudanças; ele disparou, mas sem escopo novo.
 
-A M12 veio depois de o grupo ler a entrega e pedir uma versão mais simples: menos tabelas, texto menos formal, só o que a rubrica pede e slides com paleta própria (verde-petróleo e laranja, diferente da do professor). Com ela, o slide de Plano B da M09 saiu junto com os slides de apoio, e o Plano B da demonstração passou a ser voltar às telas do slide 10.
+A M12 veio depois de o grupo ler a entrega e pedir uma versão mais simples: menos tabelas, texto menos formal, só o que a rubrica pede e slides com paleta própria (verde-petróleo e laranja, diferente da do professor). Com ela, o slide de Plano B da M09 saiu junto com os slides de apoio, e o Plano B da demonstração passou a ser voltar às telas do slide 10. Na M16, esse Plano B também saiu.
 
 Depois da M11 a gente viu que a tarefa do AVA é individual. Então o envio não fica só com o Vitor: cada um manda o mesmo pacote pela própria conta.
 
