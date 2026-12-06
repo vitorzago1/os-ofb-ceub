@@ -1,6 +1,8 @@
 # Perguntas e respostas
 
-As perguntas mais prováveis na arguição, a maioria tirada do banco de perguntas do Caderno. Se não souber, o combinado é dizer: "Não sei responder com segurança agora; posso conferir e trazer depois." Nunca inventar número nem regra.
+Para se preparar, vale revisar também o Método de Avaliação do professor Uender Amaral, o Caderno de Dinâmicas das Fichas 1 a 10 e o Kit de Artefatos A01 a A12 da Aula 10.
+
+A maioria das perguntas abaixo veio do Caderno de Dinâmicas. Se bater dúvida na defesa, a gente pode dizer "não sei responder com segurança agora, posso conferir e trazer depois". A ideia é responder com o que conseguimos explicar e comprovar.
 
 **Por que esse tema?**
 Saldo, prazo e pendências são problemas reais de contrato público, têm base na Lei 14.133 e cabiam em seis dias sem mexer na esteira de fiscalização.
@@ -9,13 +11,13 @@ Saldo, prazo e pendências são problemas reais de contrato público, têm base 
 OS é Ordem de Serviço e OFB é Ordem de Fornecimento de Bens (IN SGD/ME 94/2022, art. 2º). O sistema trata as duas pela mesma esteira.
 
 **Vocês usaram IA?**
-Sim. A gente usou IA (Claude, pela conta do Vitor no GitHub) para ajudar a escrever o código, os testes e os textos. O tema, as regras e as prioridades foram decisão do grupo, e isso está escrito no README.
+Sim. A gente usou o Claude como apoio ao longo de etapas do código, dos testes e da documentação. As mudanças feitas com esse apoio passaram pela conta do Vitor. O grupo definiu o tema, as regras e as prioridades, como ficou registrado no README.
 
 **Quem fez o quê?**
-O código e os documentos foram feitos com a IA, pela conta do Vitor. Cada um responde pela frente que apresenta: Felipe pela gestão, Gabriel pelo processo e requisitos, Matheus pelas funcionalidades e pela arquitetura, Vitor pelos testes e pela release.
+A gente usou a IA como apoio em etapas do código e da documentação. No GitHub, as mudanças feitas com esse apoio passaram pela conta do Vitor. Cada um responde pela frente que apresenta: Felipe pela gestão, Gabriel pelo processo e requisitos, Matheus pelas funcionalidades e pela arquitetura, Vitor pelos testes e pela release.
 
 **Por que abordagem híbrida, e não sprints?**
-A data e os marcos eram fixos e sprint não cabe em seis dias, então o que era fixo foi planejado e o dia a dia era pra ficar num quadro Kanban (SOMMERVILLE, 2018, seção 23.2). Sendo sincero: na prática a gente acompanhou mais pelas issues e pelos PRs no GitHub, e o quadro foi preenchido depois.
+A data e os marcos eram fixos e sprint não cabe em seis dias, então o que era fixo foi planejado e o dia a dia era pra ficar num quadro Kanban (Ian Sommerville, Engenharia de software, 2018, seção 23.2). Sendo sincero: na prática a gente acompanhou mais pelas issues e pelos PRs no GitHub, e o quadro foi preenchido depois.
 
 **O que ficou de fora do escopo?**
 Glosa com valor, cancelamento de OS/OFB, fiscais por contrato, anexos, termos em PDF, e-mail, segregação de funções e publicação na nuvem. Ficou fora pelo MoSCoW, para caber no prazo.
@@ -27,13 +29,13 @@ Quase todo teste leva no nome o código da regra ou do defeito, como `test_rn01_
 Manter Flask e SQLite num monólito (ADR-001), porque trocar o banco ou o framework depois mexeria em modelos, rotas e testes (SOMMERVILLE, 2018, cap. 6).
 
 **Que evidência mostra que a aplicação está funcionando agora?**
-A rota `/health` responde ok com a versão 2.0.0, o pipeline da main está verde e o teste que roda o roteiro da demonstração passa. No teste de retomada de 04/12, feito pela IA num clone novo, o sistema subiu em 14 segundos.
+A rota `/health` responde ok com a versão 2.0.0, o pipeline da main está verde e o teste que roda o roteiro da demonstração passa. No teste de retomada de 04/12, rodado com o Claude em um clone novo, o sistema subiu em 14 segundos.
 
 **E se a implantação falhar no meio?**
 A publicação é manual, pelo README. Se der errado, volta-se para a tag anterior (`v2.0.0-rc1` ou `v1.0.0`), e o mesmo banco funciona nas duas, porque a 2.0 não mudou as tabelas.
 
 **Que mudança pode quebrar o que já funcionava?**
-Nesta versão foi tirar as regras do `app.py`. Para isso não acontecer, os testes de caracterização foram escritos antes e passaram no código antigo e no novo (FEATHERS, 2004).
+Nesta versão foi tirar as regras do `app.py`. Para isso não acontecer, os testes de caracterização foram escritos antes e passaram no código antigo e no novo (Michael Feathers, Working Effectively with Legacy Code, 2004).
 
 **Como vocês provam que não houve regressão?**
 Os testes de caracterização, os 3 testes originais que continuam passando e o pipeline, que roda a suíte inteira em todo PR antes de entrar na main.
@@ -48,7 +50,7 @@ Sem segregação de funções (o admin faz tudo), senhas de demonstração na te
 A configuração insegura por padrão: quem publicar sem `.env` usa uma chave conhecida. A ação é o sistema não subir sem `SECRET_KEY` fora da demonstração, prevista para a 2.1.
 
 **Que documentação permite retomar o projeto sem ajuda?**
-O README, o roteiro de retomada, o CHANGELOG e os ADRs. O teste de retomada foi feito pela IA, e não por outra equipe, então ele mostra que o README basta para subir o sistema, mas não que alguém de fora entende tudo sozinho.
+O README, o roteiro de retomada, o CHANGELOG e os ADRs. No teste de retomada com o Claude, o README foi suficiente para subir o sistema. Para saber como alguém de fora se sai com a documentação, ainda faltava o teste com outra equipe.
 
 **Qual foi a maior dificuldade?**
 O Git. Teve merge sem aprovação no PR 0 e em cinco PRs do dia 4, e a gente passou a juntar tudo por uma conta só, com o pipeline verde.

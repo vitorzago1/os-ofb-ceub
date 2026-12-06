@@ -1,17 +1,14 @@
 # A08 · Plano de comunicação
 
-Aqui fica combinado quem precisa saber do quê, com que frequência, por qual canal e quem avisa. Este é o plano de 01/12, com uma troca: a entrega final era do Felipe, passou para o Vitor em 05/12 e, quando a gente viu que a tarefa do AVA é individual, ficou com cada um.
+No plano de 01/12, o Felipe faria o envio final. Essa tarefa passou para o Vitor em 05/12. Quando a gente viu que o envio no AVA era individual, cada integrante ficou responsável pelo próprio envio.
 
-| Informação | Público | Frequência | Canal | Responsável |
-| --- | --- | --- | --- | --- |
-| Status do projeto (A09) | Professor e grupo | A cada iteração | Pasta de gestão no GitHub | Felipe |
-| Riscos altos | Grupo | Na hora | Chat do grupo | Dono do risco |
-| Reunião curta da equipe | Grupo | Diária, 15 min | Presencial ou chamada | Felipe |
-| Mudanças de escopo (A10) | Grupo e professor | Quando houver | GitHub e chat do grupo | Felipe |
-| Notas de versão | Professor e avaliadores | A cada release | GitHub Releases e CHANGELOG | Vitor |
-| Entrega final | Professor | Até 07/12 | AVA | Cada um, pela própria conta |
+A cada iteração, o Felipe avisaria o professor e o grupo sobre o andamento pelo A09, na pasta de gestão do GitHub. Se houvesse mudança de escopo, ele também avisaria os dois pelo GitHub e pelo chat e registraria a mudança no A10.
 
-Sendo honestos: as reuniões e as conversas no chat não deixaram registro no repositório. O que dá para conferir são os PRs, as issues, as releases e esta pasta. O quadro e o status foram preenchidos de uma vez em 04/12, com ajuda da IA, e depois atualizados junto com outros PRs, e não dia a dia.
+Dentro do grupo, quem acompanhava um risco alto deveria avisar os outros no chat assim que o risco aparecesse. O Felipe também organizaria uma conversa diária de 15 minutos, presencial ou por chamada.
+
+A cada versão publicada, o Vitor disponibilizaria as notas para o professor e os avaliadores nas Releases do GitHub e no CHANGELOG. O envio final para o professor ficaria no AVA, até 07/12, com cada integrante usando sua própria conta.
+
+A gente não tem registro no repositório das reuniões e das conversas no chat. Dá para conferir o andamento pelos PRs, pelas issues, pelas releases e pelos arquivos desta pasta. O quadro e o status foram preenchidos em 04/12 de uma vez, com apoio da IA nessa etapa. Depois, a gente atualizou os dois junto com outros PRs.
 
 O dono de cada risco está no [registro de riscos](A07-riscos.md). As notas de versão estão no [CHANGELOG](../../CHANGELOG.md) e nas [releases do GitHub](https://github.com/vitorzago1/os-ofb-ceub/releases) (v2.0.0-rc1 e v2.0.0).
 

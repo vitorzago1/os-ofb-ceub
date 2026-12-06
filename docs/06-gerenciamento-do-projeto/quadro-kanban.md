@@ -8,17 +8,18 @@ As colunas são A fazer, Fazendo, Em revisão e Feito. Em revisão quer dizer PR
 | --- | --- | --- |
 | A fazer | Ensaio individual de cada um (06/12) | Ainda não aconteceu |
 | A fazer | Envio no AVA, cada um pela própria conta (até 07/12) | Ainda não aconteceu |
-| Fazendo | Versão simples dos textos, da planilha e dos slides | Vira o PR #44 |
+| Fazendo | Revisão do grupo de 06/12: textos, slides e prints da instalação | Vira o PR #45 |
 | Feito | Repositório, 22 issues e pipeline | Tag v1.0.0, issues #1 a #22 e PRs #23 e #24 |
 | Feito | Histórias F1, F2 e F3 | Issues #25 a #27 |
 | Feito | Camadas, F1, F2, F3 e defeitos | PRs #28 a #32 |
 | Feito | Teste de retomada e release v2.0.0 | PR #36 e tags v2.0.0-rc1 e v2.0.0 |
 | Feito | Documentação, slides e revisões | PRs #33 a #35 e #37 a #43 |
+| Feito | Versão simples dos textos, da planilha e dos slides | PR #44 |
 
 Agora há 1 item em Fazendo e nenhum em Em revisão, então está dentro do limite.
 
-Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A gente preencheu a aba de uma vez em 04/12, com ajuda da IA, e depois só atualizou junto com outros PRs de documentação, não dia a dia. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
+Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A gente preencheu a aba de uma vez em 04/12, com apoio da IA nessa etapa. As atualizações vieram depois, junto com outros PRs de documentação. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
 
 Uma coisa não bateu de primeira entre o quadro e o GitHub. Os PRs #30 a #32 foram juntados nas branches da pilha, e não na main, então o GitHub não fechou sozinho as issues que eles corrigiam (#11, #12, #14, #15, #16, #18, #26 e #27). Elas foram fechadas à mão em 04/12, à noite. A issue #8 continua aberta de propósito, porque o defeito do acesso da contratada ficou só em parte.
 
-Ainda falta: mover para Feito os cards do ensaio e do envio no AVA, e o da versão simples quando o PR #44 entrar na main.
+Ainda falta: mover para Feito os cards do ensaio e do envio no AVA, e o da revisão do grupo quando o PR #45 entrar na main.

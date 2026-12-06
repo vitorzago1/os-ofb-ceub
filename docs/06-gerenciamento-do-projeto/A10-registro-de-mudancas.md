@@ -6,16 +6,17 @@ Toda mudança no plano depois de 01/12 passa por este registro: o que mudou, o i
 | --- | --- | --- | --- | --- |
 | M01 | 01/12 | Limite de 2 itens em Fazendo por pessoa, e não por coluna, porque o grupo tem 4. | Sem custo; a planilha confere o limite do Kit, que é mais rígido. | Grupo; o quadro cumpre os dois limites. |
 | M02 | 03/12 | Fluxo de Git mais simples, sem o ruff no pipeline e com um guia passo a passo. | Menos passos; os testes continuam rodando em todo PR. | Grupo, a pedido do Vitor; PR #24. |
-| M03 | 03/12 | As mudanças passam a ser feitas com a IA (Claude Code), pela conta do Vitor no GitHub. | Os commits ficam na conta do Vitor, e o uso está declarado no README. | Grupo; vale desde 03/12. |
+| M03 | 03/12 | O Claude Code passa a apoiar as etapas das mudanças. Os PRs seguem pela conta do Vitor no GitHub. | Os commits ficam na conta do Vitor, e o uso está declarado no README. | Grupo; vale desde 03/12. |
 | M04 | 04/12 | O defeito do acesso da contratada fica em parte: ela perde Contratos e Relatórios, e o resto vai para a 3.0. | Reduz o escopo; a issue #8 continua aberta. | Vitor; PR #30. |
-| M05 | 04/12 | O Kit, as Fichas 1, 2, 9 e 10 e o burndown passam a ser escritos com a IA, a partir do plano de 01/12. | Sem custo de prazo; o Felipe estuda os documentos para apresentar a gestão. | Vitor; PR #34, na main pelo #35. |
+| M05 | 04/12 | Na etapa de documentação, a IA apoia a preparação do Kit, das Fichas 1, 2, 9 e 10 e do burndown, com base no plano de 01/12. | Sem custo de prazo; o Felipe estuda os documentos para apresentar a gestão. | Vitor; PR #34, na main pelo #35. |
 | M06 | 04/12 | Só a conta do Vitor junta PRs, na ordem e com o pipeline verde, sem aprovação de outro integrante. | Acaba o merge sem revisão, mas some a revisão de outra pessoa no GitHub. | Grupo; vale desde 04/12. |
-| M07 | 04/12 | O Vitor fecha as Fichas 1 e 2 com a IA, só com o que ele consegue comprovar. | As entregas do Ciclo 1 dos outros ficam fora da Ficha 1. | Vitor; PR #35. |
-| M08 | 04/12 | O teste de retomada é feito pela IA num clone novo, só com o README, e não por outra equipe. | A evidência é mais fraca que a pedida, e a v2.0.0 sai um dia antes. | Vitor; PR #36. |
+| M07 | 04/12 | O Vitor usa a IA como apoio para fechar as Fichas 1 e 2 com o que consegue comprovar. | As entregas do Ciclo 1 dos outros ficam fora da Ficha 1. | Vitor; PR #35. |
+| M08 | 04/12 | O teste de retomada roda com o Claude em um clone novo, seguindo só o README. Outra equipe não participou. | A evidência é mais fraca que a pedida, e a v2.0.0 sai um dia antes. | Vitor; PR #36. |
 | M09 | 04/12 | O vídeo de reserva da demonstração sai do plano, e a reserva vira o slide de Plano B. | Reduz o escopo e libera o Matheus no sábado. | Grupo; PR #38. |
 | M10 | 05/12 | Sem contato com o professor, os quatro apresentam em 07/12; se ele pedir o sorteio de 10/11, o Vitor fica em 07/12 e os outros em 14/12. | Sem custo de prazo, porque os slides já são divididos por pessoa. | Vitor; PR #43. |
-| M11 | 05/12 | Sem ensaio em grupo: cada um ensaia sozinho, a IA roda os testes e a demonstração, e o Vitor envia no AVA. | Ninguém mede o tempo total da fala em conjunto. | Vitor; PR #43. |
-| M12 | 05/12 | Versão mais simples e com a cara do grupo: a IA refez textos, planilha e slides, com paleta própria e sem os slides de apoio. | Sem custo de prazo; menos material para estudar. | Grupo; PR #44. |
+| M11 | 05/12 | O plano passa a prever ensaios individuais, verificação dos testes e da demonstração com o Claude e envio no AVA pelo Vitor. | Ninguém mede o tempo total da fala em conjunto. | Vitor; PR #43. |
+| M12 | 05/12 | Os textos, a planilha e os slides foram simplificados com apoio da IA. Os slides ganharam paleta própria e ficaram com o material principal. | Sem custo de prazo; menos material para estudar. | Grupo; PR #44. |
+| M13 | 06/12 | Revisão do grupo: o Gabriel deixou os textos mais informais, e o Felipe pediu para tirar dos slides a caixa sobre IA e os rodapés. A frase sobre o uso de IA passa a ser dita na apresentação, no slide 4. A parte 4 ganhou prints da instalação e dos testes. | Sem custo de prazo. | Grupo; PR #45. |
 
 Todas as doze mudanças foram aprovadas. Nenhuma aumentou o escopo: a M04 e a M09 reduzem o escopo da 2.0, e as outras mudam o jeito de trabalhar. O sinal combinado para o risco de escopo crescer era ter mais de duas mudanças; ele disparou, mas sem escopo novo.
 

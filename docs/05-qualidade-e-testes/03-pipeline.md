@@ -1,6 +1,6 @@
 # Pipeline
 
-O pipeline é o GitHub Actions rodando os testes sozinho, numa máquina limpa. A configuração está no arquivo `.github/workflows/testes.yml`.
+A cada execução do pipeline, o GitHub Actions prepara um ambiente limpo e roda os testes automaticamente. A configuração está no arquivo `.github/workflows/testes.yml`.
 
 ## Quando roda
 

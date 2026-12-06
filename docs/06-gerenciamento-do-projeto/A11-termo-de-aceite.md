@@ -1,19 +1,16 @@
 # A11 · Termo de aceite e encerramento
 
-Encerrar um projeto é ter o aceite formal, passar o sistema adiante e registrar o que se aprendeu (SOMMERVILLE, 2018; PMI, 2025). A tabela confere o que precisa estar pronto para fechar a Release 2.0.
+Para fechar a 2.0, a gente precisava do aceite do professor, de um jeito de passar o sistema para outra equipe e do registro do que aprendeu. Esses passos seguem o que Sommerville (2018) e o PMI (2025) descrevem para o encerramento.
 
-| Item | Evidência | Situação | Responsável |
-| --- | --- | --- | --- |
-| Critérios de aceitação atendidos | Critérios de F1, F2 e F3 (issues #25 a #27) cobertos por testes verdes no pipeline | Atendido | Felipe |
-| Release final publicada | Tag v2.0.0, notas de versão e CHANGELOG | Atendido em 04/12 | Vitor |
-| Arquivos de configuração e instalação | README, .env.example, .python-version e requirements.txt | Atendido (PR #23) | Vitor |
-| Handover executado por outra equipe | Teste de retomada, no roteiro de retomada | Em parte: feito pela IA num clone novo | Vitor |
-| Lições aprendidas registradas | A12 com cinco lições | Atendido | Felipe |
-| Aceite do patrocinador | Professor Uender Amaral, pedido na defesa de 07/12 | Pendente | Professor |
+O Felipe acompanhou os critérios de aceitação. Os testes das melhorias F1, F2 e F3, das issues #25 a #27, passaram no pipeline. Ele também acompanhou o registro das cinco lições aprendidas do A12.
 
-O handover ficou "em parte" porque o modelo pede outra equipe. A gente não conseguiu organizar isso a tempo, então em 04/12 a IA clonou o projeto numa pasta vazia e subiu o sistema seguindo só o README. Deu certo e ainda achou um problema real: no Mac, abrir o endereço antes de o servidor terminar de subir dá erro 403 por causa do AirPlay, e o README passou a avisar. Os detalhes estão no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
+O Vitor ficou com a publicação e a retomada. A versão final saiu em 04/12, com a tag v2.0.0, as notas da versão e o CHANGELOG. O PR #23 é a evidência dos arquivos de instalação e configuração: README, .env.example, .python-version e requirements.txt.
 
-O critério de sucesso do Termo de Abertura tinha cinco partes. O prazo foi cumprido, porque a v2.0.0 saiu em 04/12 e o objetivo era até 06/12. Os critérios de aceitação e o pipeline verde também foram atendidos. Grupo coeso e aceite do professor só dá para saber na defesa.
+A retomada ficou parcialmente concluída. O teste rodou com o Claude em um clone novo. O registro ficou no roteiro de retomada, sob acompanhamento do Vitor. O aceite formal ainda estava pendente e seria pedido ao professor Uender Amaral na defesa de 07/12.
+
+O handover ficou "em parte" porque o modelo pede outra equipe. A gente não conseguiu organizar isso a tempo, então, em 04/12, o teste foi rodado com o Claude em uma pasta vazia, seguindo só o README. Deu certo e ainda achou um problema real: no Mac, abrir o endereço antes de o servidor terminar de subir dá erro 403 por causa do AirPlay, e o README passou a avisar. Os detalhes estão no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
+
+No Termo de Abertura, a gente definiu cinco condições para considerar o projeto bem-sucedido. A versão 2.0.0 saiu em 04/12, antes do prazo de 06/12. Os critérios de aceitação foram atendidos e o pipeline ficou verde. O trabalho em equipe na apresentação e o aceite do professor ainda dependiam da defesa.
 
 O que ficou para depois:
 

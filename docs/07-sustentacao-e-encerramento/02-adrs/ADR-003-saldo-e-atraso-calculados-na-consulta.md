@@ -14,7 +14,7 @@ Tem um detalhe do SQLite: ele não tem um tipo decimal de verdade e guarda os va
 - A ordem está atrasada quando ainda está "emitida" e a data de hoje, no horário de Brasília, já passou do prazo.
 - Nenhuma coluna nova e nenhuma migração de banco.
 
-Guardar um dado que dá para calcular a partir de outros cria redundância, e um dado redundante pode ficar diferente da origem quando alguém esquece de atualizar. É o problema que a normalização evita na modelagem de dados (DENNIS; WIXOM; ROTH, 2014). Com o volume da demonstração, calcular na hora custa milissegundos. E a regra vira uma função simples na camada de serviço do ADR-002, fácil de testar com datas e valores fixos (SOMMERVILLE, 2018, cap. 6).
+Se a gente gravar um valor que já dá para calcular com os dados do banco, terá dois lugares para manter em dia. Se alguém esquecer de atualizar um deles, os valores podem divergir. É o tipo de problema que a normalização evita, como explicam Dennis, Wixom e Roth em Análise e projeto de sistemas (2014). Para o volume da demonstração, a conta leva milissegundos. Ela também fica numa função simples da camada de serviço do ADR-002, fácil de testar com datas e valores fixos, como na divisão em camadas descrita por Sommerville (2018, cap. 6).
 
 ## Alternativas
 

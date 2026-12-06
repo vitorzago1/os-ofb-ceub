@@ -4,8 +4,8 @@
 
 ## Preparação, no dia
 
-- O jeito mais fácil é o atalho `Iniciar_demonstracao`, que fica na pasta da entrega (fora do repositório). Com dois cliques ele apaga o banco, cria os dados de hoje, sobe o sistema na porta 5000 (ou na 5001, se o AirPlay do Mac estiver usando a 5000) e abre o navegador.
-- Sem o atalho: apague o `os_ofb.db`, rode `flask --app app seed` e depois `flask --app app run` (ou `--port 5001`). A instalação está no [README](../../README.md).
+- Abra uma cópia limpa do projeto e prepare o ambiente de demonstração seguindo o README.
+- Para criar o banco de demonstração `os_ofb.db`, rode `flask --app app seed` e depois `flask --app app run` (ou `--port 5001`). A instalação está no [README](../../README.md).
 - Abra sempre `http://127.0.0.1:5000` (ou `:5001`), e só depois do `Running on` no terminal.
 - Deixe duas janelas abertas: a normal com o usuário `gestor` e a anônima com o `fiscaltec`. As senhas aparecem na tela de login.
 

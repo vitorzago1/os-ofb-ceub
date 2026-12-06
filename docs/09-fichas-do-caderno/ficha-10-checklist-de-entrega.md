@@ -10,7 +10,7 @@ Responsável: Felipe. Situação em 05/12/2026, seguindo o checklist de entrega 
 | Arquitetura, modelo de dados, UML e protótipo | em parte | `docs/03-projeto-do-sistema/` | as telas são capturas do sistema pronto, não um protótipo feito antes |
 | Testes passando no pipeline e defeitos registrados | sim | `docs/05-qualidade-e-testes/`, aba Actions, issues #1 a #22 | nada |
 | Plano A01 a A12 e quadro Kanban | em parte | `docs/06-gerenciamento-do-projeto/` e a planilha do Kit | o quadro é uma foto na planilha, não um quadro vivo |
-| Release, roteiro de retomada e lições | sim | release `v2.0.0`, roteiro de retomada e A12 | a retomada foi feita pela IA, não por outra equipe |
+| Release, roteiro de retomada e lições | sim | release `v2.0.0`, roteiro de retomada e A12 | a retomada foi testada com o Claude. A validação por outra equipe ficou pendente |
 | Fichas 1 a 10 | em parte | `docs/09-fichas-do-caderno/` | as Fichas 1, 2 e 9 têm um "Ainda falta" |
 
 - Próxima ação da equipe: cada um ensaia a própria fala sozinho no domingo, 06/12. No dia da defesa, antes de apresentar, rodar o atalho da [demonstração](../08-apresentacao-e-defesa/03-demonstracao.md), que apaga o banco e cria os dados do dia.

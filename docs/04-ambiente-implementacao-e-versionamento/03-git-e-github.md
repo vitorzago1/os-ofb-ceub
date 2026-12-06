@@ -10,7 +10,7 @@ O repositório é público, em [github.com/vitorzago1/os-ofb-ceub](https://githu
 - Issues: os 22 defeitos viraram as issues #1 a #22, e as três histórias, as issues #25 a #27. O PR que resolve uma issue leva `Closes #N` na descrição.
 - Tags: `v1.0.0` (01/12, o código do professor), `v2.0.0-rc1` e `v2.0.0` (as duas em 04/12). As duas últimas também estão publicadas como releases.
 
-Desde 03/12, as mudanças foram feitas com ajuda da IA, pela conta do Vitor. O passo a passo está no [guia de Git](04-guia-git-passo-a-passo.md).
+A partir de 03/12, a gente passou a usar a IA como apoio nas mudanças pela conta do Vitor. O passo a passo está no [guia de Git](04-guia-git-passo-a-passo.md).
 
 ## Os números
 
@@ -25,7 +25,7 @@ As 3 execuções vermelhas foram na manhã de 04/12, nos PRs #28 a #30. O ruff, 
 
 ## Os merges sem revisão e a conta única
 
-No começo, a regra era que outro integrante aprovasse o PR antes do merge. Isso falhou duas vezes:
+No começo, o combinado era outro integrante aprovar o PR antes do merge. Em dois momentos, esse passo não saiu como a gente tinha planejado.
 
 - Em 03/12, o merge do PR #23 saiu da conta do Matheus: quem revisava clicou em "Merge" achando que estava aprovando, e a aprovação ficou registrada depois do merge.
 - Em 04/12, à tarde, os PRs #30 a #34 foram juntados pela conta do Gabriel, sem aprovação e fora de ordem, cada um na branch do PR de baixo na pilha, e não na `main`. A documentação dos PRs #33 e #34 ficou fora do caminho até a `main` e voltou por um PR novo, o #35.

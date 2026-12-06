@@ -1,6 +1,6 @@
 # Roteiro de retomada
 
-Este roteiro é para quem for pegar o OS/OFB sem a ajuda do grupo. A ideia é dar o caminho mínimo: como subir, como voltar uma versão, o que pode dar problema e com quem falar.
+O roteiro serve para quem for pegar o OS/OFB por conta própria. Ele mostra como rodar o sistema, como voltar para uma versão anterior, onde podem aparecer problemas e com quem falar.
 
 ## Como pegar o projeto
 
@@ -32,9 +32,9 @@ Os outros defeitos que ficaram abertos estão nas issues do GitHub.
 
 ## O teste de retomada (04/12)
 
-O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A gente não conseguiu organizar isso a tempo, então o teste foi feito pela IA (Claude, pela conta do Vitor), a pedido do Vitor. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
+O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A gente não conseguiu organizar isso a tempo, então o teste rodou com o Claude, pela conta do Vitor e a pedido dele. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
 
-A IA clonou a `v2.0.0-rc1` numa pasta vazia de um Mac com Python 3.12, com o cache do pip vazio, e seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
+No teste com o Claude, a `v2.0.0-rc1` foi clonada em uma pasta vazia de um Mac com Python 3.12 e com o cache do pip vazio. O teste seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
 
 Sendo honestos: isso mostra que o README basta para subir o sistema do zero, mas não mostra que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, a gente repete com um colega de outra equipe.
 

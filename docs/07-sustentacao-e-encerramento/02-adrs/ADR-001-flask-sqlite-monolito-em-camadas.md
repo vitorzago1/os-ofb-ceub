@@ -16,7 +16,9 @@ Manter o Flask, o SQLite e o monólito, organizado em três camadas:
 - Regras de negócio: `workflow.py` e `services.py`. Esteira, saldo, vigência e atraso (ver o ADR-002).
 - Dados: `models.py`. Tabelas e relacionamentos.
 
-O motivo principal é a manutenibilidade. Sommerville trata a arquitetura como um conjunto de decisões de alto impacto, e a arquitetura em camadas deixa mudar uma camada sem reescrever as outras (SOMMERVILLE, 2018, cap. 6). O mesmo livro lembra que evoluir um sistema que ainda atende costuma ser mais barato e menos arriscado do que trocar por outro (SOMMERVILLE, 2018, cap. 9).
+A gente queria deixar o sistema mais fácil de manter. No capítulo 6 de Engenharia de software (2018), Sommerville explica que as decisões de arquitetura têm consequências grandes e que, em camadas, dá para mexer numa parte sem reescrever as outras. No capítulo 9, ele explica por que evoluir um sistema que ainda atende costuma custar menos e dar menos risco do que trocar tudo.
+
+Para o formato do ADR, a gente seguiu Documenting Architecture Decisions, de Michael Nygard (2011).
 
 ## Alternativas
 
@@ -30,7 +32,7 @@ Pontos bons:
 
 - Nenhuma migração de dados nem de framework, e os 3 testes originais continuam valendo.
 - Qualquer máquina com Python 3.12 sobe o sistema com `pip install` e um comando. O banco é um arquivo.
-- O pipeline instala tudo do zero e roda os testes em cerca de 1 minuto. O teste de retomada de 04/12, feito pela IA num clone novo, subiu o sistema em 14 segundos ([roteiro de retomada](../01-roteiro-de-retomada.md)).
+- O pipeline instala tudo do zero e roda os testes em cerca de 1 minuto. O teste de retomada de 04/12, rodado com o Claude em um clone novo, subiu o sistema em 14 segundos ([roteiro de retomada](../01-roteiro-de-retomada.md)).
 
 Pontos de atenção:
 

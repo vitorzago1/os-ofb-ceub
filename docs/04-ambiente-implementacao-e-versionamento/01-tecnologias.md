@@ -1,6 +1,6 @@
 # Tecnologias
 
-A base do sistema (Python, Flask e SQLite) veio do código do professor, e a gente manteve. A gente não quis trocar de framework nem de banco no meio do ciclo, e essa decisão está no [ADR-001](../07-sustentacao-e-encerramento/02-adrs/ADR-001-flask-sqlite-monolito-em-camadas.md).
+A gente manteve a base que veio do código do professor, com Python, Flask e SQLite. Trocar o framework ou o banco no meio do ciclo daria mais trabalho. A decisão está no [ADR-001](../07-sustentacao-e-encerramento/02-adrs/ADR-001-flask-sqlite-monolito-em-camadas.md).
 
 Todas as versões ficam fixas no `requirements.txt`, no `requirements-dev.txt` e no `.python-version`. Assim o ambiente sai igual em qualquer máquina e no pipeline.
 
@@ -12,6 +12,6 @@ Todas as versões ficam fixas no `requirements.txt`, no `requirements-dev.txt` e
 - Git e GitHub: o histórico, as branches, os pull requests, as issues dos defeitos e as releases.
 - GitHub Actions: roda os testes sozinho a cada pull request e a cada push na `main`.
 - VS Code: o editor que o guia de Git indica para mexer nos arquivos e resolver conflitos.
-- Claude Code: a ferramenta de IA que ajudou a escrever o código, os testes e os textos, pela conta do Vitor no GitHub.
+- Claude Code foi a ferramenta de IA usada como apoio no código, nos testes e nos textos.
 
 Também usamos o ruff para conferir o estilo do código na máquina (ele saiu do pipeline para simplificar) e o python-dotenv para o `config.py` ler o arquivo `.env`.

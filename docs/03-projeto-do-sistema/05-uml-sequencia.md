@@ -1,6 +1,6 @@
 # UML: sequência da emissão de uma OS/OFB
 
-O diagrama mostra, na ordem em que acontecem, as chamadas entre as partes do sistema quando o gestor emite uma OS/OFB. É o caminho da F1: antes de gravar, a rota pergunta ao `services.py` se o valor cabe no saldo do contrato e se o prazo está dentro da vigência. No BPMN, esse passo é o gateway "Cabe no saldo e na vigência?".
+O diagrama segue o que acontece quando o gestor tenta emitir uma OS/OFB. É o caminho da F1: antes de gravar, a rota pergunta ao `services.py` se o valor cabe no saldo do contrato e se o prazo está dentro da vigência. No BPMN, esse passo é o gateway "Cabe no saldo e na vigência?".
 
 ```mermaid
 sequenceDiagram

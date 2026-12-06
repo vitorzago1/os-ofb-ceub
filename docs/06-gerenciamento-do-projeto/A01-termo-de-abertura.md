@@ -4,7 +4,7 @@ O Termo de Abertura é o documento que autoriza o projeto e diz quem decide (VAR
 
 - Nome do projeto: OS_OFB_CEUB, Release 2.0 "Saldo, prazos e pendências" (Opção A: evolução do OS/OFB).
 - Patrocinador: professor Uender Amaral (Engenharia de Software, CEUB).
-- Gerente do projeto: Felipe.
+- Gestão do projeto: Felipe Moura Franzo (gerente), Gabriel Guimarães de Souza, Matheus Santiago Valadares Fonseca e Vitor Zago Pontes Morais.
 - Grupo: Felipe Moura Franzo, Gabriel Guimarães de Souza, Matheus Santiago Valadares Fonseca e Vitor Zago Pontes Morais.
 - Justificativa: o OS/OFB de sala deixa emitir ordem acima do saldo e fora da vigência, não avisa atraso e não mostra a cada fiscal o que depende dele.
 - Objetivo: publicar a v2.0.0 com F1, F2 e F3, os defeitos obrigatórios corrigidos e os testes verdes no pipeline, com 70% ou mais de cobertura em app.py e models.py, até 06/12/2026.

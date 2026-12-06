@@ -13,8 +13,8 @@ O Ciclo 1 foi feito em sala e no AVA, sobre o OS/OFB do professor, que é a `v1.
 | U5 · Implementação | ambiente e versionamento | OS/OFB rodando no Mac, defeito do scrypt achado e corrigido (Vitor, 03/11) | ambiente que qualquer um reproduz (PR #23) |
 | U6 · Teste do sistema | testes de desenvolvimento | os 3 testes da `v1.0.0` passando depois da correção (Vitor, 03/11) | um teste por regra e por defeito, rodando no pipeline |
 
-- Principal evolução técnica da equipe no Ciclo 1: sair de "o sistema roda na sala" para "a gente sobe, testa e entende o sistema". O OS/OFB rodou fora da sala, o defeito do scrypt foi achado e explicado e os testes originais passaram.
-- Evidência mais forte que a equipe consegue mostrar hoje: o caminho desse defeito. O Vitor achou em 03/11, ele virou a issue #1 em 01/12 e foi fechado pelo PR #23 em 03/12. Desde então todo PR roda os testes no GitHub Actions.
+- O principal avanço no Ciclo 1 foi conseguir rodar e testar o OS/OFB fora da sala. No registro disponível, o Vitor identificou e explicou o problema do scrypt, e os testes originais passaram.
+- O melhor exemplo desse avanço é o problema do scrypt. O Vitor encontrou o defeito em 03/11. Ele virou a issue #1 em 01/12 e foi fechado pelo PR #23 em 03/12. Desde então, o GitHub Actions roda os testes em todo PR.
 - Maior lacuna a tratar no Ciclo 2: não havia repositório do grupo, pipeline nem plano de gestão, e o sistema não conferia saldo nem vigência ao emitir uma ordem. O Ciclo 2 tratou as duas coisas.
 
 Ainda falta: as entregas do Ciclo 1 de Felipe, Gabriel e Matheus (atividade, data e onde estão no AVA).

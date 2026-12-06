@@ -1,6 +1,6 @@
 # Guia de Git: passo a passo
 
-Desde 04/12 a gente usa só a conta do GitHub do Vitor, e as mudanças são feitas por ele com ajuda da IA. Mesmo assim, todo mundo precisa saber explicar o caminho de uma mudança. Este guia também serve para quem for continuar o projeto.
+Desde 04/12, as mudanças passaram pela conta do Vitor no GitHub, com a IA apoiando algumas etapas do fluxo. Todo mundo do grupo precisa saber explicar o caminho de um PR. O passo a passo abaixo também serve para quem pegar o projeto depois.
 
 ## Para baixar e rodar
 

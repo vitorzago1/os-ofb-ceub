@@ -1,6 +1,6 @@
 # Histórias de usuário
 
-As três melhorias da Release 2.0 viraram histórias no formato "como [papel], quero [ação], para [benefício]", com critérios de aceitação no formato Dado, Quando, Então. As histórias vêm das issues #25, #26 e #27 do GitHub, e os valores dos critérios são os mesmos usados nos testes.
+Para cada melhoria da 2.0, a gente escreveu uma história no formato "como [papel], quero [ação], para [benefício]". Os critérios em Dado, Quando, Então mostram o que o sistema precisa fazer para a história estar pronta. As histórias são as issues #25, #26 e #27, e os exemplos usam os mesmos valores dos testes.
 
 ## F1 · Saldo e vigência na emissão de OS/OFB (#25)
 
