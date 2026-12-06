@@ -13,7 +13,7 @@ Com o tempo curto, o Claude preencheu o radar a partir dos registros do reposit�
 | Projeto e arquitetura | 2 | 3 | camadas, ADR-001 a ADR-003 e UML; o Matheus explica a alternativa descartada sem ler |
 | Implementação e Git | 1 | 2 | merges sem aprovação em 03/12 e 04/12; cada um estuda o caminho de um PR pelo guia de Git |
 | Qualidade e testes | 2 | 3 | testes de caracterização antes da refatoração (PR #28); o Vitor mostra um teste falhando antes e passando depois |
-| Ambiente e integração contínua | 2 | 3 | pipeline em todo PR e ambiente fixado; teste de retomada com o Claude, sem validação por outra equipe |
+| Ambiente e integração contínua | 2 | 3 | pipeline em todo PR e ambiente fixado; teste de retomada feito pelo Claude, sem validação por outra equipe |
 
 - Competência mais consolidada e a prova disso: qualidade e testes. Cada regra e cada defeito corrigido tem teste com o código no nome, e os testes de caracterização ficaram verdes antes e depois de tirar as regras do `app.py`.
 - O que a gente mais precisa praticar na próxima iteração é implementação e Git. O grupo ainda depende de ajuda para criar branches e abrir pull requests. Neste projeto, a saída foi concentrar os merges em uma conta.

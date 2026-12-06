@@ -19,7 +19,7 @@ Marcos pactuados:
 
 - Iteração 1 · Planejamento (qua 02/12): sistema rodando a partir do README (publicar na nuvem ficou fora do escopo), com a `v1.0.0`, as 22 issues e o PR 0 com pipeline. O PR 0 entrou na `main` em 03/12, um dia depois.
 - Iteração 2 · Construção (sex 04/12): F1, F2 e F3 em PRs com o pipeline verde e a tag `v2.0.0-rc1`. Saiu no dia.
-- Iteração 3 · Entrega (sáb 05/12): teste de retomada e tag `v2.0.0`. Saiu em 04/12, com o teste rodado com o Claude. A parte com outra equipe ficou pendente.
+- Iteração 3 · Entrega (sáb 05/12): teste de retomada e tag `v2.0.0`. Saiu em 04/12, com o teste feito pelo Claude. A parte com outra equipe ficou pendente.
 - Defesa final (seg 07/12): os quatro, com slides, demonstração e arguição individual.
 
 Como a equipe trabalha:

@@ -152,7 +152,7 @@ Se perguntarem quantos testes: são 95, com 93% de cobertura, e isso está no do
 
 Todo o trabalho passou pelo GitHub. O caminho é sempre o mesmo: cria uma branch, faz os commits, abre um pull request, o GitHub roda os testes e, com tudo verde, junta na main. No começo, outro integrante aprovava o PR antes. Depois de dois merges sem revisão, a gente decidiu juntar só pela minha conta e só com o pipeline verde.
 
-Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, que rodou com o Claude em um clone novo, seguindo só o README. O teste com outra equipe ficou pendente. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
+Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, que o Claude fez em um clone novo, seguindo só o README. O teste com outra equipe ficou pendente. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
 
 O README explica como instalar e rodar o sistema, e tem um roteiro pra alguém de fora retomar o projeto. Tudo está no repositório. Agora o Felipe fecha.
 

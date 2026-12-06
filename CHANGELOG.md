@@ -16,7 +16,7 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 
 Mesmo código da 2.0.0-rc1. Muda só a documentação.
 
-- No teste de retomada com o Claude, o sistema subiu do zero em 14 segundos, em um clone novo e seguindo só o README. O teste com um colega de outra equipe ficou pendente (PR #36).
+- No teste de retomada feito pelo Claude, o sistema subiu do zero em 14 segundos, em um clone novo e seguindo só o README. O teste com um colega de outra equipe ficou pendente (PR #36).
 - O README passou a avisar para esperar o `Running on` antes de abrir o endereço no Mac, um achado desse teste (PR #36).
 
 ## [2.0.0-rc1] - 2026-12-04
