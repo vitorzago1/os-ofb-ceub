@@ -8,7 +8,7 @@ Os quatro integrantes participam da gestão do projeto. Cada pessoa acompanha a 
 
 | Integrante | Responsabilidade principal | Apoio | Evidência de contribuição |
 | --- | --- | --- | --- |
-| Felipe | Gerente do projeto. Acompanha o Kit A01 a A12, o quadro, os riscos e o status. | par do Gabriel | apresenta a gestão (slides 1 a 5 e 15); em 06/12, pediu os ajustes dos slides e conferiu a conta dos canais do A06. Os documentos de gestão partiram do plano do grupo |
+| Felipe | Gerente do projeto. Acompanha o Kit A01 a A12, o quadro, os riscos e o status. | par do Gabriel | apresenta a gestão (slides 1 a 5 e 15); em 06/12, pediu os ajustes dos slides, conferiu a conta dos canais do A06 e revisou o pacote final. Os documentos de gestão partiram do plano do grupo |
 | Gabriel | processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | par do Felipe | merges dos PRs #30 a #34 pela conta dele em 04/12 (sem aprovação, virou lição); em 06/12, reescreveu os textos dos Word e revisou a entrega com o Codex; apresenta os slides 6 a 9 |
 | Matheus | F1, F2, F3, camadas e ADRs | par do Vitor | merge e aprovação do PR 0 (#23) em 03/12; faz a demonstração e apresenta os slides 10 a 12 |
 | Vitor | qualidade, ambiente e release: pipeline, testes, issues e tags | par do Matheus | achou o defeito do scrypt no Ciclo 1 (03/11); pediu cada etapa e autorizou cada publicação pela própria conta (os outros merges e as tags saíram por essa conta); apresenta os slides 13 e 14 |
