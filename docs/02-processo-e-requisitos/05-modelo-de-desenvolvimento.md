@@ -13,4 +13,4 @@ O desenvolvimento foi incremental: cada história virou um PR (F1 no #29, F2 no 
 
 Uma tarefa está pronta quando o código entrou na `main` por um PR com o pipeline verde, os testes da mudança passam e a documentação foi atualizada no mesmo PR.
 
-O processo mudou durante o projeto (Git mais simples, uso de IA como apoio por etapas, PRs pela conta do Vitor, ensaio individual), mas a data da defesa não mudou. Cada mudança está no [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
+O processo mudou durante o projeto (Git mais simples, o Claude fazendo as mudanças por etapas, PRs pela conta do Vitor, ensaio individual), mas a data da defesa não mudou. Cada mudança está no [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
