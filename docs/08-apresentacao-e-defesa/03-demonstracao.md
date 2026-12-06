@@ -18,7 +18,3 @@
 5. Na janela anônima, como fiscaltec, Minhas pendências mostra 2. Abra a OS-2026-002, escreva a evidência "Rede testada em todas as salas do bloco B." e registre Avaliação conforme: a ordem vai para o fiscal administrativo e o contador cai para 1 (F2).
 
 A evidência precisa ter pelo menos 5 letras. O mesmo roteiro roda no teste `test_roteiro_demo` a cada pull request, então se ele está verde a demonstração funciona com os dados do seed.
-
-## Plano B
-
-Não tem vídeo de reserva (ele saiu do plano em 04/12). Se o sistema travar, o Matheus diz "vou mostrar pelas telas que a gente capturou", volta ao slide 10 e segue os mesmos passos pelas imagens. As capturas, com a explicação de cada uma, estão no [protótipo de interface](../03-projeto-do-sistema/07-prototipo-de-interface.md) e na pasta `docs/03-projeto-do-sistema/telas/`.
