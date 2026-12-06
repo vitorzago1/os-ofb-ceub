@@ -81,4 +81,4 @@ A gente usou o Claude como ferramenta de apoio no código, nos testes e nos text
 
 - O grupo pediu as revisões de 05/12 e 06/12.
 - O Vitor achou o defeito do `scrypt` no Ciclo 1, pediu cada etapa e autorizou cada publicação no GitHub, pela conta dele.
-- O Matheus aprovou e juntou o PR #23 (03/12). O Gabriel juntou os PRs #30 a #34 (04/12), reescreveu os textos dos documentos e revisou a entrega com o Codex (06/12). O Felipe pediu os ajustes dos slides (06/12).
+- O Matheus aprovou e juntou o PR #23 (03/12). O Gabriel juntou os PRs #30 a #34 (04/12), reescreveu os textos dos documentos e revisou a entrega com o Codex (06/12). O Felipe pediu os ajustes dos slides e revisou o pacote final (06/12).
