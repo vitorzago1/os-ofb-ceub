@@ -1,39 +1,22 @@
 # A06 · Responsabilidades e matriz RACI
 
-Quem responde por quê. A primeira tabela mostra a frente de cada integrante; a segunda é a matriz RACI, entrega por entrega.
+A RACI mostra quem responde por cada parte do trabalho. A gente usou IA (Claude, pela conta do Vitor no GitHub) para ajudar a escrever o código, os testes e os textos. O tema, as regras e as prioridades foram decisão do grupo. Por isso a tabela não diz quem digitou cada coisa, e sim quem acompanha e quem responde por ela.
 
-## Papéis
+Como ler: A é quem responde pela parte e defende ela na apresentação (só um A por linha); R acompanha junto; C é consultado antes; I é informado depois.
 
-| Integrante | Papel | Responde por | Fichas | Par de apoio |
+| Entrega | Felipe | Gabriel | Matheus | Vitor |
 | --- | --- | --- | --- | --- |
-| Felipe | Gerente do projeto | Kit A01 a A12, quadro, cronograma, riscos, status e burndown, slides de abertura e fechamento | 1, 2, 9 e 10 | Gabriel |
-| Gabriel | Processo, requisitos e projeto | BPMN, histórias e MoSCoW, rastreabilidade, UML, modelo de dados, protótipo e teste de retomada | 3, 5 e 7 | Felipe |
-| Matheus | Desenvolvimento da evolução | F1, F2 e F3, camada de serviço, correção dos defeitos, ADRs e demonstração | 6 | Vitor |
-| Vitor | Qualidade, ambiente e release | Ambiente reproduzível, pipeline, testes e cobertura, issues, release e roteiro de retomada | 4 e 8 | Matheus |
+| Plano e gestão (A01 a A12 e quadro) | A/R | C | C | C |
+| Processo, histórias e backlog | C | A/R | C | I |
+| UML, modelo de dados e protótipo | I | A/R | C | I |
+| F1, F2, F3 e demonstração | I | C | A/R | C |
+| Arquitetura e ADRs | I | C | A/R | C |
+| Testes, pipeline e defeitos | I | I | R | A/R |
+| Git, release e roteiro de retomada | C | R | C | A/R |
+| Apresentação e Fichas | A/R | R | R | R |
 
-## Matriz RACI
+O professor fica como informado em todas as linhas e é quem dá o aceite final, no [termo de aceite](A11-termo-de-aceite.md).
 
-**Como ler:** R executa; A responde pela entrega (um único A por linha); C é consultado antes; I é informado depois. Todas as linhas abaixo têm um só A, como o Kit pede.
+Cada um tem um par de apoio para estudar a parte do outro: Felipe com Gabriel, e Matheus com Vitor. Na apresentação, cada um fala da parte em que é A, como está na [divisão das falas](../08-apresentacao-e-defesa/02-roteiro-e-divisao-das-falas.md).
 
-| Entrega | Felipe | Gabriel | Matheus | Vitor | Professor |
-| --- | --- | --- | --- | --- | --- |
-| Plano do projeto (A01 a A12) | A/R | C | C | C | I |
-| Quadro Kanban e status diário | A/R | R | R | R | I |
-| BPMN, histórias e backlog | C | A/R | C | I | I |
-| UML, modelo de dados e protótipo | I | A/R | C | I | I |
-| F1, F2 e F3 | I | C | A/R | C | I |
-| ADRs | I | C | A/R | C | I |
-| Ambiente, pipeline e testes | I | I | R | A/R | I |
-| Issues de defeitos e correções | I | I | R | A/R | I |
-| Release v2.0.0 e roteiro de retomada | C | R | C | A/R | I |
-| Fichas 1 a 10 | A/R | R | R | R | I |
-| Apresentação e ensaio | A/R | R | R | R | I |
-| Aceite final (A11) | R | I | I | I | A |
-
-## Comunicação no grupo
-
-Com 4 pessoas são 12 vias de comunicação, pela fórmula n × (n − 1) (Sommerville, 2018, p. 627). Pela regra do Kit, é um tamanho de grupo adequado (até 6). Mesmo assim, para não espalhar a conversa, o plano prevê um quadro só e uma reunião curta por dia ([A08](A08-comunicacao.md)).
-
-## Quem executou no GitHub
-
-Desde 03/12, a execução no GitHub é feita com a ferramenta de IA, pela conta do Vitor ([A10](A10-registro-de-mudancas.md), M03, M05 e M06). A RACI continua valendo para dizer quem responde por cada entrega na defesa.
+Com 4 pessoas são 12 vias de comunicação, pela conta n × (n − 1) (SOMMERVILLE, 2018). É um tamanho de grupo que funciona, mas mesmo assim o plano previa um quadro só e uma reunião curta por dia, como está no [plano de comunicação](A08-comunicacao.md).
