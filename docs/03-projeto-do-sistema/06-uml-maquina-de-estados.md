@@ -20,7 +20,7 @@ stateDiagram-v2
     state "Regularidades" as reg
     state "Liquidação" as liq
     state "Paga" as paga
-    [*] --> emitida : gestor emite (F1 valida saldo e vigência)
+    [*] --> emitida : gestor ou admin emite (F1 valida saldo e vigência)
     emitida --> rp : Objeto entregue (contratada)
     rp --> aq : Recebimento provisório (fiscal técnico)
     aq --> aa : Avaliação conforme (fiscal técnico ou requisitante)

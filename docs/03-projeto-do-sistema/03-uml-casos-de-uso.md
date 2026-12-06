@@ -50,10 +50,10 @@ flowchart LR
 
 - **Validar saldo e vigência** é incluído («include») em "Emitir OS/OFB": toda emissão passa por ele (F1). O passo a passo está no [diagrama de sequência](05-uml-sequencia.md).
 - **Consultar pendências** serve a todos os papéis; cada um vê só o que depende dele (F2).
-- **Acompanhar ordens atrasadas** é do gestor e do administrador, pelo painel e pelo filtro (F3). O painel e o selo de atraso aparecem para todos os papéis, mas quem cobra a contratada é o gestor (tarefa "Cobrar contratada e registrar ocorrência" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md)).
+- **Acompanhar ordens atrasadas** é do gestor e do administrador, pelo painel e pelo filtro (F3). O painel e o selo de atraso aparecem para todos os papéis, mas quem cobra a contratada é o gestor (tarefa "Cobrar a contratada" do [BPMN to-be](../02-processo-e-requisitos/01-processo-bpmn.md)).
 
-Os outros cinco casos já existiam na v1.0.0. Dois deles ganharam regras na 2.0: "Emitir OS/OFB" passou a incluir a validação, e "Gerenciar contratos" passou a seguir a RN-03 (o valor do contrato não pode ficar abaixo do que já foi comprometido em ordens).
+Os outros cinco casos já existiam na v1.0.0. Dois deles ganharam regras na 2.0: "Emitir OS/OFB" passou a incluir a validação, e "Gerenciar contratos" passou a seguir a RN-03 (o valor do contrato não pode ficar abaixo do que já foi comprometido em ordens, e a vigência não pode terminar antes do maior prazo já emitido).
 
-O administrador pode executar qualquer caso de uso; as linhas mostram só os que ele usa no dia a dia. A contratada não acessa contratos nem relatórios desde a 2.0 (D08 parcial).
+O administrador pode executar qualquer caso de uso; as linhas mostram só os que ele usa no dia a dia. A contratada não acessa contratos, relatórios nem o CSV desde a 2.0 (D08 parcial).
 
 Referências: SOMMERVILLE (2018), cap. 5 (Modelagem de sistemas); DENNIS, WIXOM e ROTH (2014), casos de uso.

@@ -45,7 +45,7 @@ Os casos de teste, com entrada e resultado esperado, estão em [02 · Casos de t
 pip install -r requirements-dev.txt
 pytest                      # todos os testes
 pytest --cov                # com cobertura de linha e de ramo, por arquivo
-pytest -k rn01              # só os testes de uma regra
+pytest -k rn01              # os testes que têm o código da regra no nome
 pytest tests/test_f3_atraso.py   # só um arquivo
 ```
 
@@ -56,7 +56,7 @@ O GitHub Actions roda `pytest --cov` a cada push na `main` e a cada pull request
 ## Quando a suíte está aprovada
 
 - Todos os testes passam no pipeline (check `testes` verde).
-- Nenhum PR entra na `main` sem o check verde ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06).
+- Nenhum PR entra na `main` sem o check verde ([A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M06). A única ressalva até agora foi o PR #29, juntado com a última execução ainda rodando (ela terminou verde); o caso está em [05 · Pipeline](05-pipeline.md).
 - Todo defeito corrigido tem um teste com o código dele no nome, ou uma evidência registrada na [matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md).
 
 ## Referências

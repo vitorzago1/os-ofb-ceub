@@ -2,18 +2,18 @@
 
 Repositório: [github.com/vitorzago1/os-ofb-ceub](https://github.com/vitorzago1/os-ofb-ceub), público. A branch principal é a `main`.
 
-Os números abaixo foram conferidos em 04/12/2026, à noite, depois do PR #38, com `git` e com o `gh` (a linha de comando do GitHub). No fim há os comandos para conferir.
+Os números abaixo foram conferidos em 05/12/2026 com `git` e com o `gh` (a linha de comando do GitHub). Eles valem até o PR #42, o último que entrou na `main` (05/12, 00h56). Depois deles veio o PR #43, com a revisão final da documentação e dos slides. No fim há os comandos para conferir.
 
 ## Resumo
 
 | Item | Número |
 | --- | --- |
-| Commits na `main` (`git rev-list --count main`) | 47: 27 com mudanças e 20 de merge |
-| Pull requests | 13, todos juntados: #23, #24 e #28 a #38 |
+| Commits na `main` (`git rev-list --count main`) | 58: 34 com mudanças e 24 de merge |
+| Pull requests | 17, todos juntados: #23, #24 e #28 a #42 (12 deles direto na `main`) |
 | Issues | 25: #1 a #22 (os defeitos D01 a D22) e #25 a #27 (as histórias F1, F2 e F3) |
 | Tags | 3: `v1.0.0`, `v2.0.0-rc1` e `v2.0.0` |
 | Releases publicadas no GitHub | 2: `v2.0.0-rc1` (pré-lançamento) e `v2.0.0` |
-| Execuções do pipeline | 34: 31 verdes e 3 vermelhas |
+| Execuções do pipeline | 44: 41 verdes e 3 vermelhas |
 
 No GitHub, issues e pull requests usam a mesma sequência de números. Por isso as histórias são #25 a #27 e os PRs pulam de #24 para #28.
 
@@ -48,6 +48,10 @@ Cada tarefa teve a sua branch, com o nome `vitor/<tarefa>` (as duas primeiras us
 | #36 | `vitor/retomada-e-release-2.0.0` | docs: teste de retomada (M08) e notas da 2.0.0 | `main` | 04/12 17:58 |
 | #37 | `vitor/repositorio-publico` | Ficha 10: repositório público | `main` | 04/12 19:51 |
 | #38 | `vitor/sem-video` | docs: vídeo de reserva fora do plano (M09) | `main` | 04/12 22:46 |
+| #39 | `vitor/entrega-organizada` | docs: entrega organizada pelos oito critérios do PI | `main` | 04/12 23:34 |
+| #40 | `vitor/issues-fechadas` | docs: registra o fechamento das issues já corrigidas | `main` | 04/12 23:43 |
+| #41 | `vitor/pendencias-finais` | docs: pendências que não dependiam do grupo | `main` | 05/12 00:23 |
+| #42 | `vitor/slides-pdf` | docs: slides da apresentação em PDF | `main` | 05/12 00:56 |
 
 ### A pilha de PRs de 04/12
 
@@ -68,7 +72,9 @@ flowchart RL
 
 ## Commits
 
-Os 27 commits com mudanças foram feitos pela conta do Vitor, com o Claude Code (M03). O primeiro deles importa o código-base do professor e é a tag `v1.0.0`. Dos 20 commits de merge, 15 foram feitos pela conta do Vitor (7 merges de PR e 8 merges feitos na máquina para atualizar as branches da pilha, com mensagens como "chore: traz a formatação do ruff do PR anterior") e 5 pelo botão de merge do GitHub, nas contas de outros integrantes: o do PR #23 e os dos PRs #30, #31, #32 e #34. São os merges sem aprovação da lição L1.
+Os 34 commits com mudanças foram feitos pela conta do Vitor, com o Claude Code (M03). O primeiro deles importa o código-base do professor e é a tag `v1.0.0`. Dos 24 commits de merge, 19 foram feitos pela conta do Vitor (11 merges de PR e 8 merges feitos na máquina para atualizar as branches da pilha, com mensagens como "chore: traz a formatação do ruff do PR anterior") e 5 pelo botão de merge do GitHub, nas contas de outros integrantes: o do PR #23 e os dos PRs #30, #31, #32 e #34. São os merges sem aprovação da lição L1.
+
+O merge do PR #33 também foi feito pela conta do Gabriel (commit `a7b6ab6`), mas ficou fora do caminho que chega à `main` (ver a pilha acima). Por isso ele não aparece na contagem.
 
 As mensagens começam pelo tipo da mudança:
 
@@ -76,7 +82,7 @@ As mensagens começam pelo tipo da mudança:
 | --- | --- | --- |
 | `feat:` | funcionalidade nova | 4 |
 | `fix:` | correção de defeito | 5 |
-| `docs:` | só documentação | 13 |
+| `docs:` | só documentação | 20 |
 | `test:` | só testes | 1 |
 | `refactor:` | muda a estrutura sem mudar o comportamento | 1 |
 | `style:` | só formatação | 2 |
@@ -88,9 +94,10 @@ Commits na `main` por dia (data do autor):
 | --- | --- | --- |
 | 01/12 | 3 | 0 |
 | 03/12 | 1 | 1 |
-| 04/12 | 23 | 19 |
+| 04/12 | 27 | 21 |
+| 05/12 | 3 | 2 |
 
-A maior parte do trabalho entrou em 04/12: os commits de código da Release 2.0 são de 08h01 a 08h52, e os de documentação vão de 08h33 a 22h37.
+A maior parte do trabalho entrou em 04/12: os commits de código da Release 2.0 são de 08h01 a 08h52, e os de documentação vão de 08h33 de 04/12 a 00h55 de 05/12.
 
 ## Tags e releases
 
@@ -120,8 +127,9 @@ O arquivo `.github/workflows/testes.yml` roda no GitHub Actions a cada push na `
 
 - O PR #23 criou o pipeline, com ruff, testes e uma meta de cobertura que ainda não bloqueava.
 - O PR #24 (M02) deixou no pipeline só a instalação, os testes e a cobertura. O ruff continua disponível para uso na máquina.
-- As 3 execuções vermelhas do histórico foram em 04/12, por volta das 08h, nos PRs #28 a #30. Todos os testes passavam; o problema era só formatação (lição L2).
-- Desde a M06, todo merge aconteceu com o check verde. Antes dela, três PRs da pilha (#30, #31 e #33) foram juntados entre 15h39 e 15h40 com o pipeline da última versão ainda rodando; as três execuções terminaram verdes cerca de um minuto depois.
+- As 3 execuções vermelhas do histórico foram em 04/12, por volta das 08h, nos PRs #28 a #30. Nas três, o passo do ruff falhou ("2 files would be reformatted") e o passo dos testes foi pulado, ou seja, os testes nem chegaram a rodar. Depois do commit só de formatação, o pipeline rodou os testes e eles passaram (lição L2).
+- Desde a M06, todo merge na `main` aconteceu com o check verde, com uma ressalva no PR #29: às 17h17min22s a branch de destino dele foi trocada para a `main`, o que disparou uma execução nova. O merge saiu 27 s depois, com essa execução ainda rodando; ela terminou verde 57 s depois do merge. O mesmo commit já tinha passado no check às 15h41.
+- Antes da M06, três PRs da pilha (#30, #31 e #33) foram juntados entre 15h39 e 15h40 com o pipeline da última versão ainda rodando; as três execuções terminaram verdes cerca de um minuto depois.
 
 A `main` não tem regra de proteção no GitHub (M02). "Merge só com o pipeline verde" é um combinado do grupo, que o Vitor confere antes de clicar em *Merge* (M06).
 
@@ -140,7 +148,7 @@ Nos dois casos o código não foi afetado e o pipeline continuou verde. O preju�
 git rev-list --count main          # commits na main
 git log --oneline --first-parent main   # o caminho da main: um merge por PR
 git tag -n1                        # as 3 tags
-gh pr list --state all --limit 60  # os 13 PRs
+gh pr list --state all --limit 60  # os 17 PRs
 gh issue list --state all --limit 100   # as 25 issues
 gh run list --limit 60             # as execuções do pipeline
 ```

@@ -63,12 +63,24 @@ classDiagram
         +validar_edicao_contrato(contrato, total, fim) list
         +esta_atrasada(ordem, hoje) bool
         +dias_de_atraso(ordem, hoje) int
-        +hoje_brasilia() date
+        +hoje_brasilia(agora=None) date
+        +hora_brasilia(momento) datetime
+        +data_hora(momento) str
+        +dinheiro(valor) Decimal
+        +brl(valor) str
+        +celula_segura(texto) str
     }
     class workflow {
         <<módulo>>
         +TRANSITIONS dict
+        +ROTULOS_STATUS dict
+        +ROTULOS_PAPEIS dict
+        +ROTULOS_ACOES dict
+        +TODOS_OS_STATUS list
         +acoes_permitidas(status, papel) list
+        +rotulo_status(status) str
+        +rotulo_papel(papel) str
+        +rotulo_acao(acao) str
     }
     Contract "1" --> "0..*" ServiceOrder : orders
     ServiceOrder "1" *-- "0..*" WorkflowEvent : events
@@ -77,14 +89,13 @@ classDiagram
     User "0..1" --> "0..*" AuditLog : gera
     services ..> Contract : lê
     services ..> ServiceOrder : lê
-    workflow ..> ServiceOrder : status
 ```
 
 ## Como ler
 
 - **Linha cheia com seta e números** (`"1" --> "0..*"`): associação. Um contrato tem zero ou mais ordens; um usuário emite zero ou mais ordens.
 - **Losango cheio** (`*--`), entre `ServiceOrder` e `WorkflowEvent`: composição. Os eventos da trilha fazem parte da ordem: se a ordem for apagada, os eventos vão junto (`cascade="all, delete-orphan"` no `models.py`).
-- **Linha tracejada** (`..>`): dependência. Os módulos leem os objetos, mas não gravam nada.
+- **Linha tracejada** (`..>`): dependência. O `services` lê os objetos, mas não grava nada. O `workflow` não tem seta porque não usa nenhuma classe: recebe só textos (o status e o papel) e devolve as ações.
 
 O diagrama mostra os campos principais. A lista completa, com as chaves estrangeiras e as datas de criação, está no [modelo de dados](02-modelo-de-dados.md).
 

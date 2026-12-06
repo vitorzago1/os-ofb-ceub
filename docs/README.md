@@ -21,7 +21,7 @@ Fora da `docs/` ficam o [README](../README.md) do sistema (instalação, uso e u
 
 ## Como ler
 
-- Os diagramas estão em Mermaid, dentro dos próprios `.md`. O GitHub desenha cada um direto na página.
+- A maior parte dos diagramas (arquitetura, UML, modelo de dados, mapa de requisitos, linha do tempo, cronograma e a pilha de PRs) está em Mermaid, dentro dos próprios `.md`, e o GitHub desenha cada um direto na página. O BPMN e o burndown são figuras SVG, que ficam ao lado dos textos.
 - Onde falta uma informação que só o grupo pode dar, o texto mostra um aviso **Falta**. Nada foi preenchido com dado inventado.
-- Os códigos que aparecem nos textos são os do projeto: F1 a F3 (funcionalidades), RN-01 a RN-05 (regras de negócio), D01 a D22 (defeitos, issues #1 a #22), R1 a R10 (riscos), M01 a M09 (mudanças, no A10) e L1 a L5 (lições, no A12).
+- Os códigos que aparecem nos textos são os do projeto: F1 a F3 (funcionalidades), RN-01 a RN-05 (regras de negócio), D01 a D22 (defeitos, issues #1 a #22), R1 a R10 (riscos), M01 a M11 (mudanças, no A10) e L1 a L5 (lições, no A12).
 - O código, os testes e a documentação foram feitos com a ajuda do Claude Code. Como isso foi feito está na seção "Uso de inteligência artificial" do [README](../README.md).

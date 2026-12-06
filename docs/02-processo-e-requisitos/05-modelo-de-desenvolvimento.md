@@ -33,7 +33,7 @@ Usar o pipeline como condição do merge segue a orientação de verificar antes
 Uma tarefa está pronta quando (Ficha 7):
 
 1. o código entrou na `main` por um PR com o pipeline verde (até 04/12, também com a aprovação de outro integrante; ver M06 abaixo);
-2. os testes da mudança levam o código da regra ou do defeito no nome e passam no pipeline;
+2. os testes da mudança passam no pipeline e entram na matriz de rastreabilidade, de preferência com o código da regra ou do defeito no nome;
 3. a suíte que já existia continua verde;
 4. a documentação (README, rastreabilidade) foi atualizada no mesmo PR.
 

@@ -68,7 +68,7 @@ Resumo das notas da [v2.0.0-rc1](https://github.com/vitorzago1/os-ofb-ceub/relea
 | D12 | valores em reais no padrão brasileiro e CSV com ponto e vírgula | #31 e #32 |
 | D13 | evidência feita só de espaços não registra a etapa | #29 |
 | D14 | formulário expirado e erro 500 usam a tela de erro do sistema | #32 |
-| D15 | roteiro de demonstração do README com todos os passos da esteira | PR da documentação |
+| D15 | roteiro de demonstração do README com todos os passos da esteira | #33 |
 | D16 | no CSV, texto que começa com `=`, `+`, `-` ou `@` não vira fórmula | #32 |
 | D18 | ordem sem prazo não derruba mais a lista nem a tela da ordem | #31 |
 
@@ -76,11 +76,11 @@ Cada defeito tem um teste ou uma evidência na [matriz de rastreabilidade](../01
 
 ### Depois da tag
 
-Depois da `v2.0.0` mudou só a documentação (seção "Não lançado" do CHANGELOG): a Ficha 10 deixou de dizer que o repositório é privado (PR #37), o vídeo de reserva saiu do plano (PR #38, [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M09) e a pasta `docs/` foi reorganizada pelos oito critérios do PI. O código continua o da `2.0.0`.
+Depois da `v2.0.0` mudou só a documentação (seção "Não lançado" do CHANGELOG): a Ficha 10 deixou de dizer que o repositório é privado (PR #37), o vídeo de reserva saiu do plano (PR #38, [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), M09), a pasta `docs/` foi reorganizada pelos oito critérios do PI (PR #39), o fechamento à mão das issues já corrigidas foi registrado (PR #40), as pendências que não dependiam do grupo foram resolvidas (PR #41) e os slides entraram em PDF (PR #42). O código continua o da `2.0.0`; só mudaram dois comentários de documentação (docstrings), em `services.py` e `dados_demo.py`, que apontavam para caminhos antigos.
 
 ## Como a release é rastreada
 
-Toda mudança segue o mesmo caminho: issue, pull request, pipeline verde e tag. Exemplo apresentado no slide 19:
+Uma mudança de código segue este caminho: issue, pull request, pipeline verde e tag. Exemplo apresentado nos slides:
 
 | Passo | Exemplo |
 | --- | --- |
@@ -99,7 +99,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-O resultado esperado é 95 testes passando e 93% de cobertura. Com o sistema no ar, `GET /health` responde `{"status": "ok", "banco": "ok", "versao": "2.0.0"}`.
+O resultado esperado é 95 testes passando e 93% de cobertura. Com o sistema no ar, `GET /health` responde `{"banco":"ok","status":"ok","versao":"2.0.0"}`.
 
 ## Como voltar para uma versão anterior
 
@@ -118,7 +118,7 @@ Do README, seção "Limitações conhecidas":
 
 - **Contratada sem vínculo com contrato (D08, parcial):** ela já não acessa Contratos nem Relatórios, mas vê ordens de todos os contratos, porque o sistema não liga usuário a contrato. Fica para a 3.0.
 - **Sem segregação de funções (D21):** o admin pode executar todos os passos, inclusive os da contratada. Registrado como débito para a 3.0.
-- **Credenciais de demonstração (D22):** chave secreta padrão no código e senhas na tela de login. Use sempre um `.env` com `SECRET_KEY` própria.
+- **Credenciais de demonstração (D22):** chave secreta padrão no código e senhas na tela de login. Use sempre um `.env` com `SECRET_KEY` própria. Fica para a 2.1.
 - **Abertos para a 2.1:** limite de login por IP (D09), auditoria de falhas de login (D10), clique duplo em "Registrar etapa" (D17), busca com `%` e acentos (D19) e verificação de integridade do Bootstrap (D20).
 - **Regras da esteira:** depois de "Pendência documental", a ordem continua na fila do fiscal administrativo, embora quem precise agir seja a contratada; e ordem em correção ainda não tem prazo próprio. Os dois ficam para a 2.1.
 - **SQLite:** suficiente para a disciplina, não para muitos usuários gravando ao mesmo tempo (ADR-001).

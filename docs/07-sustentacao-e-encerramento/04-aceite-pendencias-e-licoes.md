@@ -13,7 +13,7 @@ Do [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md):
 | Arquivos de configuração e instalação | README, `.env.example`, `.python-version` e `requirements.txt` | Atendido (PR #23) | Vitor |
 | Handover executado por outra equipe | Registro do teste de retomada ([roteiro de retomada, seção 9](03-roteiro-de-retomada.md#9-teste-de-retomada)) | Em parte: feito em 04/12 pela ferramenta de IA num clone novo, não por outra equipe (M08) | Gabriel |
 | Lições aprendidas registradas | A12 com as lições L1 a L5 | Atendido (PR #34, na `main` pelo #35) | Felipe |
-| Aceite do patrocinador | Professor Uender Amaral, 07/12/2026, pedido no slide 21 | Pendente: 07/12 | Professor |
+| Aceite do patrocinador | Professor Uender Amaral, 07/12/2026, pedido no slide 24 | Pendente: 07/12 | Professor |
 
 ### Critério de sucesso do Termo de Abertura
 
@@ -33,10 +33,10 @@ O [A01](../06-gerenciamento-do-projeto/A01-termo-de-abertura.md) define sucesso 
 
 | Pendência | Quando | Responsável | Onde fica registrado |
 | --- | --- | --- | --- |
-| Ensaio com o banco de perguntas: cada um explica a sua parte e a de um colega | domingo, 06/12 | Felipe conduz | [perguntas e respostas](../08-apresentacao-e-defesa/05-perguntas-e-respostas.md) |
-| Envio no AVA: link do repositório, link da release, slides em PDF ([01-slides.pdf](../08-apresentacao-e-defesa/01-slides.pdf)) e Kit de Artefatos | até 07/12, às 23:59 | Felipe | [Ficha 10](../09-fichas-do-caderno/ficha-10-checklist-de-entrega.md) |
-| Defesa e pedido de aceite da Release 2.0 | segunda, 07/12 | os quatro; o pedido é no slide 21 | [roteiro da apresentação](../08-apresentacao-e-defesa/02-roteiro-de-apresentacao.md) |
-| Registrar a data e a decisão do professor | depois da defesa | Felipe | [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) |
+| Ensaio individual: cada um ensaia a própria fala e estuda a parte do par com o banco de perguntas (M11) | domingo, 06/12 | cada integrante | [perguntas e respostas](../08-apresentacao-e-defesa/05-perguntas-e-respostas.md) |
+| Envio no AVA: link do repositório, link da release, slides em PDF ([01-slides.pdf](../08-apresentacao-e-defesa/01-slides.pdf)) e Kit de Artefatos | até 07/12, às 23:59 | Vitor (M11) | [Ficha 10](../09-fichas-do-caderno/ficha-10-checklist-de-entrega.md) |
+| Defesa e pedido de aceite da Release 2.0 | segunda, 07/12 | os quatro; o pedido é no slide 24 | [roteiro da apresentação](../08-apresentacao-e-defesa/02-roteiro-de-apresentacao.md) |
+| Registrar a data e a decisão do professor | depois da defesa | Vitor | [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) |
 | Opcional: repetir o teste de retomada com um colega de outra equipe (M08) | se der tempo até a defesa | Gabriel organiza | [roteiro de retomada, seção 9](03-roteiro-de-retomada.md#9-teste-de-retomada) e A11 |
 
 As issues que o CHANGELOG dá como resolvidas na 2.0 e que tinham ficado abertas, #11 (D11), #12 (D12), #14 (D14), #15 (D15), #16 (D16), #18 (D18), #26 (F2) e #27 (F3), foram fechadas à mão em 04/12, às 23:38, cada uma com o PR da correção (ver a [documentação da release](01-documentacao-da-release.md)). Pela RACI do [A06](../06-gerenciamento-do-projeto/A06-raci.md), as issues são do Vitor.

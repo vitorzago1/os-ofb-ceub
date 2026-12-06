@@ -38,7 +38,7 @@ A EAP divide todo o trabalho da Release 2.0 em pacotes de entrega, do maior para
 
 **Mudanças que mexem na EAP depois de 01/12** (detalhes no [A10](A10-registro-de-mudancas.md)):
 
-- **3.5:** o D08 ficou em parte (M04).
+- **3.5:** o D08 ficou em parte (M04). Os outros Must entraram assim: D01, D02 e D07 pelo PR 0 (#23); D03 a D06, com o D13, pelo PR #29 (F1); o D08, em parte, pelo PR #30 (F2).
 - **3 e definição de pronto:** desde 04/12 a aprovação de outro integrante saiu da definição de pronto; o PR entra na main pelo Vitor, com o pipeline verde (M06).
 - **5.4:** o teste de retomada foi feito pela ferramenta de IA, num clone novo, e não por outra equipe (M08).
 - **6.1:** o vídeo de reserva da demonstração saiu do plano (M09).

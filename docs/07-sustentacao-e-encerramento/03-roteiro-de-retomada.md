@@ -63,7 +63,7 @@ Ficam no arquivo `.env`, que nunca vai para o GitHub. O modelo é o `.env.exampl
 
 ## 5. Saúde e logs
 
-- `GET /health` responde `{"status": "ok", "banco": "ok", "versao": "2.0.0"}` sem pedir login. Se o banco não responde, devolve o código 503 com `"status": "erro"`.
+- `GET /health` responde `{"banco":"ok","status":"ok","versao":"2.0.0"}` sem pedir login. Se o banco não responde, devolve o código 503 com `"status":"erro"`.
 - O Flask escreve o log no terminal onde o sistema está rodando, inclusive o erro completo quando acontece um erro 500. O usuário vê só a tela "Algo deu errado".
 - A trilha de auditoria (menu Auditoria, para admin e gestor) registra login, saída, cadastros, emissões, exportações e cada etapa da esteira.
 
