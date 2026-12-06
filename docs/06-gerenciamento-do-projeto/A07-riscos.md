@@ -17,7 +17,7 @@ Os outros cinco eram: alguém ficar indisponível, o escopo crescer, a refatora�
 O que aconteceu com os cinco da tabela:
 
 - Prazo: o indicador disparou de 01 a 03/12, quando o feito ficou acima da linha ideal do [burndown](A09-status-e-burndown.md). Em 04/12 a construção entrou na main e a linha voltou para baixo. Nada obrigatório foi cortado.
-- Demonstração: o teste de retomada passou em 04/12, e em 05/12, à noite, os passos da demonstração foram testados no navegador com o Claude, com os dados do dia. Todos passaram. Na versão simples dos slides saiu o slide de Plano B que ficava depois do agradecimento; se o sistema não abrir, o Matheus volta para as telas novas do slide 10.
+- Demonstração: o teste de retomada passou em 04/12, e em 05/12, à noite, o Claude testou os passos da demonstração no navegador, com os dados do dia. Todos passaram. Na versão simples dos slides saiu o slide de Plano B que ficava depois do agradecimento; se o sistema não abrir, o Matheus volta para as telas novas do slide 10.
 - Máquinas diferentes: a causa foi tratada no PR #23, com a versão do Python e das bibliotecas fixadas e os testes num banco em memória. Desde então o pipeline roda tudo num ambiente limpo a cada PR.
-- Arguição: a probabilidade subiu de 2 para 3 em 04/12. Como houve apoio de IA em várias etapas, o grupo precisava praticar como explicar as decisões por conta própria. Por isso cada um estuda a parte que defende e a do colega de apoio.
+- Arguição: a probabilidade subiu de 2 para 3 em 04/12. Como o Claude escreveu o código e os documentos, o grupo precisava praticar como explicar as decisões por conta própria. Por isso cada um estuda a parte que defende e a do colega de apoio.
 - PRs esperando revisão: aconteceu em 04/12. Nenhum PR foi aprovado até a tarde, e os PRs #30 a #34 foram juntados sem aprovação. No mesmo dia a gente passou a deixar só a conta do Vitor juntar os PRs, e isso virou a primeira das [lições aprendidas](A12-licoes-aprendidas.md).

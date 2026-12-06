@@ -21,4 +21,4 @@ Roteiro mínimo para publicar:
 4. Subir o sistema e conferir o `/health`.
 5. Entrar como gestor e conferir o painel.
 
-Critério para declarar a release disponível: pipeline verde na `main`, tag e notas publicadas, o teste do roteiro da demonstração passando e o teste de retomada numa máquina limpa, só com o README. Os três primeiros valeram para a rc1; o teste de retomada transformou a rc1 na `v2.0.0`. Em 04/12, o teste rodou com o Claude em um clone novo. Ficou pendente a validação por outra equipe que o Caderno pede.
+Critério para declarar a release disponível: pipeline verde na `main`, tag e notas publicadas, o teste do roteiro da demonstração passando e o teste de retomada numa máquina limpa, só com o README. Os três primeiros valeram para a rc1; o teste de retomada transformou a rc1 na `v2.0.0`. Em 04/12, o Claude fez o teste em um clone novo. Ficou pendente a validação por outra equipe que o Caderno pede.

@@ -1,6 +1,6 @@
 # Matriz de rastreabilidade (Ficha 3)
 
-Na matriz, dá para seguir cada história e cada regra até o código, o teste que confere se ela funciona e o PR que trouxe a mudança. A IA ajudou na etapa de montar os testes, que rodam no GitHub Actions a cada pull request. A maioria leva a regra no nome (`test_rn01_...` é a regra do saldo), então `pytest -k rn01` roda só os testes dela.
+Na matriz, dá para seguir cada história e cada regra até o código, o teste que confere se ela funciona e o PR que trouxe a mudança. Os testes foram escritos pelo Claude e rodam no GitHub Actions a cada pull request. A maioria leva a regra no nome (`test_rn01_...` é a regra do saldo), então `pytest -k rn01` roda só os testes dela.
 
 | Requisito | Código | Testes | PR |
 | --- | --- | --- | --- |

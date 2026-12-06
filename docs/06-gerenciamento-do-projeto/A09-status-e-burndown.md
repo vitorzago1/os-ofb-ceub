@@ -2,7 +2,7 @@
 
 Para acompanhar uma semana de trabalho, a gente mostrou o andamento dia a dia de dois jeitos. O burndown mostra quanto trabalho estimado faltava. O valor agregado compara o que estava previsto com o que já tinha sido entregue. A rubrica pede pelo menos um dos dois.
 
-O ponto de partida foi o plano de 01/12, com as estimativas do grupo. A IA ajudou a organizar as datas dos PRs no GitHub e a preparar o status, o gráfico de burndown e a comparação entre o que estava previsto e o que já tinha entrado na versão principal.
+O ponto de partida foi o plano de 01/12, com as estimativas do grupo. O Claude organizou as datas dos PRs no GitHub e preparou o status, o gráfico de burndown e a comparação entre o que estava previsto e o que já tinha entrado na versão principal.
 
 ![Burndown da Release 2.0: horas restantes por dia, com a linha ideal, o trabalho já na main e o trabalho com PR aberto](burndown.svg)
 
