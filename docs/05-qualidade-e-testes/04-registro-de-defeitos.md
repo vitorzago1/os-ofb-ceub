@@ -2,7 +2,7 @@
 
 Os 22 defeitos da versão 1.0.0 viraram as issues #1 a #22, abertas em 01/12 pela conta do Vitor. Em cada uma dá para ver o que acontecia, qual era o resultado esperado, como reproduzir o problema e qual era a gravidade.
 
-O defeito do scrypt foi achado pelo Vitor no Ciclo 1, quando o sistema não subiu no Mac dele. Os outros apareceram na etapa de análise do código, que teve apoio da IA.
+O defeito do scrypt foi achado pelo Vitor no Ciclo 1, quando o sistema não subiu no Mac dele. Os outros 21 saíram da análise do código que o Claude fez em 01/12.
 
 | Código | Issue | Defeito | Situação |
 | --- | --- | --- | --- |

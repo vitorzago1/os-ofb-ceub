@@ -4,7 +4,7 @@ Responsável: Felipe. Preenchida em 04/12/2026.
 
 Escala: 0 = não consigo explicar; 1 = explico com ajuda; 2 = aplico no projeto; 3 = aplico e justifico citando autor e evidência.
 
-Com o tempo curto, o Vitor usou os registros do repositório e o apoio da IA para preencher o radar. Ele manteve os níveis baixos porque o código também teve apoio da IA e a avaliação ainda dependia da confirmação dos colegas. Nesta ficha, "aplicar" quer dizer decidir e saber explicar a decisão.
+Com o tempo curto, o Claude preencheu o radar a partir dos registros do repositório, a pedido do Vitor. Os níveis ficaram baixos porque o código foi escrito pelo Claude e porque cada um ainda precisa confirmar o próprio nível. Nesta ficha, "aplicar" quer dizer decidir e saber explicar a decisão.
 
 | Dimensão | Nível hoje | Meta para 07/12 | Evidência ou ação de melhoria |
 | --- | :---: | :---: | --- |

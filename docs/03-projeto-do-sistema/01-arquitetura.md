@@ -36,7 +36,7 @@ A linha tracejada quer dizer que o `services.py` só lê o contrato ou a ordem q
 
 ## Por que essa arquitetura
 
-A gente manteve o Flask e o SQLite que já vinham no projeto do professor. O prazo de seis dias era para melhorar o sistema que já existia. A mudança da 2.0 foi tirar as regras do `app.py` e colocar em módulos sem Flask, para testar cada regra sozinha, com data fixa. Antes de mexer nas regras, vieram os testes de caracterização, preparados com apoio da IA. Eles passaram antes e depois da mudança (PR #28). Saldo e atraso são calculados na hora da consulta, e não guardados no banco, para não correr o risco de um valor ficar desatualizado. A divisão em camadas ajuda na manutenção, porque dá para mudar uma camada sem reescrever as outras (SOMMERVILLE, 2018, cap. 6).
+A gente manteve o Flask e o SQLite que já vinham no projeto do professor. O prazo de seis dias era para melhorar o sistema que já existia. A mudança da 2.0 foi tirar as regras do `app.py` e colocar em módulos sem Flask, para testar cada regra sozinha, com data fixa. Antes de mexer nas regras, o Claude escreveu os testes de caracterização. Eles passaram antes e depois da mudança (PR #28). Saldo e atraso são calculados na hora da consulta, e não guardados no banco, para não correr o risco de um valor ficar desatualizado. A divisão em camadas ajuda na manutenção, porque dá para mudar uma camada sem reescrever as outras (SOMMERVILLE, 2018, cap. 6).
 
 O ponto fraco é o SQLite, que não aguenta muitos usuários gravando ao mesmo tempo; para uso real, a troca do banco fica para a 3.0. E as rotas ainda consultam os modelos direto para listar e gravar: o que saiu delas foi a decisão (se pode emitir, quem pode agir, se está atrasada).
 

@@ -8,12 +8,12 @@ Os quatro integrantes participam da gestão do projeto. Cada pessoa acompanha a 
 
 | Integrante | Responsabilidade principal | Apoio | Evidência de contribuição |
 | --- | --- | --- | --- |
-| Felipe | Gerente do projeto. Acompanha o Kit A01 a A12, o quadro, os riscos e o status. | par do Gabriel | apresenta a gestão (slides 1 a 5 e 15). Os documentos de gestão foram feitos com apoio da IA, a partir do plano do grupo |
-| Gabriel | processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | par do Felipe | merges dos PRs #30, #31, #32 e #34 pela conta dele em 04/12 (sem aprovação, virou lição); apresenta os slides 6 a 9 |
+| Felipe | Gerente do projeto. Acompanha o Kit A01 a A12, o quadro, os riscos e o status. | par do Gabriel | apresenta a gestão (slides 1 a 5 e 15); em 06/12, pediu os ajustes dos slides e conferiu a conta dos canais do A06. Os documentos de gestão foram escritos pelo Claude, a partir do plano do grupo |
+| Gabriel | processo, requisitos e projeto: BPMN, histórias, MoSCoW, UML e rastreabilidade | par do Felipe | merges dos PRs #30 a #34 pela conta dele em 04/12 (sem aprovação, virou lição); em 06/12, reescreveu os textos dos Word e revisou a entrega com o Codex; apresenta os slides 6 a 9 |
 | Matheus | F1, F2, F3, camadas e ADRs | par do Vitor | merge e aprovação do PR 0 (#23) em 03/12; faz a demonstração e apresenta os slides 10 a 12 |
-| Vitor | qualidade, ambiente e release: pipeline, testes, issues e tags | par do Matheus | achou o defeito do scrypt no Ciclo 1 (03/11); conduziu as mudanças com apoio da IA pela própria conta, fez os merges e as tags de 04/12 e apresenta os slides 13 e 14 |
+| Vitor | qualidade, ambiente e release: pipeline, testes, issues e tags | par do Matheus | achou o defeito do scrypt no Ciclo 1 (03/11); conduziu o Claude pela própria conta, pedindo cada etapa e autorizando cada publicação (os outros merges e as tags saíram por essa conta); apresenta os slides 13 e 14 |
 
-Quase todos os commits ficaram na conta do Vitor, por onde passaram as mudanças feitas com apoio da IA. Desde 04/12, essa foi a conta usada no repositório.
+Quase todos os commits estão na conta do Vitor, porque foi por ela que o Claude fez as mudanças. As exceções são os merges do Matheus (PR #23) e do Gabriel (PRs #30 a #34). Desde 04/12, só essa conta foi usada no repositório.
 
 Marcos pactuados:
 
@@ -24,8 +24,8 @@ Marcos pactuados:
 
 Como a equipe trabalha:
 
-- O combinado era ter uma conversa curta por dia sobre o que cada um fez, o que ia fazer e onde travou. As reuniões ficaram sem registro. Em 04/12, o quadro e o status foram montados de uma vez, com apoio da IA e a partir do histórico do GitHub. O limite é de 2 itens em "Fazendo" e 2 em "Em revisão".
+- O combinado era ter uma conversa curta por dia sobre o que cada um fez, o que ia fazer e onde travou. As reuniões ficaram sem registro. Em 04/12, o Claude montou o quadro e o status de uma vez, a partir do histórico do GitHub. O limite é de 2 itens em "Fazendo" e 2 em "Em revisão".
 - Se alguém quiser achar uma decisão depois, a gente deixou um lugar para cada tipo. As escolhas de arquitetura estão nos ADRs, as mudanças de escopo e de processo estão no A10, as mudanças de código ficam nos PRs com os testes verdes e as lições estão no A12.
 - Como atrasos e riscos são tratados: cada risco do A07 tem dono e indicador. Atraso no caminho crítico usa a reserva de horas do A05; quando ela acaba, corta-se escopo, nunca a data. Exemplo real: em 04/12 os PRs ficaram parados esperando aprovação, o grupo passou a juntar tudo por uma conta só e os merges saíram no mesmo dia.
 
-Ainda falta: uma evidência que já exista da contribuição do Felipe (hoje a coluna aponta só a apresentação e os documentos de gestão).
+Ainda falta: o Felipe dizer se tem mais alguma evidência da contribuição dele, além dos pedidos de revisão de 06/12 (A10, M13).

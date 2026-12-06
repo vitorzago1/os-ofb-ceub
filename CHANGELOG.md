@@ -10,6 +10,7 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 - Versão simples dos documentos e dos slides: textos mais curtos, menos tabelas e com a cara do grupo (PR #44).
 - Revisão do grupo em 06/12: textos mais informais, slides sem a caixa sobre IA e sem os rodapés, e prints da instalação e dos testes na parte 4 (PR #45).
 - Corrigido: o caminho crítico do A04 passa a incluir o bloco H (slides e A09 a A12), a frase das pendências no slide 3 fala do papel de cada pessoa e o Documento 08 diz onde ficam os slides no ZIP (PR #46).
+- Revisão de autoria pedida pelo Gabriel: os trechos sobre IA separam o que o grupo decidiu, o que cada integrante fez e o que o Claude fez, e a Ficha 9 passa a creditar ao Gabriel também o merge do PR #33 (PR #47).
 
 ## [2.0.0] - 2026-12-04
 

@@ -132,7 +132,7 @@ Se algo falhar: "vou mostrar pelas telas do slide anterior" e voltar um slide.
 
 Por dentro, o sistema continua sendo um Flask com banco SQLite, dividido em três camadas. Em cima, a apresentação: as rotas, as telas e os formulários. Embaixo, os dados: as tabelas e o banco.
 
-A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. A IA apoiou essa etapa de implementação. Pra preservar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
+A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. Esse código foi escrito pelo Claude, seguindo as regras que o grupo definiu. Pra preservar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
 
 Essas decisões estão registradas em três ADRs: manter Flask e SQLite, criar a camada de regras e calcular o saldo na hora. A base é o capítulo 6 do Sommerville, sobre arquitetura em camadas.
 
@@ -140,7 +140,7 @@ Agora passo pro Vitor.
 
 ### Slide 13 · Testes e pipeline · Vitor (uns 75 s)
 
-Nos testes, a gente usou o Claude para preparar e rodar os casos, pela minha conta. O grupo definiu o que conferir. Um exemplo é se o sistema bloqueia a emissão quando a ordem passa do saldo.
+Os testes foram escritos e rodados pelo Claude, pela minha conta. O grupo definiu o que conferir. Um exemplo é se o sistema bloqueia a emissão quando a ordem passa do saldo.
 
 O mais importante é o pipeline. A cada pull request, o GitHub Actions instala o sistema do zero e roda todos os testes sozinho. Se ficar verde, pode juntar na main. Se ficar vermelho, tem que corrigir antes.
 

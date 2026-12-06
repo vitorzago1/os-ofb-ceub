@@ -11,10 +11,10 @@ Saldo, prazo e pendências são problemas reais de contrato público, têm base 
 OS é Ordem de Serviço e OFB é Ordem de Fornecimento de Bens (IN SGD/ME 94/2022, art. 2º). O sistema trata as duas pela mesma esteira.
 
 **Vocês usaram IA?**
-Sim. A gente usou o Claude como apoio ao longo de etapas do código, dos testes e da documentação. As mudanças feitas com esse apoio passaram pela conta do Vitor. O grupo definiu o tema, as regras e as prioridades, como ficou registrado no README.
+Sim, o Claude. O projeto avançou por etapas, cada uma num PR. O grupo decidiu o tema, as regras e as prioridades, e o Claude escreveu o código, os testes e a primeira versão dos textos, pela conta do Vitor. Está tudo declarado no README.
 
 **Quem fez o quê?**
-A gente usou a IA como apoio em etapas do código e da documentação. No GitHub, as mudanças feitas com esse apoio passaram pela conta do Vitor. Cada um responde pela frente que apresenta: Felipe pela gestão, Gabriel pelo processo e requisitos, Matheus pelas funcionalidades e pela arquitetura, Vitor pelos testes e pela release.
+O grupo decidiu o tema, as regras e as prioridades, e pediu as revisões de 05/12 e 06/12. O Vitor achou o defeito do `scrypt` no Ciclo 1 e conduziu o Claude pela conta dele. O Matheus aprovou e juntou o PR #23. O Gabriel juntou os PRs #30 a #34, reescreveu os textos dos documentos e revisou a entrega com o Codex. O Felipe pediu os ajustes dos slides. O código, os testes e a primeira versão dos documentos foram escritos pelo Claude. Na defesa, cada um responde pela frente que apresenta: Felipe pela gestão, Gabriel pelo processo e requisitos, Matheus pelas funcionalidades e pela arquitetura, Vitor pelos testes e pela release.
 
 **Por que abordagem híbrida, e não sprints?**
 A data e os marcos eram fixos e sprint não cabe em seis dias, então o que era fixo foi planejado e o dia a dia era pra ficar num quadro Kanban (Ian Sommerville, Engenharia de software, 2018, seção 23.2). Sendo sincero: na prática a gente acompanhou mais pelas issues e pelos PRs no GitHub, e o quadro foi preenchido depois.

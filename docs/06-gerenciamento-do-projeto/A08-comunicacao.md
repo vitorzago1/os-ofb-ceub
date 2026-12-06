@@ -8,7 +8,7 @@ Dentro do grupo, quem acompanhava um risco alto deveria avisar os outros no chat
 
 A cada versão publicada, o Vitor disponibilizaria as notas para o professor e os avaliadores nas Releases do GitHub e no CHANGELOG. O envio final para o professor ficaria no AVA, até 07/12, com cada integrante usando sua própria conta.
 
-A gente não tem registro no repositório das reuniões e das conversas no chat. Dá para conferir o andamento pelos PRs, pelas issues, pelas releases e pelos arquivos desta pasta. O quadro e o status foram preenchidos em 04/12 de uma vez, com apoio da IA nessa etapa. Depois, a gente atualizou os dois junto com outros PRs.
+A gente não tem registro no repositório das reuniões e das conversas no chat. Dá para conferir o andamento pelos PRs, pelas issues, pelas releases e pelos arquivos desta pasta. O Claude preencheu o quadro e o status em 04/12, de uma vez, e atualizou os dois depois, junto com outros PRs.
 
 O dono de cada risco está no [registro de riscos](A07-riscos.md). As notas de versão estão no [CHANGELOG](../../CHANGELOG.md) e nas [releases do GitHub](https://github.com/vitorzago1/os-ofb-ceub/releases) (v2.0.0-rc1 e v2.0.0).
 
