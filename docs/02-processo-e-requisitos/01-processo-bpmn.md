@@ -1,6 +1,6 @@
 # Processo em BPMN: antes e depois
 
-O processo de fiscalização de uma OS/OFB vai da emissão até o pagamento. Aqui ele aparece em dois momentos: como era na v1.0.0 (antes) e como ficou na Release 2.0 (depois). Como o processo é longo, ele foi dividido em duas partes ligadas pelo evento de link "A". A parte 1 vai da emissão até a avaliação de aderência e é a que muda. A parte 2 vai do recebimento definitivo até o pagamento e é igual nas duas versões.
+O fluxo de uma OS/OFB vai da emissão ao pagamento. O desenho mostra a versão 1.0.0 e o que mudou na 2.0. Como o processo é longo, a gente separou o desenho em dois trechos ligados pelo evento "A". O primeiro vai da emissão à avaliação de aderência e concentra as mudanças. O segundo vai do recebimento definitivo ao pagamento e ficou igual nas duas versões.
 
 Cada raia é um papel do sistema: gestor do contrato, contratada, fiscal técnico ou requisitante e fiscal administrativo. A contratada ficou como raia, e não como outro pool, porque ela mesma registra no sistema a entrega, a correção e a nota fiscal.
 
@@ -26,4 +26,4 @@ A parte 2 não mudou. O que mudou está em laranja:
 - "Prazo vencido" é um evento de tempo preso na tarefa "Entregar objeto". Ele não interrompe a tarefa (a contratada ainda pode entregar), mas abre para o gestor o caminho "Cobrar a contratada" (F3).
 - Minhas pendências (F2) é uma tela, não um passo do processo. Por isso ela aparece nos [casos de uso](../03-projeto-do-sistema/03-uml-casos-de-uso.md), e não aqui.
 
-Os diagramas foram desenhados por um script (`bpmn/gerar_bpmn.py`) feito com ajuda da IA, seguindo a notação BPMN 2.0. Assim o desenho fica em texto no Git e muda junto com o código.
+Os diagramas foram desenhados por um script (`bpmn/gerar_bpmn.py`) preparado com apoio da IA para seguir a notação BPMN 2.0. Assim o desenho fica em texto no Git e muda junto com o código.

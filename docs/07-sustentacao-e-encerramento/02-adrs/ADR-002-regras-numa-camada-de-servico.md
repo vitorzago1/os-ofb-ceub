@@ -6,7 +6,7 @@ Aceita em 02/12/2026.
 
 Na `v1.0.0`, a regra de quem pode fazer o quê em cada status (o dicionário `TRANSITIONS`) ficava dentro do `app.py`, e a mesma checagem aparecia repetida em duas rotas: a tela da ordem e a rota que registra a etapa. A Release 2.0 trazia mais regras: saldo e vigência (F1), pendências por papel (F2) e atraso (F3).
 
-Testar uma regra pela rota exige login, formulário, banco e ler o HTML da resposta. Um teste assim é lento e, quando falha, não diz qual regra quebrou.
+Para testar pela rota, é preciso passar pelo login, preencher o formulário, usar o banco e ler o HTML da resposta. Isso demora mais e, quando falha, dá mais trabalho descobrir qual regra causou o problema.
 
 ## Decisão
 
@@ -17,7 +17,7 @@ Tirar as regras do `app.py` e colocar em dois módulos que não conhecem o Flask
 
 As rotas só chamam essas funções e mostram o resultado. As funções recebem a data de hoje como parâmetro, então o teste escolhe a data e não depende do relógio.
 
-Na arquitetura em camadas, cada camada usa só a de baixo e pode ser trocada sem reescrever as outras (SOMMERVILLE, 2018, cap. 6). Pressman e Maxim (2021) tratam a modularidade e a separação por interesses como conceitos de projeto: um módulo com uma responsabilidade só é mais fácil de entender, testar e mudar. E para mexer em código sem testes sem quebrar, Feathers (2004) recomenda escrever antes testes de caracterização, que registram o comportamento atual.
+Em Engenharia de software (2018, cap. 6), Sommerville explica que cada camada usa a de baixo e pode mudar sem exigir que as outras sejam reescritas. Pressman e Maxim, em Engenharia de software: uma abordagem profissional (2021), ajudam a explicar por que um módulo com uma responsabilidade clara é mais fácil de entender, testar e mudar. Já Feathers, em Working Effectively with Legacy Code (2004), sugere escrever testes de caracterização para registrar o que o código faz antes de mexer nele.
 
 ## Alternativas
 

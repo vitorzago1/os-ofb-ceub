@@ -4,25 +4,25 @@
 
 | Quem | Slides | Tempo |
 | --- | --- | --- |
-| Felipe | 1 a 5 | 5 min |
+| Felipe | 1 a 5 | 5 min 10 s |
 | Gabriel | 6 a 9 | 3 min 30 s |
 | Matheus | 10 a 12 (demonstração no 11) | 4 min, sendo uns 2 min de demonstração |
 | Vitor | 13 e 14 | 2 min 30 s |
 | Felipe | 15 | 1 min |
 
-Dá perto de 16 minutos, dentro dos 15 a 20 que a rubrica pede. Depois vêm as perguntas individuais.
+Juntando as falas, dá perto de 16 minutos. Isso cabe nos 15 a 20 minutos da rubrica. Depois, o professor faz as perguntas individuais.
 
-A divisão segue a frente de cada um no A06. Na arguição o professor pode perguntar qualquer coisa para qualquer um, então cada um estuda também a parte do seu par: Felipe com Gabriel, Matheus com Vitor. O ensaio é individual, cada um com a própria fala.
+Cada um começa pela parte que acompanhou no A06. Como o professor pode perguntar sobre qualquer parte para qualquer integrante, cada pessoa também estuda com seu par: Felipe com Gabriel, e Matheus com Vitor. O ensaio da própria fala é individual.
 
 O plano é apresentar os quatro juntos em 07/12. No sorteio de 10/11, só o Vitor ficou em 07/12, e Felipe, Gabriel e Matheus ficaram em 14/12. Se o professor pedir para seguir o sorteio, cada um apresenta a própria parte na sua data, e a demonstração fica com o Matheus.
 
 ## As falas
 
-As falas abaixo são as mesmas das notas de cada slide no PowerPoint. Não precisa decorar: é um guia do que falar.
+A divisão segue as notas do PowerPoint. As falas abaixo servem de guia para a apresentação.
 
-### Slide 1 · OS/OFB 2.0 · Felipe (uns 20 s)
+### Slide 1 · OS/OFB 2.0 · Felipe (uns 30 s)
 
-Olá, professor. A gente é o Felipe, o Gabriel, o Matheus e o Vitor. Vamos apresentar a versão 2.0 do OS/OFB, que a gente chamou de "Saldo, prazos e pendências".
+Olá, professor. A gente é o Felipe, o Gabriel, o Matheus e o Vitor. Nosso trabalho é uma evolução do OS/OFB, o sistema que a gente usou em sala. Na versão 2.0, que a gente chamou de "Saldo, prazos e pendências", implementamos três melhorias: o bloqueio da emissão por saldo e vigência, a tela Minhas pendências e o alerta de atraso. Fizemos isso tirando as regras de negócio das rotas e colocando numa camada própria, com testes automáticos que rodam no GitHub a cada mudança.
 
 Eu começo com o problema e com a organização do grupo. Depois o Gabriel fala do processo e dos requisitos, o Matheus mostra o sistema funcionando e o Vitor fala dos testes e do GitHub. No final eu volto pra fechar.
 
@@ -48,9 +48,9 @@ Pra cada problema, uma melhoria.
 
 A primeira é o saldo e a vigência: o sistema não deixa emitir a ordem se ela passar do saldo ou do prazo do contrato.
 
-A segunda é a tela Minhas pendências: cada pessoa entra e vê só as ordens que estão esperando por ela.
+A segunda é a tela Minhas pendências. A lista mostra as ordens que esperam uma ação do papel de quem entrou, como o fiscal técnico ou a contratada.
 
-A terceira é o alerta de atraso: a lista e o painel mostram as ordens com o prazo vencido.
+A terceira é o alerta de atraso. A lista e o painel mostram as ordens que já passaram do prazo e ainda estão com o status de emitida.
 
 A gente escolheu poucas coisas de propósito, porque o prazo era curto. Essa versão está no GitHub como v2.0.0.
 
@@ -60,7 +60,7 @@ A gente usou uma abordagem híbrida. As datas não podiam mudar, então elas for
 
 Na divisão, eu acompanhei a gestão: o Kit de artefatos, o cronograma e os riscos. O Gabriel ficou com o processo, os requisitos e os diagramas. O Matheus acompanhou as três melhorias e a demonstração. E o Vitor ficou com os testes, o GitHub e a entrega.
 
-Sobre a IA: a gente usou o Claude, pela conta do Vitor no GitHub, pra ajudar a escrever o código, os testes e os textos. O tema, as regras e as prioridades foram decisão do grupo.
+Sobre o uso de IA: utilizamos o Claude como ferramenta de apoio no código, nos testes e nos textos. As mudanças feitas com esse apoio passaram pela conta do Vitor no GitHub. O tema, as regras e as prioridades foram definidos pelo grupo.
 
 ### Slide 5 · Cronograma e riscos · Felipe (uns 80 s)
 
@@ -98,13 +98,13 @@ O desenho aqui é resumido; o completo, com as classes, a sequência e os estado
 
 O banco tem cinco tabelas, as mesmas da versão 1.0. Um contrato tem várias ordens, e cada ordem tem vários registros na trilha.
 
-A gente não criou tabela nem coluna. O saldo, o atraso e as pendências são calculados na hora, a partir do que já está gravado. Se o saldo ficasse guardado, ele podia ficar errado quando alguém esquecesse de atualizar. Calculado, está sempre certo. Essa decisão está registrada num ADR, o 003.
+A gente não criou tabela nem coluna. O saldo, o atraso e as pendências são calculados na hora, a partir do que já está gravado. Se o saldo ficasse guardado, ele podia ficar errado quando alguém esquecesse de atualizar. Calcular na hora evita deixar um saldo armazenado desatualizado. Essa decisão está registrada num ADR, o 003.
 
 Agora o Matheus mostra o sistema.
 
 ### Slide 10 · As telas novas · Matheus (uns 40 s)
 
-Antes da demonstração, essas são as três telas novas. Na primeira, a emissão acima do saldo é recusada e o sistema explica o motivo. Na segunda, a tela Minhas pendências, cada papel vê o que está esperando por ele, e o menu mostra o total. Na terceira, a ordem vencida ganha o aviso "Atrasada há tantos dias".
+Antes da demonstração, essas são as três telas novas. Na primeira, a emissão acima do saldo é recusada e o sistema explica o motivo. Na segunda, a tela Minhas pendências, cada papel vê o que está esperando por ele, e o menu mostra o total. Na terceira, a ordem ainda emitida que passou do prazo ganha o aviso "Atrasada há tantos dias".
 
 Uma coisa que a gente admite: essas telas são capturas do sistema pronto, e não um protótipo feito antes do código.
 
@@ -114,7 +114,7 @@ Plano B: se o sistema não abrir na hora, eu explico o roteiro da demonstração
 
 ### Slide 11 · Demonstração ao vivo · Matheus (uns 2 min, ao vivo)
 
-Antes: rodar o Iniciar_demonstracao.command, que fica na pasta da entrega (ele recria o banco com os dados de demonstração e abre o sistema em http://127.0.0.1:5000 ou 5001). Uma janela normal com o gestor e uma anônima com o fiscaltec.
+Antes de apresentar, siga o README em uma cópia limpa do projeto e suba o sistema com os dados de demonstração. Abra uma janela normal com o gestor e uma anônima com o fiscaltec.
 
 1. Como gestor, abro Contratos. O CT-002/2026 tem R$ 95 mil comprometidos e sobram R$ 5 mil de saldo.
 
@@ -132,7 +132,7 @@ Se algo falhar: "vou mostrar pelas telas do slide anterior" e voltar um slide.
 
 Por dentro, o sistema continua sendo um Flask com banco SQLite, dividido em três camadas. Em cima, a apresentação: as rotas, as telas e os formulários. Embaixo, os dados: as tabelas e o banco.
 
-A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. O código foi escrito com ajuda da IA, e pra não quebrar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
+A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. A IA apoiou essa etapa de implementação. Pra preservar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
 
 Essas decisões estão registradas em três ADRs: manter Flask e SQLite, criar a camada de regras e calcular o saldo na hora. A base é o capítulo 6 do Sommerville, sobre arquitetura em camadas.
 
@@ -140,7 +140,7 @@ Agora passo pro Vitor.
 
 ### Slide 13 · Testes e pipeline · Vitor (uns 75 s)
 
-Sendo sincero: os testes automáticos foram escritos e rodados pela IA, pela minha conta. A gente definiu as regras, por exemplo, não passar do saldo, e os testes conferem essas regras.
+Nos testes, a gente usou o Claude para preparar e rodar os casos, pela minha conta. O grupo definiu o que conferir. Um exemplo é se o sistema bloqueia a emissão quando a ordem passa do saldo.
 
 O mais importante é o pipeline. A cada pull request, o GitHub Actions instala o sistema do zero e roda todos os testes sozinho. Se ficar verde, pode juntar na main. Se ficar vermelho, tem que corrigir antes.
 
@@ -152,7 +152,7 @@ Se perguntarem quantos testes: são 95, com 93% de cobertura, e isso está no do
 
 Todo o trabalho passou pelo GitHub. O caminho é sempre o mesmo: cria uma branch, faz os commits, abre um pull request, o GitHub roda os testes e, com tudo verde, junta na main. No começo, outro integrante aprovava o PR antes. Depois de dois merges sem revisão, a gente decidiu juntar só pela minha conta e só com o pipeline verde.
 
-Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, que foi feito pela IA num clone novo, seguindo só o README, e não por outra equipe. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
+Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, que rodou com o Claude em um clone novo, seguindo só o README. O teste com outra equipe ficou pendente. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
 
 O README explica como instalar e rodar o sistema, e tem um roteiro pra alguém de fora retomar o projeto. Tudo está no repositório. Agora o Felipe fecha.
 

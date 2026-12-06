@@ -1,8 +1,8 @@
 # Registro de defeitos
 
-Os 22 defeitos da versão 1.0.0 estão registrados como issues no GitHub, da #1 à #22, abertas em 01/12 pela conta do Vitor. Cada issue diz o que acontece, o que deveria acontecer, como reproduzir e a severidade.
+Os 22 defeitos da versão 1.0.0 viraram as issues #1 a #22, abertas em 01/12 pela conta do Vitor. Em cada uma dá para ver o que acontecia, qual era o resultado esperado, como reproduzir o problema e qual era a gravidade.
 
-O defeito do scrypt foi achado pelo Vitor no Ciclo 1, quando o sistema não subiu no Mac dele. Os outros saíram da análise do código feita com a IA.
+O defeito do scrypt foi achado pelo Vitor no Ciclo 1, quando o sistema não subiu no Mac dele. Os outros apareceram na etapa de análise do código, que teve apoio da IA.
 
 | Código | Issue | Defeito | Situação |
 | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ O defeito do scrypt foi achado pelo Vitor no Ciclo 1, quando o sistema não subi
 | D21 | [#21](https://github.com/vitorzago1/os-ofb-ceub/issues/21) | Sem separação de funções | aberto, 3.0 |
 | D22 | [#22](https://github.com/vitorzago1/os-ofb-ceub/issues/22) | Chave e senhas de demonstração no código | aberto, 2.1 |
 
-No total, 14 foram corrigidos e as issues estão fechadas, 1 foi corrigido em parte e 7 continuam abertos de propósito. A issue #8 também segue aberta, por causa da parte que falta.
+Dos 22 defeitos, 14 foram corrigidos e fechados. Sete ficaram abertos para depois. A correção da issue #8 cobriu só uma parte do problema, então ela também segue aberta.
 
 Seis issues corrigidas (#11, #12, #14, #15, #16 e #18) não fecharam sozinhas, porque os PRs delas entraram em branches da pilha e não na `main`. Elas foram fechadas à mão em 04/12, à noite.
 

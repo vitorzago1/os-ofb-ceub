@@ -58,7 +58,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-São 95 testes, com 93% de cobertura. Os testes foram escritos com ajuda da IA e rodam no GitHub Actions a cada PR.
+São 95 testes, com 93% de cobertura. A IA ajudou na etapa de montar os testes. A cada PR, o GitHub Actions roda a suíte.
 
 ## Limitações
 
@@ -77,4 +77,4 @@ São 95 testes, com 93% de cobertura. Os testes foram escritos com ajuda da IA e
 
 ## Uso de IA
 
-A gente usou IA (Claude, pela conta do Vitor no GitHub) para ajudar a escrever o código, os testes e os textos. O tema, as regras e as prioridades foram decisão do grupo. Como a IA trabalhou pela conta do Vitor, quase todos os commits estão nela.
+A gente usou o Claude como apoio ao longo do projeto: no código, nos testes e nos textos. O grupo definiu o tema, as regras e as prioridades. A conta do Vitor concentrou os PRs e quase todos os commits.

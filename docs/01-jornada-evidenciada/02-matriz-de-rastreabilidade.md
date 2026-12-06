@@ -1,6 +1,6 @@
 # Matriz de rastreabilidade (Ficha 3)
 
-A matriz liga cada história e cada regra ao código que faz ela funcionar, aos testes que conferem e ao PR em que entrou. Os testes foram escritos com ajuda da IA e rodam no GitHub Actions a cada pull request. A maioria leva a regra no nome (`test_rn01_...` é a regra do saldo), então `pytest -k rn01` roda só os testes dela.
+Na matriz, dá para seguir cada história e cada regra até o código, o teste que confere se ela funciona e o PR que trouxe a mudança. A IA ajudou na etapa de montar os testes, que rodam no GitHub Actions a cada pull request. A maioria leva a regra no nome (`test_rn01_...` é a regra do saldo), então `pytest -k rn01` roda só os testes dela.
 
 | Requisito | Código | Testes | PR |
 | --- | --- | --- | --- |
@@ -16,4 +16,4 @@ A matriz liga cada história e cada regra ao código que faz ela funcionar, aos 
 
 As histórias completas, com os critérios de aceitação, estão em [histórias de usuário](../02-processo-e-requisitos/03-historias-de-usuario.md). Os defeitos corrigidos, cada um com o teste que prova a correção, estão no [registro de defeitos](../05-qualidade-e-testes/04-registro-de-defeitos.md).
 
-Ainda sem teste: a segregação de funções (hoje o admin pode fazer todos os passos, inclusive os da contratada) e o limite de tentativas de login. As duas coisas ficaram para depois e estão no backlog. Todo teste aponta para uma linha desta matriz ou para um defeito do registro. Quem abre um PR com regra nova acrescenta a linha na matriz, no mesmo PR.
+O ajuste no limite de tentativas de login e a separação de funções ficaram para depois e seguem sem teste nesta entrega. Hoje o admin pode fazer todas as etapas, inclusive as da contratada. Cada teste aponta para uma linha da matriz ou para um defeito registrado. Quando alguém abrir um PR com regra nova, acrescenta a linha na matriz no mesmo PR.

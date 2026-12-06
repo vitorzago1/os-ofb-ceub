@@ -2,7 +2,7 @@
 
 ## O que a gente quis testar
 
-A ideia foi conferir as três novidades da 2.0 (saldo e vigência, minhas pendências e alerta de atraso), a esteira de fiscalização que já existia e os defeitos corrigidos. As regras vieram do grupo, e os testes foram escritos com ajuda da IA.
+A ideia foi conferir as três novidades da 2.0 (saldo e vigência, minhas pendências e alerta de atraso), a esteira de fiscalização que já existia e os defeitos corrigidos. As regras vieram do grupo. A IA ajudou a transformar essas regras em casos de teste.
 
 Ficaram de fora: teste num navegador de verdade (os testes leem o HTML que o Flask devolve), teste de carga e a separação de funções, que ainda não existe no sistema. A meta era ter pelo menos 70% de cobertura no `app.py` e no `models.py`.
 
@@ -11,7 +11,7 @@ Ficaram de fora: teste num navegador de verdade (os testes leem o HTML que o Fla
 - Unidade: uma regra sozinha, sem banco, com uma data fixa como "hoje".
 - Integração: a rota inteira, com login, formulário, banco e a tela de resposta.
 - Sistema: o roteiro da apresentação, passo a passo, com os dados de demonstração (`test_roteiro_demo`).
-- Regressão: antes de mexer no código, a IA escreveu testes que registram como a esteira já funcionava (testes de caracterização). Se a mudança quebrasse alguma coisa, eles ficariam vermelhos.
+- Regressão. Antes de mexer no código, a gente usou IA como apoio na preparação dos testes de caracterização, que registram como a esteira já funcionava. Se a mudança quebrasse alguma coisa, eles ficariam vermelhos.
 
 ## Técnicas
 

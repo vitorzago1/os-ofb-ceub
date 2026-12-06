@@ -1,6 +1,6 @@
 # Mapa de requisitos
 
-O mapa liga cada problema do OS/OFB à história que resolve, às regras da história, aos testes que conferem cada regra e aos defeitos corrigidos junto. Ele foi feito em Mermaid, com ajuda da IA, no lugar do Miro: assim fica no repositório, junto com o código, e o GitHub desenha direto na página.
+A gente começa por um problema e segue as setas até a história, a regra e o teste que confere aquela regra. O mapa também indica os defeitos corrigidos junto com cada história. Nessa etapa, a gente usou Mermaid no lugar do Miro e contou com a IA para montar o desenho, porque o desenho pode ficar ao lado do código e abrir direto no GitHub.
 
 ```mermaid
 flowchart LR
@@ -58,6 +58,6 @@ flowchart LR
     F3 -.->|"mesmo PR"| DF3
 ```
 
-Seta cheia: uma coisa leva à outra (o problema gera a história, a história gera a regra, a regra é conferida pelos testes). Seta tracejada: defeito corrigido no mesmo PR da história.
+A seta cheia mostra de onde vem cada coisa. Do problema sai a história, da história vem a regra e o teste confere a regra. A seta tracejada aponta para um defeito corrigido no mesmo PR da história.
 
 O que ficou de fora da 2.0 está no [backlog MoSCoW](04-backlog-moscow.md).

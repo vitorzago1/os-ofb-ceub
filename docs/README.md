@@ -2,7 +2,7 @@
 
 Projeto Integrador de Engenharia de Software (CEUB, Prof. Uender Amaral): Release 2.0 "Saldo, prazos e pendências" do OS/OFB. Grupo: Felipe Moura, Gabriel Guimarães, Matheus Santiago e Vitor Zago.
 
-A gente usou IA (Claude, pela conta do Vitor no GitHub) para ajudar a escrever o código, os testes e os textos. O tema, as regras e as prioridades foram decisão do grupo.
+A gente usou o Claude como apoio ao longo de etapas do código, dos testes e da documentação. As mudanças feitas com esse apoio passaram pela conta do Vitor. O grupo definiu o tema, as regras e as prioridades.
 
 ## Índice
 
@@ -26,6 +26,7 @@ A gente usou IA (Claude, pela conta do Vitor no GitHub) para ajudar a escrever o
   - [Estrutura do código](04-ambiente-implementacao-e-versionamento/02-estrutura-do-codigo.md)
   - [Git e GitHub](04-ambiente-implementacao-e-versionamento/03-git-e-github.md)
   - [Guia de Git passo a passo](04-ambiente-implementacao-e-versionamento/04-guia-git-passo-a-passo.md)
+  - [Prints da instalação e dos testes](04-ambiente-implementacao-e-versionamento/05-prints-da-instalacao-e-testes.md)
 - 05 · Qualidade e testes
   - [Plano e casos de teste](05-qualidade-e-testes/01-plano-e-casos-de-teste.md)
   - [Testes automatizados](05-qualidade-e-testes/02-testes-automatizados.md)

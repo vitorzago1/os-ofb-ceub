@@ -8,12 +8,13 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 - Corrigido: o teste da vigência passou a usar como prazo o dia seguinte ao fim do contrato, 01/01/2027 (PR #43).
 - Issues já resolvidas na 2.0.0 que tinham ficado abertas foram fechadas à mão no GitHub, em 04/12, à noite (registrado no PR #40).
 - Versão simples dos documentos e dos slides: textos mais curtos, menos tabelas e com a cara do grupo (PR #44).
+- Revisão do grupo em 06/12: textos mais informais, slides sem a caixa sobre IA e sem os rodapés, e prints da instalação e dos testes na parte 4 (PR #45).
 
 ## [2.0.0] - 2026-12-04
 
 Mesmo código da 2.0.0-rc1. Muda só a documentação.
 
-- Teste de retomada: a IA subiu o sistema do zero num clone novo, seguindo só o README, em 14 segundos. Não foi feito por um colega de outra equipe (PR #36).
+- No teste de retomada com o Claude, o sistema subiu do zero em 14 segundos, em um clone novo e seguindo só o README. O teste com um colega de outra equipe ficou pendente (PR #36).
 - O README passou a avisar para esperar o `Running on` antes de abrir o endereço no Mac, um achado desse teste (PR #36).
 
 ## [2.0.0-rc1] - 2026-12-04

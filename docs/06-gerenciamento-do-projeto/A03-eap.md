@@ -1,6 +1,6 @@
 # A03 · Estrutura Analítica do Projeto (EAP)
 
-A EAP quebra todo o trabalho da Release 2.0 em pacotes de entrega, até chegar a pedaços que dá para estimar e passar para alguém acompanhar (VARGAS, 2018). Vale a regra dos 100%: está aqui tudo o que o grupo precisa entregar, e só isso.
+A Estrutura Analítica do Projeto, ou EAP, divide a entrega da 2.0 em partes menores. Assim dá para estimar o trabalho e definir quem acompanha cada parte. A regra dos 100%, que o Vargas explica em Gerenciamento de projetos (2018), quer dizer que a divisão cobre todo o trabalho previsto para a entrega.
 
 Os números inteiros são os seis pacotes principais e os números com ponto são as entregas dentro deles. Esta é a versão do plano de 01/12.
 
@@ -24,7 +24,7 @@ Os números inteiros são os seis pacotes principais e os números com ponto sã
 Depois do plano, três coisas mexeram na EAP, e todas estão no [registro de mudanças](A10-registro-de-mudancas.md):
 
 - o defeito do acesso da contratada ficou só em parte (issue #8 aberta);
-- o teste de retomada foi feito pela IA, e não por outra pessoa;
+- o teste de retomada rodou com o Claude em um clone novo, sem a participação de uma pessoa de outra equipe;
 - o vídeo de reserva da demonstração saiu do pacote de defesa.
 
 O critério do pacote 2.2 não foi cumprido: os diagramas vieram depois do código, e isso virou uma das [lições aprendidas](A12-licoes-aprendidas.md).
