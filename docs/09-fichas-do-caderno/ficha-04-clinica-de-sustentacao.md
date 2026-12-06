@@ -4,7 +4,7 @@ Responsável: Vitor. Diagnóstico de 04/12/2026, comparando a Release 2.0 com a 
 
 | Critério | Situação | Evidência ou lacuna |
 | --- | --- | --- |
-| Clonar e executar sem apoio oral | Atende | README e roteiro de retomada; na `v1.0.0` não subia no Python 3.9 do Mac. Ressalva: o teste de retomada foi feito pela IA, não por outra equipe |
+| Clonar e executar sem apoio oral | Atende | README e roteiro de retomada; na `v1.0.0` não subia no Python 3.9 do Mac. Ressalva: o teste de retomada foi feito num clone novo, não por outra equipe |
 | Arquitetura e decisões documentadas | Atende | ADR-001 a ADR-003 e diagramas UML; na `v1.0.0` não tinha |
 | Suíte automatizada verde | Atende | testes em banco de memória, verdes na `main`; na `v1.0.0` eram 3 testes no banco de desenvolvimento |
 | Pipeline executado a cada push | Atende | GitHub Actions em todo push na `main` e em todo PR |

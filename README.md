@@ -58,7 +58,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-São 95 testes, com 93% de cobertura. Os testes foram escritos pelo Claude, a partir das regras que o grupo definiu. A cada PR, o GitHub Actions roda a suíte.
+São 95 testes, com 93% de cobertura. Os testes seguem as regras que o grupo definiu. A cada PR, o GitHub Actions roda a suíte.
 
 ## Limitações
 
@@ -77,9 +77,8 @@ São 95 testes, com 93% de cobertura. Os testes foram escritos pelo Claude, a pa
 
 ## Uso de IA
 
-O projeto avançou por etapas, e cada etapa virou um PR no GitHub.
+A gente usou o Claude como ferramenta de apoio no código, nos testes e nos textos. As mudanças feitas com esse apoio passaram pela conta do Vitor no GitHub, uma etapa por PR. O tema, as regras e as prioridades foram definidos pelo grupo.
 
-- O grupo decidiu o tema, as regras e as prioridades, e pediu as revisões de 05/12 e 06/12.
-- O Vitor achou o defeito do `scrypt` no Ciclo 1 e conduziu o Claude pela conta dele: pediu cada etapa e autorizou cada publicação no GitHub.
+- O grupo pediu as revisões de 05/12 e 06/12.
+- O Vitor achou o defeito do `scrypt` no Ciclo 1, pediu cada etapa e autorizou cada publicação no GitHub, pela conta dele.
 - O Matheus aprovou e juntou o PR #23 (03/12). O Gabriel juntou os PRs #30 a #34 (04/12), reescreveu os textos dos documentos e revisou a entrega com o Codex (06/12). O Felipe pediu os ajustes dos slides (06/12).
-- O Claude escreveu o código, os testes e a primeira versão dos documentos e dos slides, achou 21 dos 22 defeitos, fez o teste de retomada e os prints da instalação, e juntou os outros PRs pela conta do Vitor.

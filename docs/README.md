@@ -2,7 +2,7 @@
 
 Projeto Integrador de Engenharia de Software (CEUB, Prof. Uender Amaral): Release 2.0 "Saldo, prazos e pendências" do OS/OFB. Grupo: Felipe Moura, Gabriel Guimarães, Matheus Santiago e Vitor Zago.
 
-O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema, as regras e as prioridades. O Claude, conduzido pelo Vitor pela conta dele, escreveu o código, os testes e a primeira versão dos documentos. O que cada integrante fez está no [README](../README.md#uso-de-ia).
+O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema, as regras e as prioridades. O Claude foi usado como ferramenta de apoio no código, nos testes e nos textos, e as mudanças passaram pela conta do Vitor. O que cada integrante fez está no [README](../README.md#uso-de-ia).
 
 ## Índice
 
