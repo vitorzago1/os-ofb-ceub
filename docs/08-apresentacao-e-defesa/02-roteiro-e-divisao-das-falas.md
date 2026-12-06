@@ -66,7 +66,7 @@ Sobre o uso de IA: utilizamos o Claude como ferramenta de apoio no código, nos 
 
 O cronograma foi curto. No dia 1º a gente escolheu o tema e montou o repositório com a versão 1.0. Nos dias 2 e 3 veio o planejamento e o pipeline de testes no GitHub. No dia 4 entraram as três melhorias e a versão 2.0.0. No dia 5, documentos, slides e revisão. E hoje é a apresentação.
 
-Dos riscos, esses três eram os que mais preocupavam. O prazo curto: a regra era cortar escopo, nunca a data. A demonstração falhar: se o sistema não abrir, a gente mostra pelas telas do slide 10. E as máquinas diferentes: no Mac do Vitor o sistema nem subia, por causa da versão do Python. A gente fixou o Python 3.12, e o pipeline testa tudo do zero a cada PR.
+Dos riscos, esses três eram os que mais preocupavam. O prazo curto: a regra era cortar escopo, nunca a data. A demonstração falhar: a gente testou os passos antes, e o mesmo roteiro roda num teste a cada PR. E as máquinas diferentes: no Mac do Vitor o sistema nem subia, por causa da versão do Python. A gente fixou o Python 3.12, e o pipeline testa tudo do zero a cada PR.
 
 Os outros riscos e o cronograma completo estão no Kit de artefatos. Agora passo pro Gabriel.
 
@@ -110,8 +110,6 @@ Uma coisa que a gente admite: essas telas são capturas do sistema pronto, e nã
 
 Agora vou mostrar isso funcionando.
 
-Plano B: se o sistema não abrir na hora, eu explico o roteiro da demonstração por essas três telas.
-
 ### Slide 11 · Demonstração ao vivo · Matheus (uns 2 min, ao vivo)
 
 Antes de apresentar, siga o README em uma cópia limpa do projeto e suba o sistema com os dados de demonstração. Abra uma janela normal com o gestor e uma anônima com o fiscaltec.
@@ -125,8 +123,6 @@ Antes de apresentar, siga o README em uma cópia limpa do projeto e suba o siste
 4. No painel, o cartão Atrasadas mostra 1. Clico e aparece a OS-2026-001, atrasada há 3 dias.
 
 5. Na outra janela, como fiscal técnico, abro Minhas pendências. Registro "Avaliação conforme" na OS-2026-002, com a evidência "Rede testada em todas as salas do bloco B.". A ordem sai da minha lista e o contador cai de 2 pra 1.
-
-Se algo falhar: "vou mostrar pelas telas do slide anterior" e voltar um slide.
 
 ### Slide 12 · Arquitetura em três camadas · Matheus (uns 80 s)
 
