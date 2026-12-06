@@ -14,7 +14,7 @@ LH = 165
 H = LH * len(LANES)
 FLOW_X = POOL_W + HEAD_W
 TW, TH = 158, 84
-INK, BODY, NEW, NEW_FILL = "#1B1626", "#4B4459", "#BE185D", "#FDE7F3"
+INK, BODY, NEW, NEW_FILL = "#27303A", "#5B6470", "#C2410C", "#FDEBDD"
 FONT = "Arial, Helvetica, sans-serif"
 
 def cy(lane):
@@ -79,11 +79,11 @@ class D:
     def svg(self):
         lanes = []
         lanes.append(f'<rect x="0" y="0" width="{W}" height="{H}" fill="#FFFFFF" stroke="{INK}" stroke-width="2.5"/>')
-        lanes.append(f'<rect x="0" y="0" width="{POOL_W}" height="{H}" fill="#DCD3E3" stroke="{INK}" stroke-width="2.5"/>')
+        lanes.append(f'<rect x="0" y="0" width="{POOL_W}" height="{H}" fill="#D6D3CB" stroke="{INK}" stroke-width="2.5"/>')
         lanes.append(f'<text transform="translate({POOL_W/2},{H/2}) rotate(-90)" font-family="{FONT}" font-size="18" font-weight="bold" fill="{INK}" text-anchor="middle" dominant-baseline="central">{html.escape(self.titulo)}</text>')
         for i, nome in enumerate(LANES):
             y = i * LH
-            lanes.append(f'<rect x="{POOL_W}" y="{y}" width="{HEAD_W}" height="{LH}" fill="#EEE9F3" stroke="{INK}" stroke-width="1.5"/>')
+            lanes.append(f'<rect x="{POOL_W}" y="{y}" width="{HEAD_W}" height="{LH}" fill="#E3ECEA" stroke="{INK}" stroke-width="1.5"/>')
             if i:
                 lanes.append(f'<line x1="{POOL_W}" y1="{y}" x2="{W}" y2="{y}" stroke="{INK}" stroke-width="1.5"/>')
         cab = D(""); [cab.text(POOL_W + HEAD_W / 2, cy(i), n, 18, weight="bold") for i, n in enumerate(LANES)]

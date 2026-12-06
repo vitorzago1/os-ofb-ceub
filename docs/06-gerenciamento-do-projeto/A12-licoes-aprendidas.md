@@ -1,25 +1,22 @@
 # A12 · Lições aprendidas
 
-O que repetir, o que evitar e o que mudar no próximo projeto (Sommerville, 2018, seção 23.2.2). Cada lição traz a data em que aconteceu, o fato, a causa e a ação. A tabela resume; os detalhes vêm logo depois.
+O que a gente repetiria, o que evitaria e o que faria diferente no próximo projeto. Cada lição saiu de uma coisa que aconteceu de verdade no repositório, com o PR onde dá para ver.
 
-| Área de foco | O que aconteceu | Causa | Repetir ou evitar | Ação para o próximo projeto |
-| --- | --- | --- | --- | --- |
-| Monitoramento e controle | L1 · 03/12 · PR #23: o revisor clicou em Merge achando que estava aprovando; a aprovação ficou registrada 11 minutos depois do merge. Repetiu em 04/12: os PRs #30 a #34 foram juntados sem aprovação, nas branches da pilha e fora de ordem | main sem proteção (a regra exigia GitHub Pro, porque o repositório era privado), a tela de revisão desconhecida do grupo e, em 04/12, o GUIA_GIT.md ainda fora da main | Evitar: merge sem "approved" e fora de ordem | Uma pessoa só junta, de baixo para cima na pilha, com o pipeline verde. Em 04/12 o grupo passou a usar só a conta do Vitor (A10, M06) |
-| Execução | L2 · 04/12 · PRs #28 a #30: três PRs ficaram vermelhos no passo de formatação (ruff); os testes nem chegaram a rodar, porque esse passo vinha antes | Checagem de estilo (ruff) no pipeline, e o PR #24, que a tirava, ainda fora da main | Evitar: travar o pipeline por estilo | Formatar antes do push; o pipeline fica com os testes e a cobertura (PR #24) |
-| Execução | L3 · 04/12 · PR #32: a trilha da ordem mostrava fora de ordem as etapas gravadas no mesmo instante | A trilha ordenava só pela hora, e o seed grava várias etapas no mesmo segundo | Evitar: ordenar só por data e hora | Desempate pelo id, que segue a ordem de gravação, e um teste novo em tests/test_defeitos.py |
-| Planejamento | L4 · 04/12 · PR #28: as regras saíram do app.py sem quebrar a esteira | Os testes de caracterização foram escritos antes de mexer e ficaram verdes antes e depois | Repetir: caracterizar antes de refatorar | Começar toda refatoração pelos testes de caracterização (Feathers, 2004) |
-| Planejamento | L5 · 04/12 · PR #33: os diagramas (UML, modelo de dados e telas) foram desenhados depois dos PRs de código; a EAP 2.3 pedia antes do primeiro PR de feature | O projeto existia só como texto na proposta (regras RN-01 a RN-05 e histórias), e a pressa de construir passou o código na frente dos modelos | Evitar: desenhar o projeto depois do código | Os diagramas entram num PR antes do primeiro PR de feature, e as telas começam como rascunho (protótipo), não como captura do sistema pronto |
+1. Merge sem aprovação. Em 03/12 o PR #23 entrou na main pela conta do Matheus antes da aprovação (quem revisava clicou em Merge achando que estava aprovando), e em 04/12 os PRs #30 a #34 foram juntados pela conta do Gabriel sem aprovação e fora de ordem, nas branches da pilha.
+   Da próxima vez: proteger a main desde o primeiro dia e deixar uma pessoa só juntar os PRs, na ordem e com o pipeline verde, que foi o que a gente fez a partir de 04/12.
 
-## Detalhes
+2. Estilo travando o pipeline. Em 04/12 três PRs (#28 a #30) ficaram vermelhos só por formatação, e os testes nem chegaram a rodar, o que custou cerca de meia hora.
+   Da próxima vez: formatar o código antes do push e deixar o pipeline só com os testes e a cobertura, como ficou no PR #24.
 
-**L1 · Merge antes da aprovação (03/12, PR #23).** O revisor clicou em *Merge pull request* às 09:35 achando que estava aprovando; a aprovação foi enviada às 09:46. Nada mudou no código: o pipeline da `main` passou e as issues #1, #2 e #7 fecharam. O prejuízo foi na evidência, porque a aprovação aparece depois do merge, o contrário da definição de pronto. A proteção da `main`, que travaria o merge, exigia GitHub Pro com o repositório privado, como ele era na época; por isso a regra virou um combinado do grupo. O repositório ficou público em 04/12, à noite, e a `main` continua sem proteção, como decidido na M02.
+3. Trilha fora de ordem. A trilha de uma ordem trocava de lugar as etapas gravadas no mesmo segundo, o que confundiria quem lê a auditoria (PR #32).
+   Da próxima vez: não ordenar só por data e hora; desempatar pelo id e cobrir o caso com um teste.
 
-**L1 de novo (04/12, PRs #30 a #34).** O pedido de revisão saiu às 15h35. Entre 15h38 e 15h40, os PRs #34, #32, #33, #31 e #30 foram juntados sem aprovação, cada um na branch do PR de baixo na pilha, e não na `main`. Nada mudou no código, mas a ordem fez diferença: o #32 entrou antes do #33, então a documentação (#33 e #34) ficou fora da corrente que chegava à `main` e voltou por um PR novo (#35). A repetição mostra que o combinado sozinho não bastou. Uma causa provável: o passo a passo de aprovação estava no GUIA_GIT.md, que só chegaria à `main` com o PR #24. Ação: o grupo passou a usar só a conta do GitHub do Vitor ([A10](A10-registro-de-mudancas.md), M06). Uma pessoa só junta, de baixo para cima na pilha, e nada entra na `main` sem o pipeline verde.
+4. Testar antes de refatorar. As regras saíram do app.py sem quebrar nada porque os testes de caracterização vieram antes e ficaram verdes antes e depois da mudança (PR #28; FEATHERS, 2004).
+   Da próxima vez: repetir, começando toda refatoração por esses testes.
 
-**L2 · Estilo travando o pipeline (04/12, PRs #28 a #30).** Por volta das 08h, três PRs ficaram vermelhos no passo de formatação (ruff). O passo dos testes vinha depois e foi pulado, então os testes nem chegaram a rodar nessas três execuções. Depois de um commit só de estilo, sem efeito no comportamento, o pipeline rodou os testes e passou. Custou cerca de 30 minutos.
+5. Diagramas depois do código. O PR de F1 (#29) foi aberto antes do PR dos diagramas (#33), então UML, modelo de dados e telas serviram para documentar, e não para guiar a construção.
+   Da próxima vez: diagramas e protótipo num PR antes do primeiro PR de código, com as telas começando como rascunho.
 
-**L3 · Trilha fora de ordem (04/12, PR #32).** Nas capturas para a apresentação, a trilha de uma ordem trocava de lugar etapas gravadas no mesmo segundo. Nenhum dado estava errado, mas a trilha é a evidência de auditoria do processo e confundiria quem lê.
+Sobre a primeira lição: a proteção da main, que travaria o merge, pedia GitHub Pro enquanto o repositório era privado. Ele ficou público em 04/12, à noite, e a main continua sem proteção, como o grupo decidiu no fluxo de Git simplificado (ver o [registro de mudanças](A10-registro-de-mudancas.md)).
 
-**L4 · Caracterizar antes de refatorar (04/12, PR #28).** Tirar as regras do `app.py` era o maior risco técnico (R6). Os testes de caracterização foram escritos antes de mexer e passaram antes e depois da refatoração: a esteira de fiscalização continuou igual.
-
-**L5 · Diagramas depois do código (04/12, PR #33).** A EAP 2.3 pedia UML, modelo de dados e protótipo prontos antes do primeiro PR de feature. O F1 (#29) foi aberto às 08h05 e os diagramas (#33), às 08h57. Eles conferem com o código, mas serviram para documentar, não para guiar a construção, que é o papel do projeto (Sommerville, 2018, cap. 5). As telas são capturas do sistema pronto, não um protótipo.
+Essas cinco lições também estão na aba A12 da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx).

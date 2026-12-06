@@ -1,10 +1,6 @@
-# UML · Diagrama de classes
+# UML: diagrama de classes
 
-Mostra as cinco classes do `models.py`, que são as tabelas do [modelo de dados](02-modelo-de-dados.md), e os dois módulos de regras da Release 2.0, `services.py` e `workflow.py`. Os módulos aparecem com a marca «módulo» porque não são classes: são arquivos Python com funções.
-
-As classes não ganharam métodos novos na 2.0. As regras ficam nos dois módulos, que não dependem do Flask ([ADR-002](../07-sustentacao-e-encerramento/02-adrs/ADR-002-regras-numa-camada-de-servico.md)).
-
-O diagrama está em Mermaid, e o GitHub o desenha direto na página.
+O diagrama mostra as cinco classes do `models.py`, que são as tabelas do [modelo de dados](02-modelo-de-dados.md), e os dois módulos de regras da Release 2.0, `services.py` e `workflow.py`. Os módulos levam a marca «módulo» porque não são classes: são arquivos Python com funções. As classes não ganharam métodos novos na 2.0; as regras ficam nos módulos, que não dependem do Flask.
 
 ```mermaid
 classDiagram
@@ -91,23 +87,6 @@ classDiagram
     services ..> ServiceOrder : lê
 ```
 
-## Como ler
+A seta com números é uma associação: um contrato tem zero ou mais ordens. O losango cheio entre `ServiceOrder` e `WorkflowEvent` é composição: se a ordem for apagada, os eventos da trilha vão junto. A linha tracejada é dependência: o `services` lê os objetos, mas não grava nada. O `workflow` não tem seta porque recebe só textos (o status e o papel) e devolve as ações.
 
-- **Linha cheia com seta e números** (`"1" --> "0..*"`): associação. Um contrato tem zero ou mais ordens; um usuário emite zero ou mais ordens.
-- **Losango cheio** (`*--`), entre `ServiceOrder` e `WorkflowEvent`: composição. Os eventos da trilha fazem parte da ordem: se a ordem for apagada, os eventos vão junto (`cascade="all, delete-orphan"` no `models.py`).
-- **Linha tracejada** (`..>`): dependência. O `services` lê os objetos, mas não grava nada. O `workflow` não tem seta porque não usa nenhuma classe: recebe só textos (o status e o papel) e devolve as ações.
-
-O diagrama mostra os campos principais. A lista completa, com as chaves estrangeiras e as datas de criação, está no [modelo de dados](02-modelo-de-dados.md).
-
-## As funções e os requisitos
-
-| Função | Regra | Funcionalidade |
-| --- | --- | --- |
-| `services.saldo()` e `comprometido()` | RN-01 | F1 |
-| `services.validar_emissao()` | RN-01 e RN-02 | F1 |
-| `services.validar_edicao_contrato()` | RN-03 | F1 |
-| `workflow.acoes_permitidas()` | RN-04 | F2 |
-| `services.esta_atrasada()` e `dias_de_atraso()` | RN-05 | F3 |
-| `services.hoje_brasilia()` | dá o "hoje" no horário de Brasília, usado pela RN-02 e pela RN-05 | F1 e F3 |
-
-Referências: SOMMERVILLE (2018), cap. 5 (Modelagem de sistemas); DENNIS, WIXOM e ROTH (2014), classes.
+As funções que fazem as três histórias são `saldo()`, `validar_emissao()` e `validar_edicao_contrato()` (F1), `acoes_permitidas()` (F2) e `esta_atrasada()` e `dias_de_atraso()` (F3).

@@ -1,21 +1,24 @@
 # A01 · Termo de Abertura do Projeto
 
-O Termo de Abertura (TAP) autoriza o projeto e diz quem decide (Sommerville, 2018, seção 23.2.1; Vargas, 2018). Ele resume, numa tabela, o porquê do projeto, o objetivo, o escopo, os marcos e os riscos iniciais.
+O Termo de Abertura é o documento que autoriza o projeto e diz quem decide (VARGAS, 2018). A gente montou esta versão no plano de 01/12. O que mudou depois disso está no [registro de mudanças](A10-registro-de-mudancas.md).
 
-Esta é a linha de base de 01/12/2026, tirada do plano do grupo. O que mudou depois está no [A10](A10-registro-de-mudancas.md). Grupo: Felipe Moura (gerente do projeto), Gabriel Guimarães, Matheus Santiago e Vitor Zago.
+- Nome do projeto: OS_OFB_CEUB, Release 2.0 "Saldo, prazos e pendências" (Opção A: evolução do OS/OFB).
+- Patrocinador: professor Uender Amaral (Engenharia de Software, CEUB).
+- Gerente do projeto: Felipe.
+- Grupo: Felipe Moura Franzo, Gabriel Guimarães de Souza, Matheus Santiago Valadares Fonseca e Vitor Zago Pontes Morais.
+- Justificativa: o OS/OFB de sala deixa emitir ordem acima do saldo e fora da vigência, não avisa atraso e não mostra a cada fiscal o que depende dele.
+- Objetivo: publicar a v2.0.0 com F1, F2 e F3, os defeitos obrigatórios corrigidos e os testes verdes no pipeline, com 70% ou mais de cobertura em app.py e models.py, até 06/12/2026.
+- Entregas: o sistema na tag v2.0.0, os testes e o pipeline, os documentos de gestão, projeto e sustentação, as Fichas 1 a 10 e a apresentação de 07/12.
+- Fora do escopo: glosa com valor, cancelamento de ordem, fiscais por contrato, anexos, PDF, e-mail, segregação de funções e publicação na nuvem.
+- Marcos: Planejamento (02/12), Construção e v2.0.0-rc1 (04/12), Entrega e v2.0.0 (05/12) e Defesa (07/12).
+- Premissas: equipe de 4, Flask e SQLite mantidos, Python 3.12 e todo mundo com conta no GitHub.
+- Restrições: seis dias de trabalho (01 a 06/12), apresentação de uns 15 minutos com os quatro e envio no AVA até 07/12.
+- Riscos iniciais: prazo curto, demonstração falhar, alguém ficar indisponível e máquinas diferentes. Os principais estão no [A07](A07-riscos.md).
+- Critério de sucesso: prazo cumprido, critérios de aceitação atendidos, pipeline verde, grupo coeso e aceite do professor (SOMMERVILLE, 2018).
+- Aprovação: do professor Uender Amaral, pedida na defesa de 07/12 junto com o [aceite](A11-termo-de-aceite.md).
 
-| Campo | Conteúdo |
-| --- | --- |
-| Nome do projeto | OS_OFB_CEUB · Release 2.0 "Saldo, prazos e pendências" (Ciclo 2, opção A: evolução do OS/OFB) |
-| Patrocinador | Professor Uender Amaral (Engenharia de Software, CEUB) |
-| Gerente do projeto | Felipe Moura |
-| Justificativa | O OS/OFB usado em sala aceita ordens acima do valor do contrato e fora da vigência, não avisa atrasos e obriga cada fiscal a procurar, status por status, o que depende dele. |
-| Objetivo (SMART) | Publicar a v2.0.0 com F1, F2 e F3, os defeitos obrigatórios (D01 a D08) corrigidos e a suíte verde no pipeline, com pelo menos 70% de cobertura em app.py e models.py, até 06/12/2026. |
-| Entregas (entregáveis) | Sistema evoluído (tag v2.0.0) · suíte de testes e pipeline · documentação de gestão, de projeto (diagramas e ADRs) e de sustentação (README e roteiro de retomada) · Fichas 1 a 10 · apresentação de 07/12 |
-| Fora do escopo | Glosa com valor, cancelamento de OS/OFB, fiscais designados por contrato, anexos, termos em PDF, notificações por e-mail, segregação de funções (D21) e publicação na nuvem |
-| Marcos | It1 · Planejamento (qua 02/12) · It2 · Construção e tag v2.0.0-rc1 (sex 04/12) · It3 · Entrega, teste de retomada e tag v2.0.0 (sáb 05/12) · Ensaio (dom 06/12) · Defesa final (seg 07/12) |
-| Premissas | Equipe de 4, aceita pelo professor; Flask e SQLite mantidos (ADR-001); Python 3.12; todos com conta no GitHub |
-| Restrições | Seis dias (01 a 06/12); apresentação de 15 minutos com os quatro integrantes; envio no AVA até 07/12, às 23:59 |
-| Riscos iniciais | Prazo curto (R1), demonstração falhar (R2), integrante indisponível (R3) e máquinas diferentes (R4); todos no [A07](A07-riscos.md) |
-| Critério de sucesso | Prazo cumprido, critérios de aceitação de F1, F2 e F3 atendidos, pipeline verde, grupo coeso e aceite do professor (Sommerville, 2018, p. 607) |
-| Aprovação | Professor Uender Amaral, patrocinador: a aprovação é pedida na defesa de 07/12, junto com o aceite ([A11](A11-termo-de-aceite.md)) |
+Para quem chegou agora: F1 é o saldo e a vigência na emissão, F2 é a tela Minhas pendências e F3 é o alerta de atraso.
+
+Na prática, a v2.0.0 saiu em 04/12, um dia antes do marco. O envio no AVA é individual: cada um manda o mesmo pacote pela própria conta.
+
+Ainda falta: a aprovação do professor, que a gente pede na defesa de 07/12.
