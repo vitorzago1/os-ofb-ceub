@@ -59,7 +59,7 @@ def test_rn02_prazo_igual_a_hoje_passa_e_ontem_bloqueia():
 def test_rn02_prazo_igual_ao_fim_passa_e_o_dia_seguinte_bloqueia():
     contrato = contrato_de_teste(fim=date(2026, 12, 31))
     assert validar_emissao(contrato, Decimal("1.00"), date(2026, 12, 31), HOJE) == []
-    erros = validar_emissao(contrato, Decimal("1.00"), date(2027, 1, 15), HOJE)
+    erros = validar_emissao(contrato, Decimal("1.00"), date(2027, 1, 1), HOJE)
     assert erros == ["O prazo passa do fim da vigência do contrato (31/12/2026)."]
 
 
