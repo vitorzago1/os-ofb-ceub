@@ -1,8 +1,8 @@
 # A06 · Responsabilidades e matriz RACI
 
-A RACI mostra quem responde por cada parte do trabalho. O grupo definiu o tema, as regras e as prioridades, e usou o Claude como ferramenta de apoio no código, nos testes e nos textos. A tabela mostra quem acompanha cada parte e pode responder por ela.
+A RACI ajuda a saber com quem falar quando surge uma dúvida ou quando uma entrega trava. Ela mostra quem responde por cada resultado, quem participa do trabalho, quem precisa ser consultado e quem fica informado.
 
-Como ler: A é quem responde pela parte e defende ela na apresentação (só um A por linha); R acompanha junto; C é consultado antes; I é informado depois.
+Como ler: A é quem responde pelo resultado daquela parte (só um A por linha); R acompanha junto; C é consultado antes; I é informado depois.
 
 | Entrega | Felipe | Gabriel | Matheus | Vitor |
 | --- | --- | --- | --- | --- |
@@ -17,6 +17,4 @@ Como ler: A é quem responde pela parte e defende ela na apresentação (só um 
 
 O professor fica como informado em todas as linhas e é quem dá o aceite final, no [termo de aceite](A11-termo-de-aceite.md).
 
-Cada um tem um par de apoio para estudar a parte do outro: Felipe com Gabriel, e Matheus com Vitor. Na apresentação, cada um fala da parte em que é A, como está na [divisão das falas](../08-apresentacao-e-defesa/02-roteiro-e-divisao-das-falas.md).
-
-Com 4 pessoas são 12 vias de comunicação, pela conta n × (n − 1) (SOMMERVILLE, 2018), que é a mesma da planilha do Kit. Essa conta separa os dois sentidos: o Felipe falando com o Gabriel é uma via, e o Gabriel falando com o Felipe é outra. Se contar só os pares de pessoas, sem separar o sentido, são 6 canais, pela conta n × (n − 1) ÷ 2. É um tamanho de grupo que funciona, mas mesmo assim o plano previa um quadro só e uma reunião curta por dia, como está no [plano de comunicação](A08-comunicacao.md).
+Com 4 pessoas, são 12 vias se a gente contar os dois sentidos de cada conversa, pela fórmula n × (n − 1) (SOMMERVILLE, 2018), que é a mesma da planilha do Kit. Contando só os pares, são 6 canais, pela fórmula n × (n − 1) ÷ 2. É um tamanho de grupo que funciona, mas mesmo assim o plano previa um quadro só e uma reunião curta por dia, como está no [plano de comunicação](A08-comunicacao.md).

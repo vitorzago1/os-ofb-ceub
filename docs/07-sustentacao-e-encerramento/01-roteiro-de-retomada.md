@@ -18,6 +18,8 @@ Se a versão nova der problema, é só voltar a tag (`git checkout v2.0.0-rc1` o
 
 O backup é uma cópia do `os_ofb.db`, feita com o sistema parado. Se o banco estragar ou ficar cheio de dados de teste, apague o arquivo e rode o seed de novo.
 
+Quem quiser conferir a entrega pode começar pela tag `v2.0.0`. Ela aponta para a versão usada na apresentação. Já a `main` também pode ter revisões feitas depois, como ajustes nos textos. A tag ajuda a equipe a voltar para a mesma versão sempre que precisar conferir um resultado.
+
 ## Riscos de manutenção
 
 - Chave secreta padrão e senhas de demonstração na tela de login. Sempre crie o `.env` com uma `SECRET_KEY` própria e não use esses usuários fora da aula. A correção ficou para a 2.1.
@@ -32,11 +34,19 @@ Os outros defeitos que ficaram abertos estão nas issues do GitHub.
 
 ## O teste de retomada (04/12)
 
-O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A gente não conseguiu organizar isso a tempo, então o teste foi feito num clone novo, a pedido do Vitor. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
+O Caderno pede que um colega de outra equipe suba o sistema sozinho, só com a documentação. A verificação feita até aqui rodou em uma cópia nova do repositório, seguindo o README. A retomada por outra equipe ainda precisa ser confirmada. Essa troca está registrada no [registro de mudanças (A10)](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md).
 
-No teste, a `v2.0.0-rc1` foi clonada em uma pasta vazia de um Mac com Python 3.12 e com o cache do pip vazio. O teste seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
+Nesse teste, a `v2.0.0-rc1` foi clonada em uma pasta vazia de um Mac com Python 3.12 e com o cache do pip vazio. O teste seguiu só o README. O sistema subiu em 14 segundos, o `/health` respondeu ok, o roteiro da demonstração funcionou no navegador e a suíte de testes passou inteira. O único achado foi o 403 que aparece se você abrir o endereço antes do `Running on` (é o AirPlay respondendo), e o README passou a avisar. Como deu certo, a rc1 virou a `v2.0.0`.
 
 Sendo honestos: isso mostra que o README basta para subir o sistema do zero, mas não mostra que uma pessoa de fora entende o projeto sem ajuda. Se der tempo até a defesa, a gente repete com um colega de outra equipe.
+
+## Como registrar a retomada por outra equipe
+
+O colega pode começar pelo README da versão 2.0.0 e usar uma cópia de demonstração. O combinado é seguir a documentação e anotar em qual passo precisou de ajuda.
+
+A evidência deve mostrar a versão do Python e a tag usadas, a resposta da rota `/health` e o resultado de uma regra da demonstração. Por exemplo, a emissão de R$ 6.000,00 deve ser bloqueada no contrato com saldo de R$ 5.000,00.
+
+Quando a verificação acontecer, o Vitor registra no [A11](../06-gerenciamento-do-projeto/A11-termo-de-aceite.md) a data, o ambiente, o resultado e o link das evidências. A confirmação por outra equipe segue pendente.
 
 ## Quem responde por cada parte
 

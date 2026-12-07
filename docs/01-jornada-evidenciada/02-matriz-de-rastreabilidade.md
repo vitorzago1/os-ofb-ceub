@@ -17,3 +17,5 @@ Na matriz, dá para seguir cada história e cada regra até o código, o teste q
 As histórias completas, com os critérios de aceitação, estão em [histórias de usuário](../02-processo-e-requisitos/03-historias-de-usuario.md). Os defeitos corrigidos, cada um com o teste que prova a correção, estão no [registro de defeitos](../05-qualidade-e-testes/04-registro-de-defeitos.md).
 
 O ajuste no limite de tentativas de login e a separação de funções ficaram para depois e seguem sem teste nesta entrega. Hoje o admin pode fazer todas as etapas, inclusive as da contratada. Cada teste aponta para uma linha da matriz ou para um defeito registrado. Quando alguém abrir um PR com regra nova, acrescenta a linha na matriz no mesmo PR.
+
+Um exemplo desse caminho é a regra do saldo. A história da issue #25 explica o problema do gestor. Na matriz, a linha do F1 (saldo do contrato) aponta para a validação no código, para o teste que tenta emitir acima do saldo e para o PR #29, que trouxe a mudança. Assim dá para conferir a regra desde o pedido até o resultado.

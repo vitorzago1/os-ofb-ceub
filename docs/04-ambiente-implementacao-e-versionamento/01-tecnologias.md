@@ -12,6 +12,5 @@ Todas as versões ficam fixas no `requirements.txt`, no `requirements-dev.txt` e
 - Git e GitHub: o histórico, as branches, os pull requests, as issues dos defeitos e as releases.
 - GitHub Actions: roda os testes sozinho a cada pull request e a cada push na `main`.
 - VS Code: o editor que o guia de Git indica para mexer nos arquivos e resolver conflitos.
-- Claude Code foi a ferramenta de IA usada como apoio no código, nos testes e nos textos, pela conta do Vitor.
 
 Também usamos o ruff para conferir o estilo do código na máquina (ele saiu do pipeline para simplificar) e o python-dotenv para o `config.py` ler o arquivo `.env`.

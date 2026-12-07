@@ -9,6 +9,8 @@
 - Abra sempre `http://127.0.0.1:5000` (ou `:5001`), e só depois do `Running on` no terminal.
 - Deixe duas janelas abertas: a normal com o usuário `gestor` e a anônima com o `fiscaltec`. As senhas aparecem na tela de login.
 
+Antes de clicar, o Matheus diz o resultado esperado: a ordem de R$ 6.000,00 deve ser recusada porque no CT-002/2026 sobram R$ 5.000,00. Depois, o aviso da tela confirma o resultado.
+
 ## Os cinco passos
 
 1. Como gestor, abra Contratos: o CT-002/2026 vale R$ 100.000,00, tem R$ 95.000,00 comprometidos e R$ 5.000,00 de saldo (F1).

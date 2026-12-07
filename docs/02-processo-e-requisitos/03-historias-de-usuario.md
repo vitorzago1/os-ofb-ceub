@@ -50,3 +50,5 @@ Critérios de aceitação:
 4. O painel mostra o contador "Atrasadas", e a lista tem o filtro "Só atrasadas".
 
 Os testes estão em `tests/test_f3_atraso.py`.
+
+A vigência do contrato e o prazo de entrega são coisas diferentes. Se o prazo escolhido está fora da vigência, a ordem é bloqueada na emissão. Se uma ordem já foi emitida e a entrega passa do prazo, ela aparece como atrasada enquanto segue com status Emitida. A tela de pendências responde a outra pergunta: qual papel pode agir agora?

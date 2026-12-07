@@ -74,3 +74,5 @@ Alguns valores não ficam em tabela nenhuma: são calculados na hora, a partir d
 - Pendência de um papel: o status atual tem ação para o papel no `TRANSITIONS` (`workflow.acoes_permitidas()`).
 
 Os valores em dinheiro são somados em `Decimal`, com 2 casas, porque o SQLite guarda número em ponto flutuante e a soma direta poderia errar centavos. Datas e horas são gravadas em UTC e mostradas no horário de Brasília.
+
+Na prática, uma emissão aprovada liga a ordem a um contrato. As etapas de fiscalização ficam no histórico da ordem e a auditoria registra a ação. Para mostrar o saldo, o sistema consulta os valores que já estão no banco e faz a conta na hora. Foi possível aproveitar as tabelas existentes para incluir as três melhorias.

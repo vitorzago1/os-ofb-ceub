@@ -1,8 +1,6 @@
 # Perguntas e respostas
 
-Para se preparar, vale revisar também o Método de Avaliação do professor Uender Amaral, o Caderno de Dinâmicas das Fichas 1 a 10 e o Kit de Artefatos A01 a A12 da Aula 10.
-
-A maioria das perguntas abaixo veio do Caderno de Dinâmicas. Se bater dúvida na defesa, a gente pode dizer "não sei responder com segurança agora, posso conferir e trazer depois". A ideia é responder com o que conseguimos explicar e comprovar.
+A maioria das perguntas abaixo veio do Caderno de Dinâmicas.
 
 **Por que esse tema?**
 Saldo, prazo e pendências são problemas reais de contrato público, têm base na Lei 14.133 e cabiam em seis dias sem mexer na esteira de fiscalização.
@@ -29,7 +27,7 @@ Quase todo teste leva no nome o código da regra ou do defeito, como `test_rn01_
 Manter Flask e SQLite num monólito (ADR-001), porque trocar o banco ou o framework depois mexeria em modelos, rotas e testes (SOMMERVILLE, 2018, cap. 6).
 
 **Que evidência mostra que a aplicação está funcionando agora?**
-A rota `/health` responde ok com a versão 2.0.0, o pipeline da main está verde e o teste que roda o roteiro da demonstração passa. No teste de retomada de 04/12, feito em um clone novo, o sistema subiu em 14 segundos.
+A rota `/health` responde ok com a versão 2.0.0, o pipeline da main está verde e o teste que roda o roteiro da demonstração passa. No teste de retomada de 04/12, rodado em um clone novo, o sistema subiu em 14 segundos.
 
 **E se a implantação falhar no meio?**
 A publicação é manual, pelo README. Se der errado, volta-se para a tag anterior (`v2.0.0-rc1` ou `v1.0.0`), e o mesmo banco funciona nas duas, porque a 2.0 não mudou as tabelas.
@@ -50,10 +48,27 @@ Sem segregação de funções (o admin faz tudo), senhas de demonstração na te
 A configuração insegura por padrão: quem publicar sem `.env` usa uma chave conhecida. A ação é o sistema não subir sem `SECRET_KEY` fora da demonstração, prevista para a 2.1.
 
 **Que documentação permite retomar o projeto sem ajuda?**
-O README, o roteiro de retomada, o CHANGELOG e os ADRs. No teste de retomada, o README foi suficiente para subir o sistema. Para saber como alguém de fora se sai com a documentação, ainda faltava o teste com outra equipe.
+O README, o roteiro de retomada, o CHANGELOG e os ADRs. No teste em um clone novo, o README foi suficiente para subir o sistema. Para saber como alguém de fora se sai com a documentação, ainda faltava o teste com outra equipe.
 
 **Qual foi a maior dificuldade?**
 O Git. Teve merge sem aprovação no PR 0 e em cinco PRs do dia 4, e a gente passou a juntar tudo por uma conta só, com o pipeline verde.
 
 **O sistema está pronto para produção?**
 Não, é didático. As limitações estão no README: senhas de demonstração, sem segregação de funções e SQLite.
+
+## Perguntas sobre as decisões do projeto
+
+**Como uma regra sai do BPMN e chega ao teste?**
+No BPMN, a emissão só segue depois da conferência de saldo e vigência. Na [matriz de rastreabilidade](../01-jornada-evidenciada/02-matriz-de-rastreabilidade.md) (Ficha 3), a linha do F1 liga essa verificação ao `services.py`, aos testes `test_rn01` e ao PR #29. Essa ligação é a rastreabilidade que Ian Sommerville explica em Engenharia de software, capítulo 4.
+
+**Por que separar as regras em uma camada?**
+O `app.py` cuida das rotas e os módulos de regras ficam separados. Dá para testar o saldo ou o atraso sem abrir o navegador. O ADR-002 justifica a divisão com Ian Sommerville, Engenharia de software, capítulo 6.
+
+**Por que o bloco H está no caminho crítico?**
+O ensaio e o envio (I) precisam dos slides e dos documentos de H. H está no dia 05/12 e I no dia 06/12. Pelas datas do plano, se H atrasar, falta tempo para a etapa seguinte. A ligação está no [A04](../06-gerenciamento-do-projeto/A04-cronograma.md).
+
+**O que os 93% de cobertura mostram?**
+Mostram quanto do código medido, incluindo os caminhos das condições, foi percorrido nos testes. No caso do saldo, a evidência que interessa é que a ordem acima do disponível foi bloqueada. A execução do GitHub Actions registrou 95 testes passando.
+
+**O que falta para outra equipe assumir o sistema?**
+O README, as notas da versão e os três ADRs já permitem começar. O sistema subiu em um clone novo seguindo o README. A confirmação por alguém de outra equipe e o aceite formal ficam registrados no A11 quando acontecerem.

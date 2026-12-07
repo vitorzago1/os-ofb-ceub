@@ -2,7 +2,7 @@
 
 Os testes ficam na pasta `tests/` e rodam com o pytest. Eles usam um banco em memória, criado do zero em cada teste, e não mexem no `os_ofb.db`.
 
-Nessa etapa, entraram os testes das regras definidas pelo grupo, pela conta do Vitor no GitHub.
+Os casos verificam as regras definidas pelo grupo. Os resultados de cada execução automática ficam na aba Actions do GitHub.
 
 ## Como rodar
 
@@ -13,7 +13,9 @@ pytest --cov
 
 ## Resultado
 
-São 95 testes, e todos passam, na máquina e no GitHub Actions. A cobertura total é de 93%, contando linhas e ramos (cada `if` pelos dois caminhos). Por arquivo:
+A execução automática está disponível no [GitHub Actions](https://github.com/vitorzago1/os-ofb-ceub/actions/runs/47704096382), com o teste da demonstração e o relatório de cobertura.
+
+Na execução conferida no GitHub Actions, os 95 testes passaram e a cobertura ficou em 93%. O relatório conta também os caminhos de cada condição. Por arquivo:
 
 - `app.py`: 90%
 - `config.py`: 100%

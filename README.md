@@ -58,7 +58,7 @@ pip install -r requirements-dev.txt
 pytest --cov
 ```
 
-São 95 testes, com 93% de cobertura. Os testes seguem as regras que o grupo definiu. A cada PR, o GitHub Actions roda a suíte.
+Na [execução conferida no GitHub Actions](https://github.com/vitorzago1/os-ofb-ceub/actions/runs/47704096382), os 95 testes passaram e a cobertura ficou em 93%. A suíte roda automaticamente a cada PR.
 
 ## Limitações
 
