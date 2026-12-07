@@ -70,6 +70,7 @@ Na [execução conferida no GitHub Actions](https://github.com/vitorzago1/os-ofb
 ## Documentação
 
 - [Índice da documentação](docs/README.md), com cada item do checklist do professor e o arquivo que responde por ele
+- [Quadro Kanban no GitHub Projects](https://github.com/users/Felipemourafranzo/projects/1), ligado às issues e aos PRs do repositório
 - [Roteiro da demonstração](docs/08-apresentacao-e-defesa/03-demonstracao.md)
 - [Guia de Git](docs/04-ambiente-implementacao-e-versionamento/04-guia-git-passo-a-passo.md)
 - [Roteiro de retomada](docs/07-sustentacao-e-encerramento/01-roteiro-de-retomada.md), para quem for continuar o projeto

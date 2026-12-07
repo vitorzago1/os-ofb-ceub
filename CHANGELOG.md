@@ -15,6 +15,7 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 - Revisão do pacote pelo Felipe: a frase dos prints da parte 4 deixa claro que foi a mesma máquina, numa pasta nova, e o quadro Kanban fica sem item em Fazendo (PR #49).
 - Plano B fora da demonstração: depois que o roteiro da demonstração ficou sem o Plano B (commit do Gabriel), ele saiu também das falas, dos riscos e do registro de mudanças, na M16 (PR #50).
 - Word da entrega juntados pelo Felipe, com os acréscimos do Gabriel: as unidades U1 a U7 na linha do tempo, o esboço de referência das telas, como registrar a retomada por outra equipe e perguntas sobre as decisões do projeto. O roteiro dos slides ficou sem as orientações internas do grupo, e o uso de IA fica declarado no README (PR #51).
+- Link do quadro Kanban no GitHub Projects no README, no índice da documentação e no quadro Kanban (PR #52).
 
 ## [2.0.0] - 2026-12-04
 

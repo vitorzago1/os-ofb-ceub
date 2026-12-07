@@ -24,4 +24,6 @@ Depois do merge do PR #50, ficaram zero itens em Fazendo e zero em Em revisão. 
 
 Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A aba foi preenchida de uma vez em 04/12 a partir do histórico do GitHub. As atualizações vieram depois, junto com outros PRs de documentação. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
 
+O mesmo quadro também está no GitHub Projects, ligado às issues e aos PRs do repositório: [OS/OFB 2.0 · Quadro Kanban](https://github.com/users/Felipemourafranzo/projects/1). Ele foi montado em 06/12 a partir do histórico do GitHub e tem uma coluna a mais, Próximas versões, com as 8 issues que ficaram em aberto de propósito para a 2.1 e a 3.0, como está no CHANGELOG. Esse quadro fica fora do git, na conta do Felipe, porque o GitHub só deixa ligar à aba Projects um quadro do mesmo dono do repositório.
+
 Uma coisa não bateu de primeira entre o quadro e o GitHub. Os PRs #30 a #32 foram juntados nas branches da pilha, e não na main, então o GitHub não fechou sozinho as issues que eles corrigiam (#11, #12, #14, #15, #16, #18, #26 e #27). Elas foram fechadas à mão em 04/12, à noite. A issue #8 continua aberta de propósito, porque o defeito do acesso da contratada ficou só em parte.
