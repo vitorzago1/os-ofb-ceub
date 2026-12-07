@@ -17,4 +17,6 @@ O Ciclo 1 foi feito em sala e no AVA, sobre o OS/OFB do professor, que é a `v1.
 - O melhor exemplo desse avanço é o problema do scrypt. O Vitor encontrou o defeito em 03/11. Ele virou a issue #1 em 01/12 e foi fechado pelo PR #23 em 03/12. Desde então, o GitHub Actions roda os testes em todo PR.
 - Maior lacuna a tratar no Ciclo 2: não havia repositório do grupo, pipeline nem plano de gestão, e o sistema não conferia saldo nem vigência ao emitir uma ordem. O Ciclo 2 tratou as duas coisas.
 
+A [linha do tempo](../01-jornada-evidenciada/01-linha-do-tempo.md) liga U1 a U7 às evidências da versão 2.0. Os comprovantes do Ciclo 1 continuam registrados nesta ficha.
+
 Ainda falta: as entregas do Ciclo 1 de Felipe, Gabriel e Matheus (atividade, data e onde estão no AVA).

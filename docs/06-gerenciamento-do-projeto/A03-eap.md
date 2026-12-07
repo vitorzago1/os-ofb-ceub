@@ -24,7 +24,7 @@ Os números inteiros são os seis pacotes principais e os números com ponto sã
 Depois do plano, três coisas mexeram na EAP, e todas estão no [registro de mudanças](A10-registro-de-mudancas.md):
 
 - o defeito do acesso da contratada ficou só em parte (issue #8 aberta);
-- o teste de retomada foi feito em um clone novo, sem a participação de uma pessoa de outra equipe;
+- o teste de retomada rodou em um clone novo. A validação com outra equipe ficou pendente;
 - o vídeo de reserva da demonstração saiu do pacote de defesa.
 
 O critério do pacote 2.2 não foi cumprido: os diagramas vieram depois do código, e isso virou uma das [lições aprendidas](A12-licoes-aprendidas.md).

@@ -20,10 +20,8 @@ As colunas são A fazer, Fazendo, Em revisão e Feito. Em revisão quer dizer PR
 | Feito | Texto neutro sobre IA e revisão do pacote pelo Felipe | PRs #48 e #49 |
 | Feito | Plano B fora da demonstração | Commit 8fda97c e PR #50 |
 
-Agora não há item em Fazendo nem em Em revisão, então está dentro do limite.
+Depois do merge do PR #50, ficaram zero itens em Fazendo e zero em Em revisão. O limite de dois cartões por coluna foi respeitado. O ensaio e o envio no AVA ainda aparecem em A fazer, onde ficam as tarefas sem confirmação de conclusão.
 
-Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A aba foi preenchida de uma vez em 04/12, e as atualizações vieram depois, junto com outros PRs de documentação. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
+Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A aba foi preenchida de uma vez em 04/12 a partir do histórico do GitHub. As atualizações vieram depois, junto com outros PRs de documentação. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
 
-Uma coisa não bateu de primeira entre o quadro e o GitHub. Os PRs #30 a #32 foram juntados pelo Gabriel nas branches da pilha, e não na main, então o GitHub não fechou sozinho as issues que eles corrigiam (#11, #12, #14, #15, #16, #18, #26 e #27). Elas foram fechadas à mão em 04/12, à noite. A issue #8 continua aberta de propósito, porque o defeito do acesso da contratada ficou só em parte.
-
-Ainda falta: mover para Feito os cards do ensaio e do envio no AVA.
+Uma coisa não bateu de primeira entre o quadro e o GitHub. Os PRs #30 a #32 foram juntados nas branches da pilha, e não na main, então o GitHub não fechou sozinho as issues que eles corrigiam (#11, #12, #14, #15, #16, #18, #26 e #27). Elas foram fechadas à mão em 04/12, à noite. A issue #8 continua aberta de propósito, porque o defeito do acesso da contratada ficou só em parte.

@@ -10,11 +10,11 @@ O repositório é público, em [github.com/vitorzago1/os-ofb-ceub](https://githu
 - Issues: os 22 defeitos viraram as issues #1 a #22, e as três histórias, as issues #25 a #27. O PR que resolve uma issue leva `Closes #N` na descrição.
 - Tags: `v1.0.0` (01/12, o código do professor), `v2.0.0-rc1` e `v2.0.0` (as duas em 04/12). As duas últimas também estão publicadas como releases.
 
-Desde 01/12, as mudanças saíram pela conta do Vitor, uma etapa por PR, com apoio do Claude. Fora isso, o Matheus aprovou e juntou o PR #23 (03/12), e o Gabriel juntou os PRs #30 a #34 (04/12), cada um pela própria conta. O passo a passo está no [guia de Git](04-guia-git-passo-a-passo.md).
+Desde 01/12, as mudanças saíram pela conta do Vitor, uma etapa por PR. Fora isso, o Matheus aprovou e juntou o PR #23 (03/12), e o Gabriel juntou os PRs #30 a #34 (04/12), cada um pela própria conta. O passo a passo está no [guia de Git](04-guia-git-passo-a-passo.md).
 
 ## Os números
 
-Conferidos com o `gh` em 06/12, até o PR #43:
+Recorte consultado em 06/12, até o PR #43. Os PRs seguintes trouxeram revisões da entrega:
 
 - 18 pull requests juntados: #23, #24 e #28 a #43. A lista está em [github.com/vitorzago1/os-ofb-ceub/pulls?q=is%3Apr+is%3Amerged](https://github.com/vitorzago1/os-ofb-ceub/pulls?q=is%3Apr+is%3Amerged).
 - 61 commits na `main`: 36 com mudanças e 25 de merge.

@@ -1,6 +1,6 @@
 # Guia de Git: passo a passo
 
-Desde 04/12, todas as mudanças passaram pela conta do Vitor no GitHub. Todo mundo do grupo precisa saber explicar o caminho de um PR. O passo a passo abaixo também serve para quem pegar o projeto depois.
+Desde 04/12, as mudanças passaram pela conta do Vitor no GitHub. Todo mundo do grupo precisa saber explicar o caminho de um PR. O passo a passo abaixo também serve para quem pegar o projeto depois.
 
 ## Para baixar e rodar
 

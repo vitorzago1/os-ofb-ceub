@@ -2,7 +2,7 @@
 
 Projeto Integrador de Engenharia de Software (CEUB, Prof. Uender Amaral): Release 2.0 "Saldo, prazos e pendências" do OS/OFB. Grupo: Felipe Moura, Gabriel Guimarães, Matheus Santiago e Vitor Zago.
 
-O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema, as regras e as prioridades. O Claude foi usado como ferramenta de apoio no código, nos testes e nos textos, e as mudanças passaram pela conta do Vitor. O que cada integrante fez está no [README](../README.md#uso-de-ia).
+O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema, as regras e as prioridades. O uso de IA está declarado no [README](../README.md#uso-de-ia).
 
 ## Índice
 
@@ -41,7 +41,7 @@ O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema,
   - [ADR-001](07-sustentacao-e-encerramento/02-adrs/ADR-001-flask-sqlite-monolito-em-camadas.md), [ADR-002](07-sustentacao-e-encerramento/02-adrs/ADR-002-regras-numa-camada-de-servico.md) e [ADR-003](07-sustentacao-e-encerramento/02-adrs/ADR-003-saldo-e-atraso-calculados-na-consulta.md)
 - 08 · Apresentação e defesa
   - [Slides](08-apresentacao-e-defesa/01-slides.md) (e o [PDF](08-apresentacao-e-defesa/01-slides.pdf))
-  - [Roteiro e divisão das falas](08-apresentacao-e-defesa/02-roteiro-e-divisao-das-falas.md)
+  - [Roteiro dos slides](08-apresentacao-e-defesa/02-roteiro-e-divisao-das-falas.md)
   - [Demonstração](08-apresentacao-e-defesa/03-demonstracao.md)
   - [Perguntas e respostas](08-apresentacao-e-defesa/04-perguntas-e-respostas.md)
   - [Referências](08-apresentacao-e-defesa/05-referencias.md)
@@ -55,10 +55,10 @@ O projeto avançou por etapas, e cada etapa virou um PR. O grupo decidiu o tema,
 | --- | --- |
 | 1 · Jornada evidenciada | linha do tempo (Ficha 1) e matriz de rastreabilidade (Ficha 3) |
 | 2 · Processo e requisitos | BPMN, histórias com critérios, backlog MoSCoW e modelo de desenvolvimento (pasta 02) |
-| 3 · Projeto do sistema | arquitetura, modelo de dados, UML e protótipo (pasta 03) |
+| 3 · Projeto do sistema | arquitetura, modelo de dados, UML e protótipo (pasta 03); esboço de referência no fim do [protótipo de interface](03-projeto-do-sistema/07-prototipo-de-interface.md) |
 | 4 · Ambiente, implementação e versionamento | README da raiz, pasta 04, e os commits, PRs e tags no GitHub |
 | 5 · Qualidade e testes | pasta 05, a aba Actions e as issues #1 a #22 |
 | 6 · Gerenciamento | A01 a A12, quadro Kanban, burndown e planilha (pasta 06) |
 | 7 · Sustentação e encerramento | release `v2.0.0`, CHANGELOG, ADRs, roteiro de retomada, A11 e A12; Fichas 4 e 8 |
-| 8 · Apresentação e defesa | pasta 08; Fichas 5 e 6 |
+| 8 · Apresentação e defesa | pasta 08; Fichas 5 e 6; perguntas sobre as decisões do projeto no fim das [perguntas e respostas](08-apresentacao-e-defesa/04-perguntas-e-respostas.md) |
 | Checklist de entrega | Ficha 10 |

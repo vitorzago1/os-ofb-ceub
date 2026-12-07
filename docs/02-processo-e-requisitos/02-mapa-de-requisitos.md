@@ -1,6 +1,6 @@
 # Mapa de requisitos
 
-A gente começa por um problema e segue as setas até a história, a regra e o teste que confere aquela regra. O mapa também indica os defeitos corrigidos junto com cada história. Nessa etapa, o desenho foi feito em Mermaid no lugar do Miro. Assim ele fica ao lado do código e abre direto no GitHub.
+A gente começa por um problema e segue as setas até a história, a regra e o teste que confere aquela regra. O mapa também indica os defeitos corrigidos junto com cada história. Nessa etapa, a gente usou Mermaid no lugar do Miro e deixou o desenho ao lado do código, onde abre direto no GitHub.
 
 ```mermaid
 flowchart LR

@@ -1,6 +1,6 @@
 # Protótipo de interface
 
-Estas telas não foram desenhadas antes do código: são capturas do sistema pronto, tiradas em 04/12 com os dados de demonstração (`flask --app app seed`). O plano era ter o protótipo antes do primeiro PR de funcionalidade, mas a construção passou na frente, e isso virou uma das [lições aprendidas](../06-gerenciamento-do-projeto/A12-licoes-aprendidas.md). Os dados são criados a partir da data do dia, então no dia da apresentação as telas mostram o mesmo cenário.
+As telas abaixo mostram capturas do sistema pronto, tiradas em 04/12 com os dados de demonstração (`flask --app app seed`). O plano era ter o protótipo antes do primeiro PR de funcionalidade, mas a construção passou na frente, e isso virou uma das [lições aprendidas](../06-gerenciamento-do-projeto/A12-licoes-aprendidas.md). Os dados são criados a partir da data do dia, então no dia da apresentação as telas mostram o mesmo cenário.
 
 ![Painel do gestor: 5 ordens, R$ 95.000,00 emitidos e 1 atrasada em destaque](telas/01-painel.jpg)
 
@@ -29,3 +29,13 @@ Minhas pendências: o fiscal técnico vê só as 2 ordens que esperam uma ação
 ![Detalhe da OS-2026-004 com a trilha do processo, da etapa mais nova para a mais antiga](telas/07-trilha-da-ordem.jpg)
 
 Trilha da ordem: cada etapa da OS/OFB, da mais nova para a mais antiga, com quem fez e a hora de Brasília.
+
+## Protótipo de referência da versão 2.0
+
+O esboço usa o cenário da demonstração. Ele liga cada história à tela onde a pessoa toma uma decisão ou vê o resultado.
+
+![Esboço com as telas Emitir OS/OFB, Minhas pendências e Atrasadas, usando o cenário da demonstração](telas/08-esboco-de-referencia.png)
+
+Esboço feito após a implementação para as histórias F1, F2 e F3.
+
+No formulário, a emissão também é bloqueada quando o prazo cai fora da vigência. Na lista de atrasadas, só entram ordens que seguem no status Emitida e já passaram do prazo. Os critérios completos ficam nas [histórias de usuário](../02-processo-e-requisitos/03-historias-de-usuario.md).

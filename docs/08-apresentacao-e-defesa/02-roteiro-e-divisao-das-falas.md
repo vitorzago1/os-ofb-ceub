@@ -1,32 +1,12 @@
-# Roteiro e divisão das falas
+# Roteiro dos slides
 
-## Quem fala o quê
-
-| Quem | Slides | Tempo |
-| --- | --- | --- |
-| Felipe | 1 a 5 | 5 min 10 s |
-| Gabriel | 6 a 9 | 3 min 30 s |
-| Matheus | 10 a 12 (demonstração no 11) | 4 min, sendo uns 2 min de demonstração |
-| Vitor | 13 e 14 | 2 min 30 s |
-| Felipe | 15 | 1 min |
-
-Juntando as falas, dá perto de 16 minutos. Isso cabe nos 15 a 20 minutos da rubrica. Depois, o professor faz as perguntas individuais.
-
-Cada um começa pela parte que acompanhou no A06. Como o professor pode perguntar sobre qualquer parte para qualquer integrante, cada pessoa também estuda com seu par: Felipe com Gabriel, e Matheus com Vitor. O ensaio da própria fala é individual.
-
-O plano é apresentar os quatro juntos em 07/12. No sorteio de 10/11, só o Vitor ficou em 07/12, e Felipe, Gabriel e Matheus ficaram em 14/12. Se o professor pedir para seguir o sorteio, cada um apresenta a própria parte na sua data, e a demonstração fica com o Matheus.
-
-## As falas
-
-A divisão segue as notas do PowerPoint. As falas abaixo servem de guia para a apresentação.
-
-### Slide 1 · OS/OFB 2.0 · Felipe (uns 30 s)
+## Slide 1 · OS/OFB 2.0 · Felipe
 
 Olá, professor. A gente é o Felipe, o Gabriel, o Matheus e o Vitor. Nosso trabalho é uma evolução do OS/OFB, o sistema que a gente usou em sala. Na versão 2.0, que a gente chamou de "Saldo, prazos e pendências", implementamos três melhorias: o bloqueio da emissão por saldo e vigência, a tela Minhas pendências e o alerta de atraso. Fizemos isso tirando as regras de negócio das rotas e colocando numa camada própria, com testes automáticos que rodam no GitHub a cada mudança.
 
 Eu começo com o problema e com a organização do grupo. Depois o Gabriel fala do processo e dos requisitos, o Matheus mostra o sistema funcionando e o Vitor fala dos testes e do GitHub. No final eu volto pra fechar.
 
-### Slide 2 · O que faltava no OS/OFB · Felipe (uns 60 s)
+## Slide 2 · O que faltava no OS/OFB · Felipe
 
 O OS/OFB é o sistema que a gente usou em sala. Ele controla as ordens de serviço e de fornecimento de bens dos contratos de TI de um órgão público. Cada ordem passa por várias etapas e por vários fiscais até ser paga.
 
@@ -40,9 +20,7 @@ Quando a gente estudou o sistema, achou três problemas:
 
 A versão 2.0 resolve esses três pontos.
 
-Se perguntarem: OS é ordem de serviço e OFB é ordem de fornecimento de bens.
-
-### Slide 3 · A versão 2.0: três melhorias · Felipe (uns 60 s)
+## Slide 3 · A versão 2.0: três melhorias · Felipe
 
 Pra cada problema, uma melhoria.
 
@@ -54,15 +32,17 @@ A terceira é o alerta de atraso. A lista e o painel mostram as ordens que já p
 
 A gente escolheu poucas coisas de propósito, porque o prazo era curto. Essa versão está no GitHub como v2.0.0.
 
-### Slide 4 · Como a gente se organizou · Felipe (uns 80 s)
+## Slide 4 · Como a gente se organizou · Felipe
 
 A gente usou uma abordagem híbrida. As datas não podiam mudar, então elas foram planejadas antes. O dia a dia era pra sair de um quadro Kanban. Na prática, a gente acompanhou mais pelas issues e pelos pull requests no GitHub: cada tarefa virou um PR. Sprint não fazia sentido em uma semana. Essa ideia de juntar plano e ágil está no Sommerville.
 
 Na divisão, eu acompanhei a gestão: o Kit de artefatos, o cronograma e os riscos. O Gabriel ficou com o processo, os requisitos e os diagramas. O Matheus acompanhou as três melhorias e a demonstração. E o Vitor ficou com os testes, o GitHub e a entrega.
 
+As mudanças entraram aos poucos. Primeiro vieram o ambiente e o pipeline. Depois entraram as regras de saldo, vigência, pendências e atraso. Os PRs mostram essa sequência e ajudam a entender em que momento cada mudança foi conferida.
+
 Sobre o uso de IA: utilizamos o Claude como ferramenta de apoio no código, nos testes e nos textos. As mudanças feitas com esse apoio passaram pela conta do Vitor no GitHub. O tema, as regras e as prioridades foram definidos pelo grupo.
 
-### Slide 5 · Cronograma e riscos · Felipe (uns 80 s)
+## Slide 5 · Cronograma e riscos · Felipe
 
 O cronograma foi curto. No dia 1º a gente escolheu o tema e montou o repositório com a versão 1.0. Nos dias 2 e 3 veio o planejamento e o pipeline de testes no GitHub. No dia 4 entraram as três melhorias e a versão 2.0.0. No dia 5, documentos, slides e revisão. E hoje é a apresentação.
 
@@ -70,7 +50,7 @@ Dos riscos, esses três eram os que mais preocupavam. O prazo curto: a regra era
 
 Os outros riscos e o cronograma completo estão no Kit de artefatos. Agora passo pro Gabriel.
 
-### Slide 6 · O processo de fiscalização, em BPMN · Gabriel (uns 60 s)
+## Slide 6 · O processo de fiscalização, em BPMN · Gabriel
 
 Esse é o processo de fiscalização de uma ordem, desenhado em BPMN. Cada raia é um papel: o gestor do contrato, a contratada, o fiscal técnico e o fiscal administrativo.
 
@@ -80,7 +60,7 @@ A tela Minhas pendências não aparece aqui porque ela é uma tela, não uma ati
 
 Essa é a primeira parte. A segunda, do recebimento definitivo até o pagamento, não mudou e está no repositório, junto com o desenho de antes.
 
-### Slide 7 · Histórias de usuário e prioridades · Gabriel (uns 60 s)
+## Slide 7 · Histórias de usuário e prioridades · Gabriel
 
 Cada melhoria virou uma história de usuário, no formato "como, quero, para", com critérios de aceitação em Dado, Quando, Então. Aqui está a do saldo. O legal do critério é que ele já diz o teste: com R$ 200 mil emitidos num contrato de R$ 250 mil, uma ordem de R$ 50.000,01 não pode ser gravada.
 
@@ -88,13 +68,13 @@ Pra priorizar, a gente usou MoSCoW. As três melhorias e os defeitos mais graves
 
 As três histórias estão como issues no GitHub, a 25, a 26 e a 27.
 
-### Slide 8 · Casos de uso · Gabriel (uns 45 s)
+## Slide 8 · Casos de uso · Gabriel
 
 No diagrama de casos de uso, os bonecos são os papéis do sistema. Os três casos em laranja são os novos, um pra cada melhoria. "Validar saldo e vigência" está ligado com include em "Emitir OS/OFB", porque toda emissão passa por ele. "Consultar pendências" serve pra todos os papéis. E "Acompanhar ordens atrasadas" é do gestor e do administrador. Os outros cinco casos já existiam na versão 1.0.
 
 O desenho aqui é resumido; o completo, com as classes, a sequência e os estados, está no repositório.
 
-### Slide 9 · Modelo de dados: nenhuma tabela nova · Gabriel (uns 45 s)
+## Slide 9 · Modelo de dados: nenhuma tabela nova · Gabriel
 
 O banco tem cinco tabelas, as mesmas da versão 1.0. Um contrato tem várias ordens, e cada ordem tem vários registros na trilha.
 
@@ -102,7 +82,7 @@ A gente não criou tabela nem coluna. O saldo, o atraso e as pendências são ca
 
 Agora o Matheus mostra o sistema.
 
-### Slide 10 · As telas novas · Matheus (uns 40 s)
+## Slide 10 · As telas novas · Matheus
 
 Antes da demonstração, essas são as três telas novas. Na primeira, a emissão acima do saldo é recusada e o sistema explica o motivo. Na segunda, a tela Minhas pendências, cada papel vê o que está esperando por ele, e o menu mostra o total. Na terceira, a ordem ainda emitida que passou do prazo ganha o aviso "Atrasada há tantos dias".
 
@@ -110,9 +90,7 @@ Uma coisa que a gente admite: essas telas são capturas do sistema pronto, e nã
 
 Agora vou mostrar isso funcionando.
 
-### Slide 11 · Demonstração ao vivo · Matheus (uns 2 min, ao vivo)
-
-Antes de apresentar, siga o README em uma cópia limpa do projeto e suba o sistema com os dados de demonstração. Abra uma janela normal com o gestor e uma anônima com o fiscaltec.
+## Slide 11 · Demonstração ao vivo · Matheus
 
 1. Como gestor, abro Contratos. O CT-002/2026 tem R$ 95 mil comprometidos e sobram R$ 5 mil de saldo.
 
@@ -124,35 +102,33 @@ Antes de apresentar, siga o README em uma cópia limpa do projeto e suba o siste
 
 5. Na outra janela, como fiscal técnico, abro Minhas pendências. Registro "Avaliação conforme" na OS-2026-002, com a evidência "Rede testada em todas as salas do bloco B.". A ordem sai da minha lista e o contador cai de 2 pra 1.
 
-### Slide 12 · Arquitetura em três camadas · Matheus (uns 80 s)
+## Slide 12 · Arquitetura em três camadas · Matheus
 
 Por dentro, o sistema continua sendo um Flask com banco SQLite, dividido em três camadas. Em cima, a apresentação: as rotas, as telas e os formulários. Embaixo, os dados: as tabelas e o banco.
 
-A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. Esse código segue as regras que o grupo definiu. Pra preservar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
+A novidade da 2.0 é a camada do meio. As regras de negócio saíram do app.py e foram pra dois arquivos que não dependem do Flask: o workflow.py, que diz quem pode agir em cada etapa, e o services.py, com saldo, vigência e atraso. Assim a regra fica num lugar só e dá pra testar sem abrir o navegador. Pra preservar o que já funcionava, os testes de caracterização vieram antes da mudança, no PR 28.
 
 Essas decisões estão registradas em três ADRs: manter Flask e SQLite, criar a camada de regras e calcular o saldo na hora. A base é o capítulo 6 do Sommerville, sobre arquitetura em camadas.
 
 Agora passo pro Vitor.
 
-### Slide 13 · Testes e pipeline · Vitor (uns 75 s)
+## Slide 13 · Testes e pipeline · Vitor
 
-Os testes rodam no GitHub a cada PR, pela minha conta. O grupo definiu o que conferir. Um exemplo é se o sistema bloqueia a emissão quando a ordem passa do saldo.
+Na execução conferida no GitHub Actions, os 95 testes passaram e a cobertura ficou em 93%. Um exemplo é o teste que confere se o sistema bloqueia uma ordem acima do saldo do contrato.
 
 O mais importante é o pipeline. A cada pull request, o GitHub Actions instala o sistema do zero e roda todos os testes sozinho. Se ficar verde, pode juntar na main. Se ficar vermelho, tem que corrigir antes.
 
 Os defeitos que apareceram no sistema antigo viraram issues no GitHub, da 1 até a 22. Um deles eu achei no Ciclo 1, rodando o sistema no meu Mac: ele não subia por causa do scrypt, que falta no Python 3.9 do Mac. Esse virou a issue 1.
 
-Se perguntarem quantos testes: são 95, com 93% de cobertura, e isso está no documento de testes.
-
-### Slide 14 · Git, pull requests e a versão 2.0.0 · Vitor (uns 75 s)
+## Slide 14 · Git, pull requests e a versão 2.0.0 · Vitor
 
 Todo o trabalho passou pelo GitHub. O caminho é sempre o mesmo: cria uma branch, faz os commits, abre um pull request, o GitHub roda os testes e, com tudo verde, junta na main. No começo, outro integrante aprovava o PR antes. Depois de dois merges sem revisão, a gente decidiu juntar só pela minha conta e só com o pipeline verde.
 
-Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, feito em um clone novo, seguindo só o README. O teste com outra equipe ficou pendente. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
+Pra marcar as versões a gente usou tags. A v1.0.0 é o sistema como a gente recebeu, no dia 1º. A v2.0.0-rc1 foi a versão de teste, e a v2.0.0 é a versão entregue, as duas no dia 4. A rc1 virou a final depois do teste de retomada, que rodou em um clone novo, seguindo só o README. O teste com outra equipe ficou pendente. A release tem notas de versão e um CHANGELOG. Isso é o gerenciamento de configuração do Sommerville, capítulo 25.
 
 O README explica como instalar e rodar o sistema, e tem um roteiro pra alguém de fora retomar o projeto. Tudo está no repositório. Agora o Felipe fecha.
 
-### Slide 15 · O que a gente aprendeu · Felipe (uns 60 s)
+## Slide 15 · O que a gente aprendeu · Felipe
 
 Pra fechar, três coisas que a gente aprendeu.
 

@@ -11,7 +11,7 @@ Ficaram de fora: teste num navegador de verdade (os testes leem o HTML que o Fla
 - Unidade: uma regra sozinha, sem banco, com uma data fixa como "hoje".
 - Integração: a rota inteira, com login, formulário, banco e a tela de resposta.
 - Sistema: o roteiro da apresentação, passo a passo, com os dados de demonstração (`test_roteiro_demo`).
-- Regressão. Antes de mexer no código, vieram os testes de caracterização, que registram como a esteira já funcionava. Se a mudança quebrasse alguma coisa, eles ficariam vermelhos.
+- Regressão. Antes de mexer no código, os testes de caracterização registraram como a esteira já funcionava. Se a mudança quebrasse alguma coisa, eles ficariam vermelhos.
 
 ## Técnicas
 
@@ -33,3 +33,5 @@ Ficaram de fora: teste num navegador de verdade (os testes leem o HTML que o Fla
 9. Fórmula no CSV: a descrição "=1+1" sai no CSV como '=1+1 e não vira fórmula no Excel.
 
 Todos esses casos estão nos testes automatizados e passaram. Para rodar um deles, use `pytest -k` com um pedaço do nome do teste, por exemplo `pytest -k test_rn02_prazo_igual_ao_fim`.
+
+No caso do saldo, aparecer o aviso na tela é só uma parte da verificação. O teste também confere se a ordem recusada ficou fora do banco. Isso importa porque a emissão só estaria realmente bloqueada se o contrato continuasse com o mesmo comprometimento.
