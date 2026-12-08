@@ -18,4 +18,4 @@ De 01 a 03/12 a gente ficou atrás do plano, porque o PR #23 esperava revisão e
 
 O grupo não anotou as horas reais, então o custo real e o IDC aparecem como "não medido" na aba A09 da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx). A linha de 06/12 fica sem VA porque ninguém vai anotar as horas do ensaio individual.
 
-Ainda falta: o ensaio individual de cada um, as 8,3 h que sobram no burndown.
+As 8,3 h que sobram no burndown são o ensaio individual, que ficou por conta de cada um, sem anotar as horas.

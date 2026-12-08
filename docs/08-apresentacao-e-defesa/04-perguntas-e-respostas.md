@@ -71,4 +71,4 @@ O ensaio e o envio (I) precisam dos slides e dos documentos de H. H está no dia
 Mostram quanto do código medido, incluindo os caminhos das condições, foi percorrido nos testes. No caso do saldo, a evidência que interessa é que a ordem acima do disponível foi bloqueada. A execução do GitHub Actions registrou 95 testes passando.
 
 **O que falta para outra equipe assumir o sistema?**
-O README, as notas da versão e os três ADRs já permitem começar. O sistema subiu em um clone novo seguindo o README. A confirmação por alguém de outra equipe e o aceite formal ficam registrados no A11 quando acontecerem.
+O README, as notas da versão e os três ADRs já permitem começar. O sistema subiu em um clone novo seguindo o README. O aceite formal foi dado na defesa de 07/12 e está no A11. A confirmação por alguém de outra equipe ainda não aconteceu.

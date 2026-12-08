@@ -28,8 +28,8 @@ O defeito do `scrypt` é a ponte entre os dois ciclos: ele virou a issue #1 e fo
 - 04/12, à noite: o repositório fica público (PR #37), o vídeo de reserva da demonstração sai do plano (PR #38), a pasta `docs/` é organizada pelos critérios do PI (PR #39) e as issues já corrigidas são fechadas à mão (PR #40).
 - 05/12: entram as pendências que não dependiam do grupo (PR #41), os slides em PDF (PR #42) e a revisão final (PR #43), com o plano para o sorteio e o envio no AVA pela conta do Vitor.
 - 05/12 e 06/12: depois de ler a entrega, o grupo pediu uma versão mais simples, com menos tabelas e com a cara do grupo. Os textos, a planilha e os slides foram refeitos nessa versão (PR #44). Em 06/12, o Gabriel reescreveu os textos dos Word num tom mais informal, e o Felipe pediu ajustes nos slides e revisou o pacote final. Esses pedidos entraram nos PRs #45 a #49. No fim do dia, o Plano B saiu do roteiro da demonstração (commit do Gabriel e PR #50).
-- 06/12 (planejado): cada um ensaia a própria fala sozinho. A tarefa do AVA é individual, então cada um envia o mesmo pacote pela própria conta até 07/12.
-- 07/12 (planejado): defesa com os quatro. Se o professor pedir para seguir o sorteio de 10/11, o Vitor apresenta em 07/12 e o Felipe, o Gabriel e o Matheus em 14/12.
+- 06/12: cada um preparou a própria fala. A tarefa do AVA é individual, então cada um envia o mesmo pacote pela própria conta até 07/12.
+- 07/12: defesa com os quatro. O professor Uender Amaral deu o aceite da versão 2.0.
 
 O trabalho avançou por etapas, com as decisões do grupo registradas em PRs. As mudanças de plano estão no [A10](../06-gerenciamento-do-projeto/A10-registro-de-mudancas.md), e a ligação de cada regra com o código está na [matriz de rastreabilidade](02-matriz-de-rastreabilidade.md). O uso de IA está declarado no [README](../../README.md#uso-de-ia).
 

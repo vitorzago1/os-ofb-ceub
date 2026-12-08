@@ -11,7 +11,7 @@ Responsável: Felipe. Situação em 05/12/2026, seguindo o checklist de entrega 
 | Testes passando no pipeline e defeitos registrados | sim | `docs/05-qualidade-e-testes/`, aba Actions, issues #1 a #22 | nada |
 | Plano A01 a A12 e quadro Kanban | em parte | `docs/06-gerenciamento-do-projeto/` e a planilha do Kit | o quadro é uma foto na planilha, não um quadro vivo |
 | Release, roteiro de retomada e lições | sim | release `v2.0.0`, roteiro de retomada e A12 | a retomada foi testada num clone novo. A validação por outra equipe ficou pendente |
-| Fichas 1 a 10 | em parte | `docs/09-fichas-do-caderno/` | as Fichas 1, 2 e 9 têm um "Ainda falta" |
+| Fichas 1 a 10 | em parte | `docs/09-fichas-do-caderno/` | as Fichas 1 e 2 têm um "Ainda falta" |
 
 - Próxima ação da equipe: antes de apresentar, seguir o roteiro da [demonstração](../08-apresentacao-e-defesa/03-demonstracao.md) em uma cópia do sistema com os dados do dia.
 - Envio no AVA: a tarefa no Sala Online é individual, então cada um envia o mesmo pacote pela própria conta, até o fim do dia 07/12. O pacote é um ZIP com os slides (PDF e PowerPoint), os 10 documentos e o Kit de Artefatos, com o nome e a matrícula de cada um no nome do arquivo.
