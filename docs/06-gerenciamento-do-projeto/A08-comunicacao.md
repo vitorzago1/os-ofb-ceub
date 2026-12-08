@@ -12,4 +12,4 @@ A gente não tem registro no repositório das reuniões e das conversas no chat.
 
 O dono de cada risco está no [registro de riscos](A07-riscos.md). As notas de versão estão no [CHANGELOG](../../CHANGELOG.md) e nas [releases do GitHub](https://github.com/vitorzago1/os-ofb-ceub/releases) (v2.0.0-rc1 e v2.0.0).
 
-Ainda falta: o envio no AVA, cada um pela própria conta, com o mesmo pacote: os slides, os 10 documentos, a planilha do Kit e os links do repositório e da release.
+O envio no AVA é individual: cada um manda o mesmo pacote pela própria conta, com os slides, os 10 documentos, a planilha do Kit e os links do repositório e da release.

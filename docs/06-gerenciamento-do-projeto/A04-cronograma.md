@@ -43,4 +43,4 @@ Os marcos foram Planejamento (02/12), Construção com a v2.0.0-rc1 (04/12), Ent
 
 Se algum bloco do caminho crítico atrasar, ele come a reserva de horas das [estimativas](A05-estimativas.md). Quando a reserva acaba, a gente corta escopo, e não a data. A aba A04 da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx) tem as mesmas barras, dia a dia.
 
-Ainda falta: o ensaio individual (06/12), o envio no AVA por cada um (até 07/12) e a defesa (07/12).
+A defesa (J) aconteceu em 07/12, com os quatro. O envio no AVA é individual, cada um pela própria conta, até 07/12.

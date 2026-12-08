@@ -1,13 +1,12 @@
 # Quadro Kanban
 
-O quadro mostra em que coluna está cada parte da Release 2.0 antes do envio no AVA. Ele é a aba Kanban da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx), no modelo "Quadro Kanban em planilha (Plano B)" que o próprio Kit oferece, passado para texto aqui.
+O quadro mostra em que coluna está cada parte da Release 2.0 depois da defesa de 07/12. Ele é a aba Kanban da [planilha do Kit](Kit_Artefatos_OS_OFB_2.0.xlsx), no modelo "Quadro Kanban em planilha (Plano B)" que o próprio Kit oferece, passado para texto aqui.
 
 As colunas são A fazer, Fazendo, Em revisão e Feito. Em revisão quer dizer PR aberto com o pipeline verde, esperando o merge. Feito quer dizer que entrou na main por um PR com o pipeline verde. O limite é de 2 itens em Fazendo e 2 em Em revisão, contando a coluna inteira, como no modelo do Kit. No plano a gente tinha combinado 2 por pessoa, mas o limite do Kit é mais rígido e o quadro cumpre os dois.
 
 | Coluna | Card | Evidência |
 | --- | --- | --- |
-| A fazer | Ensaio individual de cada um (06/12) | Ainda não aconteceu |
-| A fazer | Envio no AVA, cada um pela própria conta (até 07/12) | Ainda não aconteceu |
+| Fazendo | Envio no AVA, cada um pela própria conta (até 07/12) | Este pacote |
 | Feito | Repositório, 22 issues e pipeline | Tag v1.0.0, issues #1 a #22 e PRs #23 e #24 |
 | Feito | Histórias F1, F2 e F3 | Issues #25 a #27 |
 | Feito | Camadas, F1, F2, F3 e defeitos | PRs #28 a #32 |
@@ -19,8 +18,9 @@ As colunas são A fazer, Fazendo, Em revisão e Feito. Em revisão quer dizer PR
 | Feito | Revisão de autoria e Word do Gabriel | PR #47 |
 | Feito | Texto neutro sobre IA e revisão do pacote pelo Felipe | PRs #48 e #49 |
 | Feito | Plano B fora da demonstração | Commit 8fda97c e PR #50 |
+| Feito | Ensaio e defesa com os quatro (07/12) | Aceite do professor na defesa |
 
-Depois do merge do PR #50, ficaram zero itens em Fazendo e zero em Em revisão. O limite de dois cartões por coluna foi respeitado. O ensaio e o envio no AVA ainda aparecem em A fazer, onde ficam as tarefas sem confirmação de conclusão.
+Depois da defesa de 07/12, ficou um item em Fazendo, o envio no AVA, e zero em Em revisão. O limite de dois cartões por coluna foi respeitado. O ensaio e a defesa foram para Feito. O card do envio no AVA fica em Fazendo até cada um enviar o próprio pacote.
 
 Uma ressalva: é uma foto guardada na planilha, e não um quadro vivo. A aba foi preenchida de uma vez em 04/12 a partir do histórico do GitHub. As atualizações vieram depois, junto com outros PRs de documentação. O andamento de cada dia está no [burndown](A09-status-e-burndown.md) e nas datas dos PRs, das issues e das tags no GitHub.
 

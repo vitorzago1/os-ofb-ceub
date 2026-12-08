@@ -12,4 +12,4 @@ No sistema, quem usa a ferramenta são o gestor do contrato, os fiscais e a cont
 
 O colega de outra equipe acabou não entrando: o teste de retomada rodou em um clone novo, e essa troca está no [registro de mudanças](A10-registro-de-mudancas.md). O resultado está no [roteiro de retomada](../07-sustentacao-e-encerramento/01-roteiro-de-retomada.md).
 
-Ainda falta, se der tempo até a defesa: repetir o teste de retomada com um colega de outra equipe.
+Ficou pendente: repetir o teste de retomada com um colega de outra equipe.

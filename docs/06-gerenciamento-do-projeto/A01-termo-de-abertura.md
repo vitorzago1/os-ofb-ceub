@@ -15,10 +15,10 @@ O Termo de Abertura é o documento que autoriza o projeto e diz quem decide (VAR
 - Restrições: seis dias de trabalho (01 a 06/12), apresentação de uns 15 minutos com os quatro e envio no AVA até 07/12.
 - Riscos iniciais: prazo curto, demonstração falhar, alguém ficar indisponível e máquinas diferentes. Os principais estão no [A07](A07-riscos.md).
 - Critério de sucesso: prazo cumprido, critérios de aceitação atendidos, pipeline verde, grupo coeso e aceite do professor (SOMMERVILLE, 2018).
-- Aprovação: do professor Uender Amaral, pedida na defesa de 07/12 junto com o [aceite](A11-termo-de-aceite.md).
+- Aprovação: do professor Uender Amaral, dada na defesa de 07/12 junto com o [aceite](A11-termo-de-aceite.md).
 
 Para quem chegou agora: F1 é o saldo e a vigência na emissão, F2 é a tela Minhas pendências e F3 é o alerta de atraso.
 
 Na prática, a v2.0.0 saiu em 04/12, um dia antes do marco. O envio no AVA é individual: cada um manda o mesmo pacote pela própria conta.
 
-Ainda falta: a aprovação do professor, que a gente pede na defesa de 07/12.
+A aprovação do professor veio na defesa de 07/12, junto com o aceite da versão 2.0.

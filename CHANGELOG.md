@@ -16,6 +16,7 @@ Formato baseado no Keep a Changelog. As versões seguem o versionamento semânti
 - Plano B fora da demonstração: depois que o roteiro da demonstração ficou sem o Plano B (commit do Gabriel), ele saiu também das falas, dos riscos e do registro de mudanças, na M16 (PR #50).
 - Word da entrega juntados pelo Felipe, com os acréscimos do Gabriel: as unidades U1 a U7 na linha do tempo, o esboço de referência das telas, como registrar a retomada por outra equipe e perguntas sobre as decisões do projeto. O roteiro dos slides ficou sem as orientações internas do grupo, e o uso de IA fica declarado no README (PR #51).
 - Link do quadro Kanban no GitHub Projects no README, no índice da documentação e no quadro Kanban (PR #52).
+- Registro da defesa de 07/12: os quatro apresentaram juntos e o professor deu o aceite. Os textos que falavam da defesa e do ensaio no futuro passam para o que aconteceu (linha do tempo, A01, A02, A04, A08, A09, A11, quadro Kanban, perguntas e respostas e Ficha 10), e a planilha do Kit e o PDF dos slides ficam iguais aos do envio no AVA (o PDF passa a ser o apresentado, sem o nome no canto dos slides).
 
 ## [2.0.0] - 2026-12-04
 
